@@ -1663,7 +1663,7 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
       <td colspan="4" align="center"><strong>Entrevista N.° 2</strong></td>
     </tr>
     <tr>
-      <td colspan="4" align="center">[IMAGEN 2]</td>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-1-entrevista-2.png" alt="Entrevista de validación del segmento 1, participante 2" width="900"></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
@@ -1671,33 +1671,35 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
     </tr>
     <tr>
       <td><strong>Nombre completo</strong></td>
-      <td></td>
+      <td>Rosario Santolalla</td>
       <td><strong>Aplicación utilizada</strong></td>
-      <td></td>
+      <td>Aplicación multiplataforma (Flutter)</td>
     </tr>
     <tr>
       <td><strong>Edad</strong></td>
-      <td></td>
+      <td>72 años</td>
       <td><strong>Medicación habitual</strong></td>
-      <td></td>
+      <td>Nervonet (para la migraña) y paracetamol, indicados por el médico</td>
     </tr>
     <tr>
       <td><strong>Distrito</strong></td>
-      <td></td>
+      <td>Lima Metropolitana </td>
       <td><strong>Uso del smartphone</strong></td>
-      <td></td>
+      <td>ZTE Blade 75</td>
     </tr>
     <tr>
-      <td colspan="2"><strong>Inicio en el video:</strong> </td>
-      <td colspan="2"><strong>Duración:</strong> </td>
+      <td colspan="2"><strong>Inicio en el video:</strong> 00:00 </td>
+      <td colspan="2"><strong>Duración:</strong> 10:54</td>
     </tr>
     <tr>
-      <td colspan="4"><strong>URL de grabación:</strong> </td>
+      <td colspan="4"><strong>URL de grabación:https://sl1nk.com/m30fjd1  </td>
     </tr>
     <tr>
       <td colspan="4">
         <strong>Resumen de observaciones</strong>
-        <p></p>
+        <p>Rosario tiene 72 años y toma Nervonet para la migraña y paracetamol, ambos indicados por su médico. En la demostración, el moderador agregó el paracetamol al tratamiento con dos tabletas por toma, cada 12 horas, después del desayuno y con inicio a las 8:00. Después activó el tratamiento y la participante ingresó con su PIN. La agenda semanal, del 30 de noviembre al 6 de diciembre, muestra dos tomas diarias de dos tabletas, a las 8:00 a. m. y a las 8:00 p. m. Ambas tienen la indicación «Después del desayuno», también la de la noche, lo que puede confundir. Para confirmar la toma, dijo la frase «Confirmo que tomé el paracetamol». Hicieron falta varios intentos hasta que la app la registró y actualizó el progreso. Luego se mostraron las notas y un vínculo con el cuidador.</p>
+        <p>Rosario dijo que podría usar la aplicación todos los días sin ayuda de un familiar, siempre que la toma quede confirmada. Prefiere confirmar sus tomas hablándole al celular. Tuvo dificultad con el campo de los gramos. Sobre lo más fácil, mencionó saber qué medicamento debe tomar; lo más difícil no quedó claro en la transcripción. Calificó la aplicación con 7 de 7 y dijo que cambiaría sobre todo el horario, sin precisar qué parte. Al final no tuvo dudas.</p>
+        <p><strong>Notas metodológicas:</strong> la sesión fue una demostración guiada por el moderador, que agregó y configuró el tratamiento, por lo que la participante no realizó tareas de forma independiente. El moderador indicó que confirmar una toma antes de su hora sería un error y que en la demostración lo hizo solo por esta vez. Conviene verificar en el video si la aplicación permite esa confirmación anticipada. Por revisar en la transcripción: el nombre del medicamento («parastamol») y la mención de «6 horas» en la agenda. La captura confirma las tomas de 8:00 a. m. y 8:00 p. m., y el periodo del 30 de noviembre al 6 de diciembre.</p>
       </td>
     </tr>
   </tbody>
@@ -1759,7 +1761,7 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
       <td colspan="4" align="center"><strong>Entrevista N.° 1</strong></td>
     </tr>
     <tr>
-      <td colspan="4" align="center">[IMAGEN 4]</td>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-2-entrevista-1.png" alt="Entrevista de validación del segmento 2, participante 1" width="900"></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
@@ -1767,33 +1769,36 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
     </tr>
     <tr>
       <td><strong>Nombre completo</strong></td>
-      <td></td>
+      <td>Leonardo Torres</td>
       <td><strong>Aplicación utilizada</strong></td>
-      <td></td>
+      <td>Aplicación multiplataforma (Flutter)</td>
     </tr>
     <tr>
       <td><strong>Edad</strong></td>
-      <td></td>
+      <td>23 años</td>
       <td><strong>Familiar a cargo</strong></td>
-      <td></td>
+      <td>Bisabuela. En la app se creó un perfil de prueba como «abuela», nacida en 1940.</td>
     </tr>
     <tr>
       <td><strong>Distrito</strong></td>
-      <td></td>
+      <td> Lima Metropolitana</td>
       <td><strong>Forma actual de seguimiento</strong></td>
-      <td></td>
+      <td>Revisa la medicación unas 3 veces al día (mañana, tarde y noche).</td>
     </tr>
     <tr>
-      <td colspan="2"><strong>Inicio en el video:</strong> </td>
-      <td colspan="2"><strong>Duración:</strong> </td>
+      <td colspan="2"><strong>Inicio en el video:</strong> 00:00 </td>
+      <td colspan="2"><strong>Duración:</strong> 22:44 </td>
     </tr>
     <tr>
-      <td colspan="4"><strong>URL de grabación:</strong> </td>
+      <td colspan="4"><strong>URL de grabación:</strong> https://sl1nk.com/6njqt0g </td>
     </tr>
     <tr>
       <td colspan="4">
         <strong>Resumen de observaciones</strong>
-        <p></p>
+        <p>Leonardo cuida a su bisabuela y revisa su medicación unas tres veces al día. Con una cuenta de prueba entregada por el moderador, registró un familiar de prueba, generó la invitación con consentimiento y la copió. Luego ingresó como adulto mayor con esa invitación, creó un PIN y revisó el panel del adulto, que todavía no mostraba medicamentos.</p>
+        <p>Después agregó paracetamol con stock de una unidad, lo que mostró un aviso de stock bajo, y creó un tratamiento de tres pasos: dosis, frecuencia cada 8 horas desde las 7:30 y recordatorios. Confirmó la toma por voz con la frase «Confirmo que tomé paracetamol»: el primer intento mostró un error y el segundo funcionó. En la agenda, el progreso se mostró como «1 de 3», y encontró la sección de notas.</p>
+        <p>Sobre la experiencia, dijo que se sentiría seguro si el adulto confirma sus tomas, aunque depende de su honestidad. Sugirió incluir una opción para indicar dónde están los medicamentos, porque el adulto a veces no lo recuerda (interpretación nuestra, por confirmar en el video). Consideró clara la vinculación con un enlace y el consentimiento. Preferiría recibir los avisos como notificaciones en el teléfono, y el correo como alternativa. Calificó el plan Esencial (S/ 9.90) como barato y útil, y le dio 6 de 7 a la aplicación, con observaciones sobre el rendimiento del teléfono.</p>
+        <p><strong>Notas metodológicas:</strong> el participante tiene 23 años, por debajo del rango de 35 a 55 años del diseño. Durante la sesión, el moderador guió varios pasos en lugar de solo observar, y la tarea C1 (crear cuenta y verificar correo) no se realizó porque se usó la cuenta de prueba.</p>
       </td>
     </tr>
   </tbody>
