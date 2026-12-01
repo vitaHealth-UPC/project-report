@@ -6789,7 +6789,7 @@ El Sprint 3 se centra en adherencia, seguimiento de alertas, accesibilidad y pre
 | TS-10 | Calcular y exponer los resúmenes y patrones de adherencia | David Morales | 8 | [Código del servicio](https://github.com/vitaHealth-UPC/web-services/commit/f362d4c) |
 | **Total** | | | **41** | **11 historias con referencia técnica** |
 
-David Morales confirmó el 01/12/2026 los datos de la reunión y la aceptación de las 11 historias del Sprint 3. En Trello, las 11 tarjetas seguían agrupadas en la columna Sprint 3 y sin marca de completada al momento de la consulta.
+David Morales confirmó el 01/12/2026 los datos de la reunión y la aceptación de las 11 historias del Sprint 3. Las 11 tarjetas quedaron marcadas como completadas en la columna Sprint 3 de Trello.
 
 Enlace al tablero: https://trello.com/b/wuHmMypU/apps-moviles
 
