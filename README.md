@@ -75,18 +75,6 @@ de las actividades por cada entrega.
 
 ![Foto de la colaboración](./assets/colaborationInsightSprint1.png)
 
-**AV2: Sprint 2**
-
-En la rama `feature/sprint-2` documentamos el desarrollo de Flutter, la planificación, las pruebas, los servicios REST, el despliegue y el diseño de las entrevistas de validación.
-
-<p align="center">
-  <img src="assets/sprint2/report-sprint2-commits.png" alt="Historial de colaboración del Project Report en feature/sprint-2" width="960">
-</p>
-
-*Figura. Historial de colaboración del Project Report en feature/sprint-2.*
-
-https://github.com/vitaHealth-UPC/project-report/commits/feature/sprint-2/
-
 ---
 
 # Contenido
