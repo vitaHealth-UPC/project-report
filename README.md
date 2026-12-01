@@ -6954,7 +6954,7 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
       <td colspan="4" align="center"><strong>Entrevista N.° 1</strong></td>
     </tr>
     <tr>
-      <td colspan="4" align="center">[IMAGEN 1]</td>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-1-entrevista-1.png" alt="Entrevista de validación del segmento 1, participante 1" width="900"></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
@@ -6962,33 +6962,34 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
     </tr>
     <tr>
       <td><strong>Nombre completo</strong></td>
-      <td></td>
+      <td>Jorge Cabrera</td>
       <td><strong>Aplicación utilizada</strong></td>
-      <td></td>
+      <td>Aplicación multiplataforma (Flutter)</td>
     </tr>
     <tr>
       <td><strong>Edad</strong></td>
-      <td></td>
+      <td>69 años</td>
       <td><strong>Medicación habitual</strong></td>
-      <td></td>
+      <td>Losartán 50 mg, una vez al día a las 10:00</td>
     </tr>
     <tr>
       <td><strong>Distrito</strong></td>
-      <td></td>
+      <td>San Martín de Porres</td>
       <td><strong>Uso del smartphone</strong></td>
-      <td></td>
+      <td>Honor X7b; lo usa para llamadas, WhatsApp y, a veces, YouTube</td>
     </tr>
     <tr>
-      <td colspan="2"><strong>Inicio en el video:</strong> </td>
-      <td colspan="2"><strong>Duración:</strong> </td>
+      <td colspan="2"><strong>Inicio en el video:</strong> 00:00</td>
+      <td colspan="2"><strong>Duración:</strong> 06:27</td>
     </tr>
     <tr>
-      <td colspan="4"><strong>URL de grabación:</strong> </td>
+      <td colspan="4"><strong>URL de grabación:</strong> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQDvu55hGjeFS7Z2g1CZKE1sARRz0O8EoXNTqXrgfsKSg9k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=3O4Shf">Entrevista de validación del segmento 1, participante 1</a></td>
     </tr>
     <tr>
       <td colspan="4">
         <strong>Resumen de observaciones</strong>
-        <p></p>
+        <p>Jorge es hipertenso y toma Losartán de 50 mg una vez al día, por lo general a las 10:00 después del desayuno. Reconoce que a veces olvida u omite una toma, aunque continúa con el tratamiento. En la sesión, el moderador registró con él su medicamento y su stock inicial de 5 unidades, y configuró el tratamiento diario desde la vista del cuidador. Luego, Jorge confirmó su toma por voz al decir la frase sugerida («Confirmo que tomé Losartán») y la aplicación la registró.</p>
+        <p>Jorge considera que Tata le ayudaría a no olvidar ni omitir sus tomas porque le avisa a tiempo. Valoró que el recordatorio se repita hasta dos veces, ya que el primer aviso puede no escucharse. Sugirió simplificar el código de ingreso para que un adulto mayor lo use con más facilidad y añadir un aviso unos 10 minutos antes de la hora de la toma, además del recordatorio a la hora y del refuerzo.</p>
       </td>
     </tr>
   </tbody>
@@ -6996,12 +6997,12 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
 
 | Tarea | Resultado (sin ayuda, con ayuda, no completada) | Tiempo | Errores y dudas observados | Facilidad (1 a 7) |
 | --- | --- | --- | --- | --- |
-| L1 |  |  |  |  |
-| A1 |  |  |  |  |
-| A2 |  |  |  |  |
-| A3 |  |  |  |  |
-| A4 |  |  |  |  |
-| A5 |  |  |  |  |
+| L1 | No realizada en esta sesión | - | - | - |
+| A1 | No realizada en esta sesión | - | - | - |
+| A2 | No realizada; la toma se confirmó por voz (A5) | - | - | - |
+| A3 | No realizada en esta sesión | - | - | - |
+| A4 | No realizada en esta sesión | - | - | - |
+| A5 | Completada con indicaciones del moderador | 17 s (04:17 a 04:34) | Ninguno; antes de hablar, el moderador le explicó la frase sugerida y el botón Reintentar | No se registró |
 
 <table>
   <tbody>
@@ -7340,7 +7341,7 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 
 | # | Problema | Escala de severidad | Heurística / principio violado | Segmento y tarea |
 | --- | --- | --- | --- | --- |
-| 1 |  |  |  |  |
+| 1 | La frase sugerida para confirmar por voz requirió explicación del moderador | 2 (estimada) | Reconocimiento antes que recuerdo | Adulto mayor, A5 |
 | 2 |  |  |  |  |
 | 3 |  |  |  |  |
 
@@ -7350,10 +7351,10 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 
 | Campo | Detalle |
 | --- | --- |
-| Severidad |  |
-| Heurística / principio violado |  |
-| Problema |  |
-| Recomendación |  |
+| Severidad | 2 (estimada) |
+| Heurística / principio violado | Reconocimiento antes que recuerdo |
+| Problema | El participante confirmó la toma por voz en 17 segundos después de recibir indicaciones sobre la frase sugerida y el botón Reintentar. |
+| Recomendación | Mostrar la frase de ejemplo junto al control de grabación y mantener visible la acción de reintento. |
 
 [IMAGEN 7]
 

@@ -1981,7 +1981,7 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 
 | # | Problema | Escala de severidad | Heurística / principio violado | Segmento y tarea |
 | --- | --- | --- | --- | --- |
-| 1 |  |  |  |  |
+| 1 | La frase sugerida para confirmar por voz requirió explicación del moderador | 2 (estimada) | Reconocimiento antes que recuerdo | Adulto mayor, A5 |
 | 2 |  |  |  |  |
 | 3 |  |  |  |  |
 
@@ -1991,10 +1991,10 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 
 | Campo | Detalle |
 | --- | --- |
-| Severidad |  |
-| Heurística / principio violado |  |
-| Problema |  |
-| Recomendación |  |
+| Severidad | 2 (estimada) |
+| Heurística / principio violado | Reconocimiento antes que recuerdo |
+| Problema | El participante confirmó la toma por voz en 17 segundos después de recibir indicaciones sobre la frase sugerida y el botón Reintentar. |
+| Recomendación | Mostrar la frase de ejemplo junto al control de grabación y mantener visible la acción de reintento. |
 
 [IMAGEN 7]
 
