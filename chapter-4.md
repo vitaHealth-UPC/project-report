@@ -1453,7 +1453,11 @@ Enlace a Android CI: https://github.com/vitaHealth-UPC/mobile-android/actions/ru
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-Los recorridos de ejecución comprenden acceso por rol, configuración de pauta, confirmación de tomas, inventario y seguimiento familiar. Las tareas de validación con participantes se describen en la sección 4.3.
+El 01/12/2026 se instaló Flutter v1.0.0 en un emulador con Android 15. Desde la bienvenida se abrió el formulario de código de acceso del adulto mayor y la presentación de Tata. Las sesiones con participantes se registran en la sección 4.3.
+
+<p align="center"><img src="assets/sprint3/flutter-v1.0.0-507e930.png" alt="Pantalla de bienvenida de Tata Flutter v1.0.0 ejecutada en Android 15" width="320"></p>
+
+*Figura. Bienvenida de Tata Flutter v1.0.0 en el emulador Android.*
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -1471,7 +1475,11 @@ Enlace a la landing: https://vitahealth-upc.github.io/landing-page/
 
 Enlace a estado del backend: https://web-services-yzxl.onrender.com/health
 
-[RESULTADO 2]
+El APK Android de Flutter v1.0.0 se distribuye mediante GitHub Releases. Se generó a partir del commit `507e930` y se comprobó su instalación en Android 15. El paquete de prueba utiliza la firma de depuración del proyecto.
+
+Enlace a la descarga del APK: https://github.com/vitaHealth-UPC/mobile-cross-platform/releases/download/v1.0.0/tata-flutter-v1.0.0-507e930.apk
+
+SHA-256: `e8f1f922214a712efb86b5bf5b6a82dea6bb6821bc819fd6dce56afdea328d01`
 
 Enlace a la versión Flutter: https://github.com/vitaHealth-UPC/mobile-cross-platform/tree/v1.0.0
 
