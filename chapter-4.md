@@ -1400,7 +1400,7 @@ El Sprint 3 se centra en adherencia, seguimiento de alertas, accesibilidad y pre
 | Integrantes convocados | Eder Quispe, Sofía Diaz, David Morales, Leonardo Cabrera, Joaquín Alfaro y Eduardo Velasquez |
 | Insumos | Product Backlog, revisión del Sprint 2 y observaciones del tester |
 | Capacidad planificada | 41 Story Points, equivalentes a 82 horas estimadas con el criterio de planificación del Sprint 2 |
-| Velocidad efectiva | [RESULTADO 1] |
+| Puntos con cierre registrado en Trello | 0 de 41 al 01/12/2026 |
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
@@ -1429,7 +1429,11 @@ El Sprint 3 se centra en adherencia, seguimiento de alertas, accesibilidad y pre
 | TS-10 | Calcular y exponer los resúmenes y patrones de adherencia | David Morales | 8 | [Código del servicio](https://github.com/vitaHealth-UPC/web-services/commit/f362d4c) |
 | **Total** | | | **41** | **11 historias con referencia técnica** |
 
-La aceptación de cada historia se registra en la revisión del Sprint. La velocidad efectiva corresponde a la suma de los puntos aceptados. La matriz de la sección 4.2.2.3 reúne las referencias de las 45 historias móviles (US-01 a US-45). Las cinco historias restantes (US-46 a US-50) corresponden a la landing y abarcan la propuesta de valor, las funcionalidades, los planes, el acceso a registro o contacto y el diseño adaptable. Las tareas técnicas y los spikes se registran en el Product Backlog.
+El tablero de Trello agrupa las 11 historias en Sprint 3. Al 01/12/2026, las 11 fichas estaban sin marca de completada. La tabla registra el alcance técnico implementado.
+
+Enlace al tablero: https://trello.com/b/wuHmMypU/apps-moviles
+
+La matriz de la sección 4.2.2.3 reúne las referencias de las 45 historias móviles (US-01 a US-45). Las cinco historias restantes (US-46 a US-50) corresponden a la landing y abarcan la propuesta de valor, las funcionalidades, los planes, el acceso a registro o contacto y el diseño adaptable. Las tareas técnicas y los spikes se registran en el Product Backlog.
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
@@ -1458,6 +1462,16 @@ El 01/12/2026 se instaló Flutter v1.0.0 en un emulador con Android 15. Desde la
 <p align="center"><img src="assets/sprint3/flutter-v1.0.0-507e930.png" alt="Pantalla de bienvenida de Tata Flutter v1.0.0 ejecutada en Android 15" width="320"></p>
 
 *Figura. Bienvenida de Tata Flutter v1.0.0 en el emulador Android.*
+
+| Entorno | Recorrido | Resultado observado |
+| --- | --- | --- |
+| Emulador con Android 15, APK `507e930` | Instalar e iniciar Tata | Se mostró la pantalla de bienvenida. |
+| Emulador con Android 15, APK `507e930` | Abrir «Soy adulto mayor» | Se mostró el formulario para ingresar un código o pegar una invitación. |
+| Emulador con Android 15, APK `507e930` | Abrir «Comenzar» | Se mostró la presentación de Tata y sus funcionalidades. |
+| Teléfono físico, sesión de validación 1 | Confirmar una toma por voz | La aplicación registró la toma. El participante completó la acción con indicaciones del moderador en 17 segundos. |
+
+La ficha de la sección 4.3.2 contiene la grabación y el detalle de la sesión en teléfono. La comprobación de instalación del APK `507e930` corresponde al emulador.
+
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
