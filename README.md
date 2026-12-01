@@ -6817,7 +6817,7 @@ Enlace a Android CI: https://github.com/vitaHealth-UPC/mobile-android/actions/ru
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-El 01/12/2026 se instaló Flutter v1.0.0 en un emulador con Android 15. Desde la bienvenida se abrió el formulario de código de acceso del adulto mayor y la presentación de Tata. Las sesiones con participantes se registran en la sección 4.3.
+La revisión de ejecución comprende la instalación de la aplicación, la navegación de entrada y los recorridos observados durante las sesiones de validación. La tabla resume los resultados por entorno. La sección 4.3 reúne las fichas, grabaciones y observaciones de los participantes.
 
 <p align="center"><img src="assets/sprint3/flutter-v1.0.0-507e930.png" alt="Pantalla de bienvenida de Tata Flutter v1.0.0 ejecutada en Android 15" width="320"></p>
 
@@ -6829,8 +6829,6 @@ El 01/12/2026 se instaló Flutter v1.0.0 en un emulador con Android 15. Desde la
 | Emulador con Android 15, APK `507e930` | Abrir «Soy adulto mayor» | Se mostró el formulario para ingresar un código o pegar una invitación. |
 | Emulador con Android 15, APK `507e930` | Abrir «Comenzar» | Se mostró la presentación de Tata y sus funcionalidades. |
 | Teléfono físico, sesión de validación 1 | Confirmar una toma por voz | La aplicación registró la toma. El participante completó la acción con indicaciones del moderador en 17 segundos. |
-
-La ficha de la sección 4.3.2 contiene la grabación y el detalle de la sesión en teléfono. La comprobación de instalación del APK `507e930` corresponde al emulador.
 
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
@@ -6849,7 +6847,7 @@ Enlace a la landing: https://vitahealth-upc.github.io/landing-page/
 
 Enlace a estado del backend: https://web-services-yzxl.onrender.com/health
 
-El APK Android de Flutter v1.0.0 se distribuye mediante GitHub Releases. Se generó a partir del commit `507e930` y se comprobó su instalación en Android 15. El paquete de prueba utiliza la firma de depuración del proyecto.
+El APK Android de Flutter v1.0.0 se distribuye mediante GitHub Releases. El paquete se generó a partir del commit `507e930`, utiliza la firma de depuración del proyecto y se instaló el 01/12/2026 en un emulador con Android 15.
 
 Enlace a la descarga del APK: https://github.com/vitaHealth-UPC/mobile-cross-platform/releases/download/v1.0.0/tata-flutter-v1.0.0-507e930.apk
 
