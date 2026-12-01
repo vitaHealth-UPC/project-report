@@ -1283,11 +1283,11 @@ Se registran las entrevistas de validación de los dos segmentos objetivo de Tat
   <tbody>
     <tr><td colspan="4" align="center"><strong>Entrevista N.° 1</strong></td></tr>
     <tr><td colspan="4" align="center"><img src="assets/validacion-segmento-1-entrevista-1.png" alt="Entrevista de validación del segmento 1, participante 1" width="900"></td></tr>
-    <tr><td><strong>Nombres</strong></td><td>[Completar]</td><td><strong>Apellidos</strong></td><td>[Completar]</td></tr>
-    <tr><td><strong>Edad</strong></td><td>[Completar]</td><td><strong>Distrito</strong></td><td>[Completar]</td></tr>
-    <tr><td><strong>Inicio en el video</strong></td><td>[mm:ss]</td><td><strong>Duración</strong></td><td>[mm:ss]</td></tr>
-    <tr><td colspan="4"><strong>URL del video:</strong> <a href="[URL]">[URL]</a></td></tr>
-    <tr><td colspan="4"><strong>Resumen de la entrevista</strong><p>[Apreciaciones del entrevistado sobre las tareas asignadas.]</p></td></tr>
+    <tr><td><strong>Nombres</strong></td><td>Jorge</td><td><strong>Apellidos</strong></td><td>Cabrera</td></tr>
+    <tr><td><strong>Edad</strong></td><td>69</td><td><strong>Distrito</strong></td><td>San Martín de Porres</td></tr>
+    <tr><td><strong>Inicio en el video</strong></td><td>00:00</td><td><strong>Duración</strong></td><td>06:27</td></tr>
+    <tr><td colspan="4"><strong>URL del video:</strong> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQDvu55hGjeFS7Z2g1CZKE1sARRz0O8EoXNTqXrgfsKSg9k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=3O4Shf">Entrevista de validación del segmento 1, participante 1</a></td></tr>
+    <tr><td colspan="4"><strong>Resumen de la entrevista</strong><p>Jorge es hipertenso y toma Losartán de 50 mg una vez al día, por lo general a las 10:00 después del desayuno. Reconoce que a veces olvida u omite una toma, aunque continúa con el tratamiento. En la sesión, el moderador registró con él su medicamento y su stock inicial de 5 unidades, y configuró el tratamiento diario desde la vista del cuidador. Luego, Jorge confirmó su toma por voz al decir la frase sugerida («Confirmo que tomé Losartán») y la aplicación la registró.</p><p>Jorge considera que Tata le ayudaría a no olvidar ni omitir sus tomas porque le avisa a tiempo. Valoró que el recordatorio se repita hasta dos veces, ya que el primer aviso puede no escucharse. Sugirió simplificar el código de ingreso para que un adulto mayor lo use con más facilidad y añadir un aviso unos 10 minutos antes de la hora de la toma, además del recordatorio a la hora y del refuerzo.</p></td></tr>
   </tbody>
 </table>
 
