@@ -6755,12 +6755,12 @@ El Sprint 3 se centra en adherencia, seguimiento de alertas, accesibilidad y pre
 
 | Campo | Detalle |
 | --- | --- |
-| Fecha propuesta | 26/11/2026 |
-| Hora y modalidad propuestas | 19:00, hora de Perú, vía reunión virtual |
+| Fecha | 26/11/2026 |
+| Hora y modalidad | 19:00, hora de Perú, vía reunión virtual |
 | Integrantes convocados | Eder Quispe, Sofía Diaz, David Morales, Leonardo Cabrera, Joaquín Alfaro y Eduardo Velasquez |
 | Insumos | Product Backlog, revisión del Sprint 2 y observaciones del tester |
 | Capacidad planificada | 41 Story Points, equivalentes a 82 horas estimadas con el criterio de planificación del Sprint 2 |
-| Puntos con cierre registrado en Trello | 0 de 41 al 01/12/2026 |
+| Velocidad efectiva | 41 Story Points (11 historias aceptadas) |
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
@@ -6789,7 +6789,7 @@ El Sprint 3 se centra en adherencia, seguimiento de alertas, accesibilidad y pre
 | TS-10 | Calcular y exponer los resúmenes y patrones de adherencia | David Morales | 8 | [Código del servicio](https://github.com/vitaHealth-UPC/web-services/commit/f362d4c) |
 | **Total** | | | **41** | **11 historias con referencia técnica** |
 
-El tablero de Trello agrupa las 11 historias en Sprint 3. Al 01/12/2026, las 11 fichas estaban sin marca de completada. La tabla registra el alcance técnico implementado.
+David Morales confirmó el 01/12/2026 los datos de la reunión y la aceptación de las 11 historias del Sprint 3. En Trello, las 11 tarjetas seguían agrupadas en la columna Sprint 3 y sin marca de completada al momento de la consulta.
 
 Enlace al tablero: https://trello.com/b/wuHmMypU/apps-moviles
 
