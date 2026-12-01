@@ -6759,7 +6759,7 @@ El Sprint 3 se centra en adherencia, seguimiento de alertas, accesibilidad y pre
 | Hora y modalidad propuestas | 19:00, hora de Perú, vía reunión virtual |
 | Integrantes convocados | Eder Quispe, Sofía Diaz, David Morales, Leonardo Cabrera, Joaquín Alfaro y Eduardo Velasquez |
 | Insumos | Product Backlog, revisión del Sprint 2 y observaciones del tester |
-| Capacidad planificada | 41 Story Points |
+| Capacidad planificada | 41 Story Points, equivalentes a 82 horas estimadas con el criterio de planificación del Sprint 2 |
 | Velocidad efectiva | [RESULTADO 1] |
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
