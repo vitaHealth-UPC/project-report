@@ -6871,7 +6871,7 @@ Las entrevistas de validación comprenden la interacción de los segmentos objet
 
 ### 4.3.1. Diseño de Entrevistas
 
-Las sesiones de validación de este Sprint buscan comprobar si las funcionalidades core de Tata permiten que cada segmento cumpla su objetivo sin ayuda. Según lo definido en el Lean UX Problem Statement, Tata tiene éxito cuando los adultos mayores confirman sus medicamentos con poca o ninguna asistencia, y cuando los familiares aumentan su confianza en el seguimiento del tratamiento.
+Las sesiones de validación de este Sprint buscan conocer cómo cada segmento percibe y usa las funcionalidades core de Tata, y recoger sus dudas y sugerencias. Según lo definido en el Lean UX Problem Statement, Tata tiene éxito cuando los adultos mayores confirman sus medicamentos con poca o ninguna asistencia, y cuando los familiares aumentan su confianza en el seguimiento del tratamiento.
 
 **Objetivos de validación**
 
@@ -6909,14 +6909,16 @@ Usamos cuentas de prueba para que ningún participante registre sus datos de sal
 | 1. Bienvenida y consentimiento | 2 minutos | Explicamos el objetivo, aclaramos que evaluamos el producto y no a la persona, y pedimos permiso para grabar. |
 | 2. Contexto | 3 minutos | Confirmamos los datos del participante: nombres, edad y distrito, y su relación con la medicación. |
 | 3. Landing Page | 3 a 5 minutos | El participante explora la página y responde preguntas de comprensión. |
-| 4. Tareas en las aplicaciones | 10 a 15 minutos | El participante realiza las tareas en voz alta (think aloud) mientras observamos sin intervenir, salvo que lo pida. |
-| 5. Cierre | 3 a 5 minutos | Preguntas de cierre y calificación de facilidad de cada tarea en una escala del 1 al 7. |
+| 4. Recorrido por las aplicaciones | 10 a 15 minutos | El moderador recorre con el participante los flujos de la aplicación y le pide comentar en voz alta lo que entiende y lo que le cuesta (think aloud). |
+| 5. Cierre | 3 a 5 minutos | Preguntas de cierre y sugerencias del participante. |
 
-En cada sesión participan un moderador, que guía las tareas, y un observador, que registra los tiempos, errores, dudas y pedidos de ayuda que alimentan la evaluación según heurísticas de la sección 4.3.3.
+En cada sesión participan un moderador, que guía el recorrido, y un observador, que anota los comentarios, dudas y sugerencias que alimentan la evaluación según heurísticas de la sección 4.3.3.
 
-**User flows a validar con adultos mayores**
+**Sugerencias para conducir las entrevistas con adultos mayores**
 
-| Tarea | Instrucción para el participante | User flow | User Stories | Aplicación | Criterio de éxito observable |
+Las siguientes tareas son sugerencias para guiar la conversación. Cada entrevista recorre las que permiten el tiempo disponible y el contexto del participante, sin que sea necesario completarlas todas.
+
+| Tarea | Instrucción sugerida | User flow | User Stories | Aplicación | Qué observar |
 | --- | --- | --- | --- | --- | --- |
 | L1 | "Revise esta página y cuénteme para qué cree que sirve Tata." | WF16 | US-46, US-47 | Landing Page | Describe con sus palabras que Tata ayuda a recordar y confirmar medicamentos. |
 | A1 | "Ingrese a la aplicación con su PIN y dígame cuál es su próxima toma." | WF01 | US-01, US-20 | Android nativa / Flutter | Ingresa y menciona el medicamento y la hora sin ayuda. |
@@ -6925,9 +6927,9 @@ En cada sesión participan un moderador, que guía las tareas, y un observador, 
 | A4 | "Haga que las letras de la aplicación se vean más grandes." | WF05 | US-35, US-36 | Android nativa / Flutter | Encuentra la opción de accesibilidad y aplica el cambio. |
 | A5 | "Confirme su siguiente toma hablándole al celular." | WF02 (voz) | US-06 | Android nativa | Completa la confirmación por voz o reintenta tras un aviso de voz no reconocida. |
 
-**User flows a validar con familiares o cuidadores**
+**Sugerencias para conducir las entrevistas con familiares o cuidadores**
 
-| Tarea | Instrucción para el participante | User flow | User Stories | Aplicación | Criterio de éxito observable |
+| Tarea | Instrucción sugerida | User flow | User Stories | Aplicación | Qué observar |
 | --- | --- | --- | --- | --- | --- |
 | L1 | "Revise esta página, compare los planes y continúe hacia el registro." | WF16 | US-46, US-47, US-48, US-49 | Landing Page | Explica la propuesta de valor, distingue los planes y llega al registro o al contacto. |
 | C1 | "Cree su cuenta y verifique su correo." | WF06 | US-10, US-11 | Android nativa / Flutter | Completa el registro y la verificación, y corrige los datos inválidos si aparecen. |
@@ -6956,9 +6958,9 @@ La evaluación comprende las historias del Sprint 2 y las de Sprint 1 que sostie
 **4.** ¿Con qué frecuencia revisaría la aplicación y por qué medio le gustaría recibir los avisos? <br>
 **5.** Después de ver el Landing Page y la aplicación, ¿pagaría un plan como el que se ofrece? ¿Qué lo convencería? <br>
 
-**Registro de resultados**
+**Registro de observaciones**
 
-Para cada tarea registramos si se completó sin ayuda, con ayuda o no se completó, el tiempo empleado, los errores y dudas observados, y la calificación de facilidad del participante. Estos datos se presentan por entrevista en la sección 4.3.2 y sirven de evidencia para la evaluación según heurísticas de usabilidad, arquitectura de información e inclusive design de la sección 4.3.3.
+Para cada entrevista registramos los datos del participante, el contexto de la sesión y un resumen de sus comentarios, dudas y sugerencias. Estas observaciones se presentan en la sección 4.3.2 y sirven de evidencia para la evaluación según heurísticas de usabilidad, arquitectura de información e inclusive design de la sección 4.3.3.
 
 ### 4.3.2. Registro de Entrevistas
 
@@ -6966,7 +6968,7 @@ Las entrevistas se consolidan en un video con un tramo editado de 3 a 5 minutos 
 
 #### Segmento 1: Adultos mayores
 
-Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de tomas, la agenda y las preferencias de accesibilidad. Para cada participante se registran sus datos, una captura de la sesión, el minuto de inicio en el video consolidado, la duración, el resultado de cada tarea y un resumen de observaciones.
+Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de tomas, la agenda y las preferencias de accesibilidad. Para cada participante se registran sus datos, una captura de la sesión, el minuto de inicio en el video consolidado y la duración, junto con un resumen de observaciones.
 
 <table>
   <tbody>
@@ -7015,15 +7017,6 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
   </tbody>
 </table>
 
-| Tarea | Resultado (sin ayuda, con ayuda, no completada) | Tiempo | Errores y dudas observados | Facilidad (1 a 7) |
-| --- | --- | --- | --- | --- |
-| L1 | No realizada en esta sesión | - | - | - |
-| A1 | No realizada en esta sesión | - | - | - |
-| A2 | No realizada; la toma se confirmó por voz (A5) | - | - | - |
-| A3 | No realizada en esta sesión | - | - | - |
-| A4 | No realizada en esta sesión | - | - | - |
-| A5 | Completada con indicaciones del moderador | 17 s (04:17 a 04:34) | Ninguno; antes de hablar, el moderador le explicó la frase sugerida y el botón Reintentar | No se registró |
-
 <table>
   <tbody>
     <tr>
@@ -7070,15 +7063,6 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
   </tbody>
 </table>
 
-| Tarea | Resultado (sin ayuda, con ayuda, no completada) | Tiempo | Errores y dudas observados | Facilidad (1 a 7) |
-| --- | --- | --- | --- | --- |
-| L1 |  |  |  |  |
-| A1 |  |  |  |  |
-| A2 |  |  |  |  |
-| A3 |  |  |  |  |
-| A4 |  |  |  |  |
-| A5 |  |  |  |  |
-
 <table>
   <tbody>
     <tr>
@@ -7124,15 +7108,6 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
     </tr>
   </tbody>
 </table>
-
-| Tarea | Resultado (sin ayuda, con ayuda, no completada) | Tiempo | Errores y dudas observados | Facilidad (1 a 7) |
-| --- | --- | --- | --- | --- |
-| L1 |  |  |  |  |
-| A1 |  |  |  |  |
-| A2 |  |  |  |  |
-| A3 |  |  |  |  |
-| A4 |  |  |  |  |
-| A5 |  |  |  |  |
 
 #### Segmento 2: Familiares o cuidadores
 
@@ -7184,15 +7159,6 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
   </tbody>
 </table>
 
-| Tarea | Resultado (sin ayuda, con ayuda, no completada) | Tiempo | Errores y dudas observados | Facilidad (1 a 7) |
-| --- | --- | --- | --- | --- |
-| L1 |  |  |  |  |
-| C1 |  |  |  |  |
-| C2 |  |  |  |  |
-| C3 |  |  |  |  |
-| C4 |  |  |  |  |
-| C5 |  |  |  |  |
-
 <table>
   <tbody>
     <tr>
@@ -7238,15 +7204,6 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
     </tr>
   </tbody>
 </table>
-
-| Tarea | Resultado (sin ayuda, con ayuda, no completada) | Tiempo | Errores y dudas observados | Facilidad (1 a 7) |
-| --- | --- | --- | --- | --- |
-| L1 |  |  |  |  |
-| C1 |  |  |  |  |
-| C2 |  |  |  |  |
-| C3 |  |  |  |  |
-| C4 |  |  |  |  |
-| C5 |  |  |  |  |
 
 <table>
   <tbody>
@@ -7294,14 +7251,6 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
   </tbody>
 </table>
 
-| Tarea | Resultado (sin ayuda, con ayuda, no completada) | Tiempo | Errores y dudas observados | Facilidad (1 a 7) |
-| --- | --- | --- | --- | --- |
-| L1 |  |  |  |  |
-| C1 |  |  |  |  |
-| C2 |  |  |  |  |
-| C3 |  |  |  |  |
-| C4 |  |  |  |  |
-| C5 |  |  |  |  |
 
 
 ### 4.3.3. Evaluaciones según heurísticas
@@ -7316,7 +7265,7 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
 | Site o app | Tata (Flutter) |
 | Participantes de la revisión técnica | Tester del equipo |
 
-**Tareas a evaluar:** acceso, registro, retroceso, introducción de contraseña y recuperación de disponibilidad del servicio. La evaluación con los segmentos objetivo comprende las tareas definidas en 4.3.1.
+**Tareas a evaluar:** acceso, registro, retroceso, introducción de contraseña y recuperación de disponibilidad del servicio. La evaluación con los segmentos objetivo parte de los flujos sugeridos en 4.3.1.
 
 **Escala de severidad:** 1 (superficial), 2 (menor), 3 (mayor), 4 (muy grave), de acuerdo con el Anexo E del enunciado.
 
