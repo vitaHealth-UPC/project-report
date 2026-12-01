@@ -1385,6 +1385,84 @@ Enlace al historial de commits:
 
 https://github.com/vitaHealth-UPC/mobile-cross-platform/commits/main/
 
+### 4.2.3. Sprint 3
+
+#### 4.2.3.1. Sprint Planning 3
+
+El Sprint 3 se centra en completar las funciones del Product Backlog, verificar los recorridos de ambos clientes móviles y preparar la distribución de Tata para la Release Review.
+
+| Campo | Detalle |
+| --- | --- |
+| Sprint | Sprint 3 |
+| Objetivo | Revisar adherencia, seguimiento de alertas y accesibilidad, y validar la versión a distribuir. |
+| Insumos | Product Backlog, revisión del Sprint 2 y observaciones del tester. |
+| Fecha, modalidad y asistentes | Por confirmar con el equipo. |
+| Velocidad efectiva | Se registra según las historias aceptadas en la revisión. |
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+La asignación de responsables de implementación, pruebas, integración y reporte se confirma en la revisión del equipo. La asignación del Sprint 2 se conserva en su propia sección.
+
+#### 4.2.3.3. Sprint Backlog 3
+
+La siguiente selección se toma del Product Backlog del capítulo II. La aceptación y asignación de tareas se registran con el equipo.
+
+| Historia | Capacidad | Story Points |
+| --- | --- | --- |
+| US-08 | Resumen semanal de adherencia | 3 |
+| US-09 | Alerta de patrón de olvido recurrente | 5 |
+| US-32 | Consulta del historial de adherencia | 3 |
+| US-33 | Identificación de tomas tardías y omitidas | 3 |
+| US-34 | Recomendaciones a partir de patrones | 5 |
+| US-31 | Actualización del seguimiento de una alerta | 3 |
+| US-28 | Configuración de preferencias de notificación | 3 |
+| US-38 | Activación de ayuda de lectura | 3 |
+| US-39 | Configuración de horario de silencio y canales | 3 |
+| US-37 | Reducción de movimiento | 2 |
+| TS-10 | Servicio de cálculo de adherencia y patrones | 8 |
+
+Total planificado según el Product Backlog: 41 Story Points.
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+El corte disponible de Flutter incorpora horarios editables según la receta, la entrada para vincular un familiar existente, el acceso abreviado del adulto mayor y ajustes en el historial de inventario. Se conserva la integración de ambos clientes con los servicios REST de Tata.
+
+| Repositorio | Corte de referencia |
+| --- | --- |
+| Flutter | [v1.0.0, 507e930](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/507e930d9b90afe6cad8cdfb77f9187a3a82a9aa) |
+| Android | [main, d9c3946](https://github.com/vitaHealth-UPC/mobile-android/commit/d9c39460409724468b4233bfb0c739ed2cc46d79) |
+| Web Services | [v1.1.0, 786f8df](https://github.com/vitaHealth-UPC/web-services/commit/786f8df5f82e23e7b17b672a58f25340a6a3bf74) |
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+Flutter completó sus comprobaciones de Android e iOS para el corte publicado. Web Services completó su workflow de compilación y pruebas. La revisión de aceptación por historia y las sesiones con participantes se registran como evidencias separadas.
+
+Enlace a Flutter CI: https://github.com/vitaHealth-UPC/mobile-cross-platform/actions/runs/46071372032
+
+Enlace a Backend CI: https://github.com/vitaHealth-UPC/web-services/actions/runs/45650478726
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+Los recorridos de ejecución comprenden acceso por rol, configuración de pauta, confirmación de tomas, inventario y seguimiento familiar. El video final y las fichas de la sección 4.3 documentan la ejecución y las observaciones de los participantes.
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+El contrato público documenta acceso, vínculos, tratamientos, agenda, inventario, alertas y adherencia. El detalle por operación se registra en la documentación del servicio.
+
+Enlace a Swagger: https://web-services-yzxl.onrender.com/swagger-ui/index.html
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+Las referencias de código para la distribución son Flutter v1.0.0 y Web Services v1.1.0. La evidencia de publicación en GitHub se complementa con la captura Live de Render y el registro de distribución e instalación del APK.
+
+Enlace a la versión Flutter: https://github.com/vitaHealth-UPC/mobile-cross-platform/tree/v1.0.0
+
+Enlace a la versión del backend: https://github.com/vitaHealth-UPC/web-services/tree/v1.1.0
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+La revisión técnica registra la integración de correcciones de los recorridos móviles en las ramas de trabajo y la release. El historial de cada repositorio permite consultar los cambios que sustentan las evidencias anteriores.
+
 ## 4.3. Validation Interviews
 
 Las entrevistas de validación comprenden la interacción de los segmentos objetivo con la landing y la aplicación móvil para contrastar las Hypothesis Statements con el comportamiento de los usuarios.
