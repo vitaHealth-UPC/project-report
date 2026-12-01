@@ -252,12 +252,8 @@ de las actividades por cada entrega.
     - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
 - [Conclusiones](#conclusiones)
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
-    - [Primer hito (AV1): Capítulos I y II](#primer-hito-av1-capítulos-i-y-ii)
-    - [Segundo hito (TB1): Capítulos III y IV y Sprint 1](#segundo-hito-tb1-capítulos-iii-y-iv-y-sprint-1)
-      - [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design-1)
-      - [Capítulo IV: Product Implementation & Validation](#capítulo-iv-product-implementation--validation-1)
-      - [Recomendaciones](#recomendaciones)
-    - [Tercer hito (AV2): Sprint 2](#tercer-hito-av2-sprint-2)
+    - [Conclusiones del proyecto](#conclusiones-del-proyecto)
+    - [Recomendaciones](#recomendaciones)
 - [Video About-the-Product](#video-about-the-product)
 - [Video App Validation](#video-app-validation)
 - [Video About-the-Team](#video-about-the-team)
@@ -287,8 +283,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | --- | --- | --- |
-| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Quispe Pérez, Eder Edu**<br>**AV1:** Investigó y aplicó por primera vez la técnica de las 5W's y 2H's para delimitar la problemática, y se capacitó de forma autónoma en la elaboración de Lean UX Canvas y Lean UX Hypothesis Statements como insumo para el Capítulo I.<br>**TB1:** Aprendió y aplicó GitFlow, Semantic Versioning y Conventional Commits en los repositorios de Tata, investigando sus especificaciones oficiales para documentar la sección 4.1.2, y lideró el aspecto de Integración y release del Sprint 1, coordinando los Pull Requests hacia develop y la publicación de la release v1.0.0 de la aplicación Android.<br>**AV2:** Aplicó prácticas de integración continua para revisar compilaciones y pruebas del Sprint 2.<br>**TB2:** Aporte por confirmar con el integrante (integración y publicación de la versión).<br><br>**Diaz Yurivilca, Sofia**<br>**AV1:** Aprendió a utilizar UXPressia para la elaboración de User Personas, User Journey Maps y Empathy Maps, aplicando por primera vez estas técnicas de Needfinding en un proyecto real.<br>**TB1:** Investigó y aplicó los sistemas de organización, etiquetado y navegación de la Information Architecture para el Capítulo III y lideró el aspecto de Pruebas del Sprint 1, estudiando JUnit, las pruebas de integración con MockMvc y las pruebas instrumentadas de Jetpack Compose para documentar la Testing Suite Evidence, además de consolidar las Development Evidence for Sprint Review.<br>**AV2:** Aplicó Flutter y BLoC en las vistas de adherencia y revisó su navegación accesible.<br>**TB2:** Aporte por confirmar con el integrante (analítica y accesibilidad).<br><br>**Morales Venegas, David Joel**<br>**AV1:** Profundizó de manera autónoma en Domain-Driven Design estratégico (EventStorming, Bounded Context Canvas) para participar en la identificación de los Bounded Contexts candidatos del dominio de Tata.<br>**TB1:** Aplicó Kotlin y Jetpack Compose para implementar flujos de acceso, registro y vinculación en Android, y reforzó Spring Boot, contratos REST y pruebas de dominio para los contextos de Adherence Analytics, Identity & Subscription e Intake Execution.<br>**AV2:** Integró recorridos Flutter con los servicios REST y ajustó tratamientos y vínculos a partir de las pruebas.<br>**TB2:** Aporte por confirmar con el integrante (correcciones de flujos móviles).<br><br>**Cabrera Novoa, Leonardo Moises**<br>**AV1:** Investigó el uso de Miro para Big Picture EventStorming y Domain Message Flows Modeling, aplicando por primera vez Domain Storytelling para representar la colaboración entre Bounded Contexts.<br>**TB1:** Aprendió y aplicó Spring Boot, Docker y Jetpack Compose para implementar el Bounded Context Inventory & Replenishment: agregados con value objects, separación de comandos y consultas, comunicación entre contextos mediante el evento de dominio IntakeConfirmed y una pantalla Android modelada por estados. Además, investigó Google Java Style Guide y Kotlin Coding Conventions para documentar las secciones 4.1.3 y 4.1.4.<br>**AV2:** Implementó persistencia local con Drift, confirmación sin conexión y recordatorios locales.<br>**TB2:** Aporte por confirmar con el integrante (persistencia local y pruebas).<br><br>**Alfaro Mallma, Joaquín Alberto**<br>**AV1:** Se capacitó de forma autónoma en C4 Model (Structurizr) para representar los diagramas de Contexto y Contenedores de la arquitectura de software de Tata, integrando los Bounded Contexts identificados en el diseño estratégico.<br>**TB1:** Aprendió a diseñar en Figma los wireframes y mock-ups del Landing Page para desktop y mobile, aplicando Tata Design Foundations y la arquitectura de información definida, y lideró el aspecto de Reporte del Sprint 1, consolidando la documentación, las evidencias y las referencias del informe.<br>**AV2:** Contrastó la documentación de arquitectura y la trazabilidad de historias entre Android y Flutter.<br>**TB2:** Aporte por confirmar con el integrante (documentación y evaluación de usabilidad).<br><br>**Velasquez Laquihuanaco, Eduardo David**<br>**AV1:** Investigó patrones de relación de Domain-Driven Design (Customer/Supplier, Conformist, Shared Kernel, Anti-Corruption Layer) para sustentar las decisiones tomadas en el Context Mapping del proyecto.<br>**TB1:** Aprendió y aplicó Spring Boot, OpenAPI con Swagger, Docker, Render y PostgreSQL en Neon para implementar y desplegar el backend de Tata (autenticación mediante PIN, cuenta y sesión del familiar, vinculación de cuidado, medicamentos y tratamientos, y generación de agenda de tomas), documentando los endpoints y la evidencia de despliegue; además redactó las Style Guidelines, los SEO Tags y la configuración del entorno de desarrollo.<br>**AV2:** Integró los flujos de tratamientos, preferencias y seguimiento familiar en Flutter y documentó sus contratos.<br>**TB2:** Aporte por confirmar con el integrante (contratos y despliegue de servicios). | Actualizar conceptos y conocimientos necesarios para el proyecto ha permitido que cada integrante del equipo emplee, de manera autónoma, estrategias de aprendizaje como la investigación dirigida, el prototipado y la aplicación práctica inmediata. Gracias a esto, el equipo logró incorporar nuevas técnicas de Lean UX, Needfinding, Domain-Driven Design estratégico y C4 Model directamente en las entregas del proyecto Tata. En el TB1 el equipo amplió ese aprendizaje al diseño de interfaces y arquitectura de información con Figma, a la implementación modular con Kotlin, Jetpack Compose y Spring Boot, al despliegue con Docker, Render y GitHub Actions, y a las prácticas de GitFlow, Semantic Versioning y Conventional Commits, aplicándolos de inmediato en el Sprint 1 y documentando las fuentes en la Bibliografía. En el AV2 el equipo incorporó Flutter con BLoC, persistencia local con Drift y pruebas de widgets para construir la aplicación multiplataforma sobre los mismos contratos REST, y aplicó esos conocimientos en el Sprint 2. |
-| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Quispe Pérez, Eder Edu**<br>**AV1:** Reconoció que la validación de los Problem Statements y Hypothesis Statements de Lean UX requerirá, en entregas posteriores, aprender técnicas de análisis cuantitativo de datos de uso que aún no domina.<br>**TB1:** Reconoció que, para sostener la integración del equipo, debe profundizar en la automatización de releases con GitHub Actions y en la revisión de código; como plan, propuso estandarizar desde el Sprint 2 los nombres de ramas y los mensajes de commit en los tres repositorios.<br>**AV2:** Identificó la necesidad de comprobar la disponibilidad del servicio y distinguirla del resultado de CI antes de una entrega.<br>**TB2:** Aporte por confirmar con el integrante (verificación del despliegue y distribución).<br><br>**Diaz Yurivilca, Sofia**<br>**AV1:** Identificó que necesitará profundizar en frameworks de frontend (Angular o Vue) para implementar en próximas entregas las interfaces accesibles definidas en el diseño de la aplicación.<br>**TB1:** Reconoció que debe ampliar su dominio de pruebas automatizadas de interfaz y de accesibilidad para cubrir los estados de pantalla que el Sprint 1 aún no verifica; como plan, propuso incorporarlas al pipeline de CI durante el Sprint 2.<br>**AV2:** Identificó la necesidad de comprobar la navegación accesible y los estados sin datos al modificar las vistas.<br>**TB2:** Aporte por confirmar con el integrante (validación de accesibilidad con usuarios).<br><br>**Morales Venegas, David Joel**<br>**AV1:** Reconoció que el Spike de reconocimiento de voz (SP-01) exigirá investigar de forma autónoma alternativas de Speech-to-Text en español antes de poder implementarlo.<br>**TB1:** Consolidó el aprendizaje de arquitectura modular, separación por Bounded Context y validación visual de interfaces mediante capturas del emulador, integrando los resultados con la documentación del Sprint 1.<br>**AV2:** Identificó la necesidad de complementar las pruebas automatizadas con recorridos completos en dispositivo.<br>**TB2:** Aporte por confirmar con el integrante (revisión de recorridos completos y paridad móvil).<br><br>**Cabrera Novoa, Leonardo Moises**<br>**AV1:** Identificó la necesidad de aprender Kotlin Multiplatform o Flutter para poder construir la aplicación móvil multiplataforma en los siguientes sprints.<br>**TB1:** Reconoció que, para llevar Tata a producción, necesita profundizar en pruebas de interfaz instrumentadas con Jetpack Compose y en la observabilidad de servicios desplegados. Como plan, se propuso agregar en el Sprint 2 pruebas de interfaz para los estados de la pantalla de inventario y ejecutarlas en el pipeline de GitHub Actions del repositorio móvil, en línea con su objetivo SMART de publicar una aplicación móvil propia.<br>**AV2:** Identificó la necesidad de probar sincronización y recordatorios bajo las restricciones de cada dispositivo.<br>**TB2:** Aporte por confirmar con el integrante (pruebas de sincronización y segundo plano).<br><br>**Alfaro Mallma, Joaquín Alberto**<br>**AV1:** Reconoció que deberá profundizar en Spring Boot y en el despliegue de servicios REST en la nube para implementar el backend descrito en el diseño de arquitectura.<br>**TB1:** Reconoció que necesita profundizar en las pautas de accesibilidad WCAG 2.1 y en las heurísticas de usabilidad para validar el diseño con adultos mayores en las Validation Interviews, y en la redacción de documentación con referencias académicas en APA 7.<br>**AV2:** Identificó la necesidad de aplicar criterios heurísticos a las tareas observadas y respaldar cada hallazgo con evidencia.<br>**TB2:** Aporte por confirmar con el integrante (análisis de evidencias de entrevistas).<br><br>**Velasquez Laquihuanaco, Eduardo David**<br>**AV1:** Identificó que necesitará investigar mecanismos de ejecución en segundo plano en aplicaciones móviles (Spike SP-03) para que los recordatorios de Tata funcionen de forma confiable.<br>**TB1:** Reconoció que debe profundizar en la seguridad de las APIs (gestión de credenciales y consentimiento) y en la observabilidad del backend desplegado; como plan, propuso revisar en el Sprint 2 los controles de acceso de los endpoints y el registro de errores del servicio.<br>**AV2:** Identificó la necesidad de revisar juntos los cambios de contratos REST y su efecto en ambos clientes.<br>**TB2:** Aporte por confirmar con el integrante (compatibilidad de contratos y observabilidad). | El equipo reconoce que el desarrollo de Tata requerirá, en entregas futuras, adquirir conocimientos adicionales no cubiertos en clase, como el reconocimiento de voz en español, la detección de patrones de omisión y la ejecución en segundo plano en aplicaciones móviles. Estas necesidades ya fueron anticipadas mediante la definición de los Spike Stories (SP-01, SP-02, SP-03) dentro del Product Backlog, lo que evidencia que el equipo asume el aprendizaje permanente como parte integral del ciclo de vida del proyecto. Tras el Sprint 1, los integrantes identificaron nuevas necesidades pruebas de interfaz y de accesibilidad automatizadas, automatización de releases, seguridad y observabilidad de las APIs, y validación con adultos mayores mediante heurísticas y las convirtieron en planes concretos para el Sprint 2, lo que confirma que el equipo gestiona su aprendizaje de forma continua y autónoma. Tras el Sprint 2, el reporte del tester mostró la necesidad de validar los recorridos completos en dispositivos y de mantener la paridad entre Android y Flutter, necesidades que el equipo incorpora a la planificación del trabajo final. |
+| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Quispe Pérez, Eder Edu**<br>**AV1:** Investigó y aplicó por primera vez la técnica de las 5W's y 2H's para delimitar la problemática, y se capacitó de forma autónoma en la elaboración de Lean UX Canvas y Lean UX Hypothesis Statements como insumo para el Capítulo I.<br>**TB1:** Aprendió y aplicó GitFlow, Semantic Versioning y Conventional Commits en los repositorios de Tata, investigando sus especificaciones oficiales para documentar la sección 4.1.2, y lideró el aspecto de Integración y release del Sprint 1, coordinando los Pull Requests hacia develop y la publicación de la release v1.0.0 de la aplicación Android.<br>**AV2:** Aplicó prácticas de integración continua para revisar compilaciones y pruebas del Sprint 2.<br>**TB2:** Línea de trabajo prevista: revisar la trazabilidad de las evidencias de integración y publicación.<br><br>**Diaz Yurivilca, Sofia**<br>**AV1:** Aprendió a utilizar UXPressia para la elaboración de User Personas, User Journey Maps y Empathy Maps, aplicando por primera vez estas técnicas de Needfinding en un proyecto real.<br>**TB1:** Investigó y aplicó los sistemas de organización, etiquetado y navegación de la Information Architecture para el Capítulo III y lideró el aspecto de Pruebas del Sprint 1, estudiando JUnit, las pruebas de integración con MockMvc y las pruebas instrumentadas de Jetpack Compose para documentar la Testing Suite Evidence, además de consolidar las Development Evidence for Sprint Review.<br>**AV2:** Aplicó Flutter y BLoC en las vistas de adherencia y revisó su navegación accesible.<br>**TB2:** Aplicó BLoC y consultas REST para presentar resúmenes e historial de adherencia.<br><br>**Morales Venegas, David Joel**<br>**AV1:** Profundizó de manera autónoma en Domain-Driven Design estratégico (EventStorming, Bounded Context Canvas) para participar en la identificación de los Bounded Contexts candidatos del dominio de Tata.<br>**TB1:** Aplicó Kotlin y Jetpack Compose para implementar flujos de acceso, registro y vinculación en Android, y reforzó Spring Boot, contratos REST y pruebas de dominio para los contextos de Adherence Analytics, Identity & Subscription e Intake Execution.<br>**AV2:** Integró recorridos Flutter con los servicios REST y ajustó tratamientos y vínculos a partir de las pruebas.<br>**TB2:** Ajustó horarios prescritos, vinculación de cuidadores e inventario a partir de observaciones de uso.<br><br>**Cabrera Novoa, Leonardo Moises**<br>**AV1:** Investigó el uso de Miro para Big Picture EventStorming y Domain Message Flows Modeling, aplicando por primera vez Domain Storytelling para representar la colaboración entre Bounded Contexts.<br>**TB1:** Aprendió y aplicó Spring Boot, Docker y Jetpack Compose para implementar el Bounded Context Inventory & Replenishment: agregados con value objects, separación de comandos y consultas, comunicación entre contextos mediante el evento de dominio IntakeConfirmed y una pantalla Android modelada por estados. Además, investigó Google Java Style Guide y Kotlin Coding Conventions para documentar las secciones 4.1.3 y 4.1.4.<br>**AV2:** Implementó persistencia local con Drift, confirmación sin conexión y recordatorios locales.<br>**TB2:** Aplicó persistencia con Drift para conservar las referencias de medicamentos y tratamientos al confirmar sin conexión.<br><br>**Alfaro Mallma, Joaquín Alberto**<br>**AV1:** Se capacitó de forma autónoma en C4 Model (Structurizr) para representar los diagramas de Contexto y Contenedores de la arquitectura de software de Tata, integrando los Bounded Contexts identificados en el diseño estratégico.<br>**TB1:** Aprendió a diseñar en Figma los wireframes y mock-ups del Landing Page para desktop y mobile, aplicando Tata Design Foundations y la arquitectura de información definida, y lideró el aspecto de Reporte del Sprint 1, consolidando la documentación, las evidencias y las referencias del informe.<br>**AV2:** Contrastó la documentación de arquitectura y la trazabilidad de historias entre Android y Flutter.<br>**TB2:** Línea de trabajo prevista: consolidar la trazabilidad entre el Product Backlog y las evidencias del informe.<br><br>**Velasquez Laquihuanaco, Eduardo David**<br>**AV1:** Investigó patrones de relación de Domain-Driven Design (Customer/Supplier, Conformist, Shared Kernel, Anti-Corruption Layer) para sustentar las decisiones tomadas en el Context Mapping del proyecto.<br>**TB1:** Aprendió y aplicó Spring Boot, OpenAPI con Swagger, Docker, Render y PostgreSQL en Neon para implementar y desplegar el backend de Tata (autenticación mediante PIN, cuenta y sesión del familiar, vinculación de cuidado, medicamentos y tratamientos, y generación de agenda de tomas), documentando los endpoints y la evidencia de despliegue; además redactó las Style Guidelines, los SEO Tags y la configuración del entorno de desarrollo.<br>**AV2:** Integró los flujos de tratamientos, preferencias y seguimiento familiar en Flutter y documentó sus contratos.<br>**TB2:** Aplicó las preferencias de accesibilidad y notificación y desarrolló vistas de seguimiento familiar. | **AV1:** El equipo aplicó Lean UX, Needfinding y DDD al planteamiento del producto.<br>**TB1:** Aplicó lo aprendido al diseño accesible, la arquitectura modular y la implementación nativa.<br>**AV2:** Incorporó Flutter, BLoC y persistencia local sobre los contratos compartidos.<br>**TB2:** Aplicó estos conocimientos al seguimiento de adherencia, las preferencias y la revisión de los recorridos de tratamiento y vinculación. |
+| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Quispe Pérez, Eder Edu**<br>**AV1:** Reconoció que la validación de los Problem Statements y Hypothesis Statements de Lean UX requerirá, en entregas posteriores, aprender técnicas de análisis cuantitativo de datos de uso que aún no domina.<br>**TB1:** Reconoció que, para sostener la integración del equipo, debe profundizar en la automatización de releases con GitHub Actions y en la revisión de código; como plan, propuso estandarizar desde el Sprint 2 los nombres de ramas y los mensajes de commit en los tres repositorios.<br>**AV2:** Identificó la necesidad de comprobar la disponibilidad del servicio y distinguirla del resultado de CI antes de una entrega.<br>**TB2:** Línea de aprendizaje: la verificación de versiones publicadas e instaladas.<br><br>**Diaz Yurivilca, Sofia**<br>**AV1:** Identificó que necesitará profundizar en frameworks de frontend (Angular o Vue) para implementar en próximas entregas las interfaces accesibles definidas en el diseño de la aplicación.<br>**TB1:** Reconoció que debe ampliar su dominio de pruebas automatizadas de interfaz y de accesibilidad para cubrir los estados de pantalla que el Sprint 1 aún no verifica; como plan, propuso incorporarlas al pipeline de CI durante el Sprint 2.<br>**AV2:** Identificó la necesidad de comprobar la navegación accesible y los estados sin datos al modificar las vistas.<br>**TB2:** Línea de aprendizaje: la evaluación de tendencias y estados vacíos en distintos periodos.<br><br>**Morales Venegas, David Joel**<br>**AV1:** Reconoció que el Spike de reconocimiento de voz (SP-01) exigirá investigar de forma autónoma alternativas de Speech-to-Text en español antes de poder implementarlo.<br>**TB1:** Consolidó el aprendizaje de arquitectura modular, separación por Bounded Context y validación visual de interfaces mediante capturas del emulador, integrando los resultados con la documentación del Sprint 1.<br>**AV2:** Identificó la necesidad de complementar las pruebas automatizadas con recorridos completos en dispositivo.<br>**TB2:** Identificó la necesidad de probar los recorridos de tratamiento y vínculo con ambos roles.<br><br>**Cabrera Novoa, Leonardo Moises**<br>**AV1:** Identificó la necesidad de aprender Kotlin Multiplatform o Flutter para poder construir la aplicación móvil multiplataforma en los siguientes sprints.<br>**TB1:** Reconoció que, para llevar Tata a producción, necesita profundizar en pruebas de interfaz instrumentadas con Jetpack Compose y en la observabilidad de servicios desplegados. Como plan, se propuso agregar en el Sprint 2 pruebas de interfaz para los estados de la pantalla de inventario y ejecutarlas en el pipeline de GitHub Actions del repositorio móvil, en línea con su objetivo SMART de publicar una aplicación móvil propia.<br>**AV2:** Identificó la necesidad de probar sincronización y recordatorios bajo las restricciones de cada dispositivo.<br>**TB2:** Línea de aprendizaje: la verificación de reintentos sin duplicar confirmaciones.<br><br>**Alfaro Mallma, Joaquín Alberto**<br>**AV1:** Reconoció que deberá profundizar en Spring Boot y en el despliegue de servicios REST en la nube para implementar el backend descrito en el diseño de arquitectura.<br>**TB1:** Reconoció que necesita profundizar en las pautas de accesibilidad WCAG 2.1 y en las heurísticas de usabilidad para validar el diseño con adultos mayores en las Validation Interviews, y en la redacción de documentación con referencias académicas en APA 7.<br>**AV2:** Identificó la necesidad de aplicar criterios heurísticos a las tareas observadas y respaldar cada hallazgo con evidencia.<br>**TB2:** Línea de aprendizaje: el análisis de observaciones de uso mediante heurísticas.<br><br>**Velasquez Laquihuanaco, Eduardo David**<br>**AV1:** Identificó que necesitará investigar mecanismos de ejecución en segundo plano en aplicaciones móviles (Spike SP-03) para que los recordatorios de Tata funcionen de forma confiable.<br>**TB1:** Reconoció que debe profundizar en la seguridad de las APIs (gestión de credenciales y consentimiento) y en la observabilidad del backend desplegado; como plan, propuso revisar en el Sprint 2 los controles de acceso de los endpoints y el registro de errores del servicio.<br>**AV2:** Identificó la necesidad de revisar juntos los cambios de contratos REST y su efecto en ambos clientes.<br>**TB2:** Línea de aprendizaje: las pruebas de preferencias de accesibilidad y notificación en dispositivo. | **AV1:** El equipo identificó temas de aprendizaje en voz, patrones y ejecución en segundo plano.<br>**TB1:** Reconoció la necesidad de profundizar en accesibilidad, pruebas y despliegue.<br>**AV2:** Identificó la importancia de comprobar los recorridos completos en dispositivo.<br>**TB2:** Identificó como áreas de aprendizaje la verificación de la distribución, el comportamiento sin conexión y la evaluación de uso. |
 
 
 ---
@@ -6699,6 +6695,8 @@ Al guardar las variables nuevas, Render lanzó el despliegue (*Trigger: Environm
 
 *Figura 13. Render: despliegue exitoso del commit `9f6fd73` (release `v2.0.0`) y servicio en estado Live.*
 
+[IMAGEN 10]
+
 **Commits de despliegue del Sprint**
 
 Estos son los commits que cambian lo que se construye y se despliega en este Sprint: el release del backend que se publica en Render y el flujo de integración continua de la aplicación Flutter.
@@ -6753,39 +6751,45 @@ https://github.com/vitaHealth-UPC/mobile-cross-platform/commits/main/
 
 #### 4.2.3.1. Sprint Planning 3
 
-El Sprint 3 se centra en completar las funciones del Product Backlog, verificar los recorridos de ambos clientes móviles y preparar la distribución de Tata para la Release Review.
+El Sprint 3 se centra en adherencia, seguimiento de alertas, accesibilidad y preparación de la versión de entrega.
 
 | Campo | Detalle |
 | --- | --- |
-| Sprint | Sprint 3 |
-| Objetivo | Revisar adherencia, seguimiento de alertas y accesibilidad, y validar la versión a distribuir. |
-| Insumos | Product Backlog, revisión del Sprint 2 y observaciones del tester. |
-| Fecha, modalidad y asistentes | Por confirmar con el equipo. |
-| Velocidad efectiva | Se registra según las historias aceptadas en la revisión. |
+| Fecha propuesta | 26/11/2026 |
+| Hora y modalidad propuestas | 19:00, hora de Perú, vía reunión virtual |
+| Integrantes convocados | Eder Quispe, Sofía Diaz, David Morales, Leonardo Cabrera, Joaquín Alfaro y Eduardo Velasquez |
+| Insumos | Product Backlog, revisión del Sprint 2 y observaciones del tester |
+| Capacidad planificada | 41 Story Points |
+| Velocidad efectiva | [RESULTADO 1] |
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
-La asignación de responsables de implementación, pruebas, integración y reporte se confirma en la revisión del equipo. La asignación del Sprint 2 se conserva en su propia sección.
+| Aspecto | Responsable propuesto | Colaboración propuesta |
+| --- | --- | --- |
+| Adherencia y visualización | Sofía Diaz | David Morales |
+| Alertas, accesibilidad y preferencias | Eduardo Velasquez | Sofía Diaz y David Morales |
+| Ejecución móvil y sincronización | Leonardo Cabrera | David Morales |
+| Integración, API y distribución | David Morales | Eduardo Velasquez y Eder Quispe |
+| Informe y evidencias de validación | Joaquín Alfaro | Eder Quispe y el equipo |
 
 #### 4.2.3.3. Sprint Backlog 3
 
-La siguiente selección se toma del Product Backlog del capítulo II. La aceptación y asignación de tareas se registran con el equipo.
+| Historia | Tarea del Sprint | Responsable previsto | SP | Evidencia de implementación |
+| --- | --- | --- | ---: | --- |
+| US-08 | Mostrar el resumen semanal en el perfil familiar | Sofía Diaz | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/911a8a2) |
+| US-09 | Mostrar el patrón recurrente y su recomendación | Sofía Diaz | 5 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/643caf1) |
+| US-32 | Consultar y mostrar el historial por periodo | Sofía Diaz | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/9f4fd4e) |
+| US-33 | Distinguir tomas tardías y omitidas en el historial | Sofía Diaz | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/341810e) |
+| US-34 | Presentar recomendaciones asociadas a patrones | Sofía Diaz | 5 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/643caf1) |
+| US-31 | Actualizar el seguimiento desde el detalle de alertas | Eduardo Velasquez | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/efc6d20) |
+| US-28 | Consultar y guardar preferencias de notificación | Eduardo Velasquez | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) |
+| US-38 | Activar la ayuda de lectura desde accesibilidad | Eduardo Velasquez | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) |
+| US-39 | Configurar horas de silencio y canales | Eduardo Velasquez | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) |
+| US-37 | Aplicar la preferencia de reducción de movimiento | Eduardo Velasquez | 2 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) |
+| TS-10 | Calcular y exponer los resúmenes y patrones de adherencia | David Morales | 8 | [Código del servicio](https://github.com/vitaHealth-UPC/web-services/commit/f362d4c) |
+| **Total** | | | **41** | **11 historias con referencia técnica** |
 
-| Historia | Capacidad | Story Points |
-| --- | --- | --- |
-| US-08 | Resumen semanal de adherencia | 3 |
-| US-09 | Alerta de patrón de olvido recurrente | 5 |
-| US-32 | Consulta del historial de adherencia | 3 |
-| US-33 | Identificación de tomas tardías y omitidas | 3 |
-| US-34 | Recomendaciones a partir de patrones | 5 |
-| US-31 | Actualización del seguimiento de una alerta | 3 |
-| US-28 | Configuración de preferencias de notificación | 3 |
-| US-38 | Activación de ayuda de lectura | 3 |
-| US-39 | Configuración de horario de silencio y canales | 3 |
-| US-37 | Reducción de movimiento | 2 |
-| TS-10 | Servicio de cálculo de adherencia y patrones | 8 |
-
-Total planificado según el Product Backlog: 41 Story Points.
+La aceptación de cada historia se registra en la revisión del Sprint. La velocidad efectiva corresponde a la suma de los puntos aceptados. La matriz de la sección 4.2.2.3 reúne las referencias de las 45 historias móviles (US-01 a US-45). Las cinco historias restantes (US-46 a US-50) corresponden a la landing y abarcan la propuesta de valor, las funcionalidades, los planes, el acceso a registro o contacto y el diseño adaptable. Las tareas técnicas y los spikes se registran en el Product Backlog.
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
@@ -6799,25 +6803,35 @@ El corte disponible de Flutter incorpora horarios editables según la receta, la
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-Flutter completó sus comprobaciones de Android e iOS para el corte publicado. Web Services completó su workflow de compilación y pruebas. La revisión de aceptación por historia y las sesiones con participantes se registran como evidencias separadas.
+GitHub Actions completó las comprobaciones de Flutter, Android nativo y Web Services para los cortes de esta revisión.
 
 Enlace a Flutter CI: https://github.com/vitaHealth-UPC/mobile-cross-platform/actions/runs/46071372032
 
 Enlace a Backend CI: https://github.com/vitaHealth-UPC/web-services/actions/runs/45650478726
 
+Enlace a Android CI: https://github.com/vitaHealth-UPC/mobile-android/actions/runs/45280457921
+
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-Los recorridos de ejecución comprenden acceso por rol, configuración de pauta, confirmación de tomas, inventario y seguimiento familiar. El video final y las fichas de la sección 4.3 documentan la ejecución y las observaciones de los participantes.
+Los recorridos de ejecución comprenden acceso por rol, configuración de pauta, confirmación de tomas, inventario y seguimiento familiar. Las tareas de validación con participantes se describen en la sección 4.3.
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
-El contrato público documenta acceso, vínculos, tratamientos, agenda, inventario, alertas y adherencia. El detalle por operación se registra en la documentación del servicio.
+El contrato OpenAPI consultado el 01/12/2026 publica 91 operaciones de acceso, vínculos, tratamientos, agenda, inventario, alertas, adherencia y preferencias.
+
+Enlace a OpenAPI: https://web-services-yzxl.onrender.com/v3/api-docs
 
 Enlace a Swagger: https://web-services-yzxl.onrender.com/swagger-ui/index.html
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-Las referencias de código para la distribución son Flutter v1.0.0 y Web Services v1.1.0. La evidencia de publicación en GitHub se complementa con la captura Live de Render y el registro de distribución e instalación del APK.
+El 01/12/2026 la landing respondió con HTTP 200 y el endpoint /health del backend devolvió el estado UP. Las versiones de referencia son Flutter v1.0.0 y Web Services v1.1.0.
+
+Enlace a la landing: https://vitahealth-upc.github.io/landing-page/
+
+Enlace a estado del backend: https://web-services-yzxl.onrender.com/health
+
+[RESULTADO 2]
 
 Enlace a la versión Flutter: https://github.com/vitaHealth-UPC/mobile-cross-platform/tree/v1.0.0
 
@@ -6825,7 +6839,11 @@ Enlace a la versión del backend: https://github.com/vitaHealth-UPC/web-services
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
-La revisión técnica registra la integración de correcciones de los recorridos móviles en las ramas de trabajo y la release. El historial de cada repositorio permite consultar los cambios que sustentan las evidencias anteriores.
+En Flutter se integraron los ajustes de tratamiento, vinculación e inventario en develop y se publicaron en main mediante la rama de release.
+
+Enlace a integración en develop: https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/46029f5
+
+Enlace a integración en main: https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/507e930
 
 ## 4.3. Validation Interviews
 
@@ -7365,36 +7383,18 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 
 ## Conclusiones y recomendaciones
 
-### Primer hito (AV1): Capítulos I y II
+### Conclusiones del proyecto
 
-Las entrevistas a los dos segmentos confirmaron el problema que planteamos en el Lean UX Problem Statement (Gothelf & Seiden, 2021): el 100% de los adultos mayores olvidó alguna toma y el 100% de los familiares sintió incertidumbre sobre si su familiar cumplía el tratamiento. Esto coincide con la literatura sobre las barreras de adherencia (Gellad et al., 2011; Organización Mundial de la Salud [OMS], 2004) y con las cifras de población adulta mayor del Instituto Nacional de Estadística e Informática [INEI] (2024). Las revisiones recientes indican que las aplicaciones y los recordatorios mejoran la adherencia, sobre todo si involucran a los cuidadores (Amato et al., 2026; Lanke et al., 2025). Por eso mantenemos nuestras hipótesis, aunque todavía falta contrastarlas con datos de uso en las Validation Interviews. Además, ningún competidor directo combina accesibilidad extrema para el adulto mayor con anticipación de olvidos. Con Domain-Driven Design (Evans, 2003), EventStorming (Brandolini, 2021) y el modelo C4 (Brown, 2023) definimos nueve Bounded Contexts que sustentan el diseño táctico y la arquitectura.
+Tata integra la gestión del tratamiento, los recordatorios y la confirmación de tomas con el seguimiento familiar. La aplicación adapta la experiencia a cada rol y permite que el adulto mayor autorice el acceso de sus cuidadores.
 
-### Segundo hito (TB1): Capítulos III y IV y Sprint 1
+Los clientes Android y Flutter comparten un servicio que centraliza las reglas del tratamiento y los permisos de acceso. Las pruebas técnicas permiten comprobar el funcionamiento de los recorridos y orientar la evaluación de la experiencia de uso.
 
-#### Capítulo III: Solution UI/UX Design
+### Recomendaciones
 
-- Unificamos las Style Guidelines en *Tata Design Foundations* (paleta, tipografías DM Serif Display e Inter, grid de 8 dp, área táctil mínima de 44 × 44 dp y CTA principal de 56-64 dp), que usamos igual en el Landing Page y en la app. Mantiene un contraste mínimo de 4.5:1 y estados que no dependen solo del color, según WCAG 2.1 (World Wide Web Consortium [W3C], 2018) y las recomendaciones de diseño para adultos mayores (Amouzadeh et al., 2025).
-- La Information Architecture separa tres experiencias: adulto mayor, familiar o cuidador y visitante del Landing Page (Rosenfeld et al., 2015). Así el adulto mayor toma menos decisiones y el familiar conserva la profundidad que necesita (Nielsen, 1994).
-- La app quedó diseñada en 70 pantallas funcionales, con wireframes, mock-ups y prototipo en Figma (Figma, s. f.), y 16 wireflow diagrams. Incluimos también los estados de validación, bloqueo y falta de datos, no solo los casos exitosos.
-
-#### Capítulo IV: Product Implementation & Validation
-
-- Para los tres repositorios usamos GitFlow (Driessen, 2010), Semantic Versioning (Preston-Werner, s. f.) y Conventional Commits (Conventional Commits, s. f.), con una rama por historia.
-- Cada lenguaje tiene su guía de estilo (Google, s. f.-b; JetBrains, s. f.; Dart Team, s. f.; Cucumber, s. f.). En el Sprint 1 quedaron desviaciones, como la indentación mixta en Java y el prefijo `I` en algunos repositorios, que corregiremos en el Sprint 2.
-- Desplegamos el Landing Page en GitHub Pages (GitHub, s. f.-b), los Web Services como imagen Docker (Docker Inc., s. f.) en Render con PostgreSQL en Neon (Render, s. f.; Neon, s. f.), y la app Android con Firebase App Distribution (Google, s. f.-a).
-- En el Sprint 1 (Schwaber & Sutherland, 2020) programamos 25 historias (81 Story Points). El Landing Page quedó publicado en español e inglés, el backend se organizó como monolito modular por Bounded Context (Al-Qora'n & Al-Said Ahmad, 2025) con pruebas automatizadas y CI (GitHub, s. f.-a), y la app Android se construyó de forma modular con Jetpack Compose (Google, s. f.-c) y vistas conectadas a los endpoints documentados con OpenAPI (SmartBear Software, s. f.).
-- Los analíticos registran 216 commits en `develop` entre los tres repositorios (Landing Page 40, Web Services 83 y app Android 93), integrados mediante Pull Request.
-
-#### Recomendaciones
-
-- Evaluar la experiencia con adultos mayores y familiares en las Validation Interviews, con la evaluación heurística de usabilidad (Nielsen, 1994).
-- Mantener responsabilidades claras entre módulos, convenciones de código uniformes, pruebas automatizadas y revisión de código.
-- Proteger los datos personales con control de acceso, consentimiento informado y credenciales seguras.
-- Documentar las decisiones del proyecto y compartir el conocimiento entre los integrantes.
-
-### Cuarto hito (TB2): Sprint 3
-
-La versión de Tata reúne acceso por rol, gestión de tratamientos e inventario, confirmación de tomas y seguimiento familiar sobre un servicio compartido. Las correcciones de Flutter aclaran la diferencia entre una pauta por intervalo y una pauta con horas indicadas, y permiten vincular otros cuidadores a un perfil existente mediante autorización del adulto. El trabajo de integración y las comprobaciones de compilación y pruebas dejan una versión identificable para la revisión del producto. La experiencia de uso se sustenta por separado con las sesiones y resultados de la sección 4.3.
+- Evaluar periódicamente la claridad de los recorridos principales con adultos mayores y cuidadores.
+- Verificar el funcionamiento en dispositivos con distintas condiciones de conectividad y configuraciones de accesibilidad.
+- Mantener controles de acceso, consentimiento y protección de datos personales en todo el ciclo de uso.
+- Acompañar los cambios en las aplicaciones y los servicios con pruebas de integración, revisión de código y documentación.
 
 ---
 
