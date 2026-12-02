@@ -1479,17 +1479,29 @@ Enlace a OpenAPI: https://web-services-yzxl.onrender.com/v3/api-docs
 
 Enlace a Swagger: https://web-services-yzxl.onrender.com/swagger-ui/index.html
 
+La sección 4.2.2.7 muestra la interfaz de Swagger y ejemplos de las operaciones del servicio.
+
+Enlace a la [captura de Swagger del Sprint 2](assets/sprint2/swagger-closing-ops.png).
+
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
 El 01/12/2026 la landing respondió con HTTP 200 y el endpoint /health del backend devolvió el estado UP. Las versiones de referencia son Flutter v1.0.0 y Web Services v1.1.0.
 
 Enlace a la landing: https://vitahealth-upc.github.io/landing-page/
 
+<p align="center"><img src="assets/sprint3/landing-sprint3.png" alt="Página de inicio de Tata desplegada en GitHub Pages" width="960"></p>
+
+*Figura. Landing de Tata publicada en GitHub Pages.*
+
 Enlace a estado del backend: https://web-services-yzxl.onrender.com/health
 
 El APK Android de Flutter v1.0.0 se distribuye mediante GitHub Releases. El paquete se generó a partir del commit `507e930`, utiliza la firma de depuración del proyecto y se instaló el 01/12/2026 en un emulador con Android 15.
 
 Enlace a la descarga del APK: https://github.com/vitaHealth-UPC/mobile-cross-platform/releases/download/v1.0.0/tata-flutter-v1.0.0-507e930.apk
+
+<p align="center"><img src="assets/sprint3/flutter-release.png" alt="Release de Flutter v1.0.0 en GitHub con el APK del commit 507e930" width="960"></p>
+
+*Figura. Distribución del APK de Tata en GitHub Releases.*
 
 SHA-256: `e8f1f922214a712efb86b5bf5b6a82dea6bb6821bc819fd6dce56afdea328d01`
 
@@ -1504,6 +1516,10 @@ En Flutter se integraron los ajustes de tratamiento, vinculación e inventario e
 Enlace a integración en develop: https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/46029f5
 
 Enlace a integración en main: https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/507e930
+
+<p align="center"><img src="assets/sprint3/flutter-integration.png" alt="Commit 507e930 en main con 46029f5 como uno de sus padres y dos comprobaciones aprobadas" width="960"></p>
+
+*Figura. Integración de Flutter en main. GitHub muestra el commit 46029f5 como uno de los padres del merge y dos comprobaciones aprobadas.*
 
 ## 4.3. Validation Interviews
 
