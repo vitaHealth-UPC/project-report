@@ -6529,7 +6529,9 @@ Las siguientes capturas muestran los recorridos de acceso, registro, agenda, seg
 
 *Figura. Registro de medicamento, preferencias de accesibilidad e historial de adherencia en Flutter.*
 
-**Video de ejecución**
+**Video de ejecución en Android nativa**
+
+El video presenta el recorrido por la aplicación Android nativa (Kotlin) conectada a los Web Services en Render. Muestra el seguimiento de familiares, el registro de medicamentos y tratamientos con horarios y recordatorios, el acceso del adulto mayor con código y PIN, la confirmación por voz, la agenda semanal, las alertas y el resumen familiar. La grabación de Flutter se presenta en la sección 4.2.3.6.
 
 <p align="center">
   <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQC--Tje4r_1TZOlDkHgd0rlAWqwijhKHMg_A8mfEWLyf8s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LRx9mR">
@@ -6537,9 +6539,11 @@ Las siguientes capturas muestran los recorridos de acceso, registro, agenda, seg
   </a>
 </p>
 
-*Figura. Video de ejecución del Sprint 2: recorrido por la aplicación Android nativa (Kotlin) conectada a los Web Services en Render. Muestra el seguimiento de familiares, el registro de medicamentos y tratamientos con horarios y recordatorios, el acceso del adulto mayor con código y PIN, la confirmación por voz, la agenda semanal, las alertas y el resumen familiar.*
+*Figura. Demostración de Tata en Android nativa, Sprint 2.*
 
-Enlace a video: [Video de ejecución del Sprint 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQC--Tje4r_1TZOlDkHgd0rlAWqwijhKHMg_A8mfEWLyf8s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LRx9mR) (duración: 4:15).
+Enlace a video en OneDrive: [Demostración de Android nativa](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQC--Tje4r_1TZOlDkHgd0rlAWqwijhKHMg_A8mfEWLyf8s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LRx9mR)
+
+Duración: `4:15`.
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -6850,7 +6854,9 @@ La revisión de ejecución comprende la instalación de la aplicación, la naveg
 | Emulador con Android 15, APK `507e930` | Abrir «Comenzar» | Se mostró la presentación de Tata y sus funcionalidades. |
 | Teléfono físico, sesión de validación 1 | Confirmar una toma por voz | La aplicación registró la toma. El participante completó la acción con indicaciones del moderador en 17 segundos. |
 
-**Video de ejecución**
+**Video de ejecución en Flutter**
+
+El video presenta el recorrido por la aplicación multiplataforma (Flutter) conectada a los Web Services en Render. Muestra la elección de plan, el inicio de sesión del cuidador, el registro y la invitación del adulto mayor con su consentimiento y PIN, el registro de medicamentos y tratamientos con aviso si no se toma, la confirmación por voz, el resumen familiar y el inventario con reposición. La grabación de Android nativa se presenta en la sección 4.2.2.6.
 
 <p align="center">
   <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQB9BpzSry40Sr7otAG2MzNYAUtkBM64A0uPu8C9J7dYeXk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GWRHJe">
@@ -6858,9 +6864,11 @@ La revisión de ejecución comprende la instalación de la aplicación, la naveg
   </a>
 </p>
 
-*Figura. Video de ejecución del Sprint 3: recorrido por la aplicación multiplataforma (Flutter) conectada a los Web Services en Render. Muestra la elección de plan, el inicio de sesión del cuidador, el registro y la invitación del adulto mayor con su consentimiento y PIN, el registro de medicamentos y tratamientos con aviso si no se toma, la confirmación por voz, el resumen familiar y el inventario con reposición.*
+*Figura. Demostración de Tata en Flutter, Sprint 3.*
 
-Enlace a video: [Video de ejecución del Sprint 3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQB9BpzSry40Sr7otAG2MzNYAUtkBM64A0uPu8C9J7dYeXk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GWRHJe) (duración: 5:30).
+Enlace a video en OneDrive: [Demostración de Flutter](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQB9BpzSry40Sr7otAG2MzNYAUtkBM64A0uPu8C9J7dYeXk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GWRHJe)
+
+Duración: `5:30`.
 
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
