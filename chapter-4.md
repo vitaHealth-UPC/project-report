@@ -1169,9 +1169,17 @@ Las siguientes capturas muestran los recorridos de acceso, registro, agenda, seg
 
 *Figura. Registro de medicamento, preferencias de accesibilidad e historial de adherencia en Flutter.*
 
-**Execution Video**
+**Video de ejecución**
 
-[VIDEO 1]
+<p align="center">
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQC--Tje4r_1TZOlDkHgd0rlAWqwijhKHMg_A8mfEWLyf8s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LRx9mR">
+    <img src="assets/sprint2/video-ejecucion-android.png" alt="Video de ejecución del Sprint 2 en la aplicación Android nativa" width="320">
+  </a>
+</p>
+
+*Figura. Video de ejecución del Sprint 2: recorrido por la aplicación Android nativa (Kotlin) conectada a los Web Services en Render. Muestra el seguimiento de familiares, el registro de medicamentos y tratamientos con horarios y recordatorios, el acceso del adulto mayor con código y PIN, la confirmación por voz, la agenda semanal, las alertas y el resumen familiar.*
+
+Enlace a video: [Video de ejecución del Sprint 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQC--Tje4r_1TZOlDkHgd0rlAWqwijhKHMg_A8mfEWLyf8s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LRx9mR) (duración: 4:15).
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -1481,6 +1489,18 @@ La revisión de ejecución comprende la instalación de la aplicación, la naveg
 | Emulador con Android 15, APK `507e930` | Abrir «Soy adulto mayor» | Se mostró el formulario para ingresar un código o pegar una invitación. |
 | Emulador con Android 15, APK `507e930` | Abrir «Comenzar» | Se mostró la presentación de Tata y sus funcionalidades. |
 | Teléfono físico, sesión de validación 1 | Confirmar una toma por voz | La aplicación registró la toma. El participante completó la acción con indicaciones del moderador en 17 segundos. |
+
+**Video de ejecución**
+
+<p align="center">
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQB9BpzSry40Sr7otAG2MzNYAUtkBM64A0uPu8C9J7dYeXk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GWRHJe">
+    <img src="assets/sprint3/video-ejecucion-flutter.png" alt="Video de ejecución del Sprint 3 en la aplicación Flutter" width="320">
+  </a>
+</p>
+
+*Figura. Video de ejecución del Sprint 3: recorrido por la aplicación multiplataforma (Flutter) conectada a los Web Services en Render. Muestra la elección de plan, el inicio de sesión del cuidador, el registro y la invitación del adulto mayor con su consentimiento y PIN, el registro de medicamentos y tratamientos con aviso si no se toma, la confirmación por voz, el resumen familiar y el inventario con reposición.*
+
+Enlace a video: [Video de ejecución del Sprint 3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQB9BpzSry40Sr7otAG2MzNYAUtkBM64A0uPu8C9J7dYeXk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GWRHJe) (duración: 5:30).
 
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
