@@ -6797,6 +6797,10 @@ David Morales confirmó el 01/12/2026 los datos de la reunión y la aceptación 
 
 Enlace al tablero: https://trello.com/b/wuHmMypU/apps-moviles
 
+<p align="center"><img src="assets/sprint3/trello-sprint3-1.jpg" alt="Primer tramo de las tarjetas completadas del Sprint 3 en Trello" width="400"> <img src="assets/sprint3/trello-sprint3-2.jpg" alt="Último tramo de las tarjetas completadas del Sprint 3 en Trello" width="400"></p>
+
+*Figura. Las 11 tarjetas del Sprint 3 marcadas como completadas en Trello.*
+
 La matriz de la sección 4.2.2.3 reúne las referencias de las 45 historias móviles (US-01 a US-45). Las cinco historias restantes (US-46 a US-50) corresponden a la landing y abarcan la propuesta de valor, las funcionalidades, los planes, el acceso a registro o contacto y el diseño adaptable. Las tareas técnicas y los spikes se registran en el Product Backlog.
 
 #### 4.2.3.4. Development Evidence for Sprint Review
