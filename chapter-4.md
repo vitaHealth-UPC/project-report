@@ -1305,7 +1305,7 @@ En este Sprint no cambió la infraestructura: seguimos con GitHub Pages para el 
 | Producto | Plataforma | Configuración / evidencia | URL |
 | --- | --- | --- | --- |
 | Landing Page | GitHub Pages (GitHub Actions) | Publicado desde el Sprint 1. | https://vitahealth-upc.github.io/landing-page/ |
-| Web Services | Render (Web Service con Docker, plan Free; rama `main`) | Redespliegue del release `v2.0.0` (commit `9f6fd73`, 81 operaciones) con las variables de entorno nuevas; desde el 25/11/2026 el servicio publica las 91 operaciones de `786f8df` (tag `v1.1.0`). | https://web-services-yzxl.onrender.com |
+| Web Services | Render (Web Service con Docker, plan Free; rama `main`) | Despliegue automático de `786f8df` (tag `v1.1.0`) el 25/11/2026, en estado *Live*. El contrato público incluye 91 operaciones. | https://web-services-yzxl.onrender.com |
 | Base de datos | Neon (PostgreSQL, proyecto TATA, branch `production`, base `tata`) | Sin cambios de infraestructura. Las tablas y columnas nuevas se crean al arrancar con `spring.jpa.hibernate.ddl-auto=update`. | (conexión privada) |
 | Aplicación Flutter | GitHub Actions (`flutter-ci.yml`) | Tag `v1.0.0` sobre `39c7226`; 906 pruebas locales aprobadas. | https://github.com/vitaHealth-UPC/mobile-cross-platform |
 
@@ -1335,7 +1335,11 @@ Al guardar las variables nuevas, Render lanzó el despliegue (*Trigger: Environm
 
 *Figura 13. Render: despliegue exitoso del commit `9f6fd73` (release `v2.0.0`) y servicio en estado Live.*
 
-[IMAGEN 10]
+El 25/11/2026, Render inició el despliegue automático del commit `786f8df` a las 11:01:39 a. m. (GMT-5). El proceso duró 5 minutos y 6 segundos y el panel registró el servicio en estado *Deploy succeeded | Live*.
+
+<p align="center"><img src="assets/sprint2/render-live-786f8df.png" alt="Panel de Render con Auto-Deploy del commit 786f8df, duración de 5 minutos y 6 segundos y estado Live" width="960"></p>
+
+*Figura. Despliegue automático del backend Tata en Render, commit `786f8df`.*
 
 **Commits de despliegue del Sprint**
 
@@ -1489,7 +1493,7 @@ Enlace a Swagger: https://web-services-yzxl.onrender.com/swagger-ui/index.html
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-El 01/12/2026 la landing respondió con HTTP 200 y el endpoint /health del backend devolvió el estado UP. Las versiones de referencia son Flutter v1.0.0 y Web Services v1.1.0.
+El 01/12/2026 la landing respondió con HTTP 200 y el endpoint `/health` del backend devolvió el estado `UP`. La [captura del panel de Render](assets/sprint2/render-live-786f8df.png) en la sección 4.2.2.8 documenta el despliegue automático de Web Services v1.1.0 (`786f8df`) que sirve de referencia para esta revisión. La versión móvil de referencia es Flutter v1.0.0.
 
 Enlace a la landing: https://vitahealth-upc.github.io/landing-page/
 
