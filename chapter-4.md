@@ -1445,6 +1445,10 @@ El corte disponible de Flutter incorpora horarios editables según la receta, la
 | Android | [main, d9c3946](https://github.com/vitaHealth-UPC/mobile-android/commit/d9c39460409724468b4233bfb0c739ed2cc46d79) |
 | Web Services | [v1.1.0, 786f8df](https://github.com/vitaHealth-UPC/web-services/commit/786f8df5f82e23e7b17b672a58f25340a6a3bf74) |
 
+<p align="center"><img src="assets/sprint3/flutter-integration.png" alt="Commit 507e930 en main con 46029f5 como uno de sus padres y dos comprobaciones aprobadas" width="960"></p>
+
+*Figura. Integración de Flutter en main. GitHub muestra el commit 46029f5 como uno de los padres del merge y dos comprobaciones aprobadas.*
+
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
 GitHub Actions completó las comprobaciones de Flutter, Android nativo y Web Services para los cortes de esta revisión.
@@ -1479,9 +1483,9 @@ Enlace a OpenAPI: https://web-services-yzxl.onrender.com/v3/api-docs
 
 Enlace a Swagger: https://web-services-yzxl.onrender.com/swagger-ui/index.html
 
-La sección 4.2.2.7 muestra la interfaz de Swagger y ejemplos de las operaciones del servicio.
+<p align="center"><img src="assets/sprint3/swagger-sprint3.png" alt="Swagger UI de Tata en Render, con operaciones de medicamentos y seguimiento familiar" width="960"></p>
 
-Enlace a la [captura de Swagger del Sprint 2](assets/sprint2/swagger-closing-ops.png).
+*Figura. Swagger UI de Tata en Render con operaciones de medicamentos y seguimiento familiar.*
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
@@ -1517,9 +1521,11 @@ Enlace a integración en develop: https://github.com/vitaHealth-UPC/mobile-cross
 
 Enlace a integración en main: https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/507e930
 
-<p align="center"><img src="assets/sprint3/flutter-integration.png" alt="Commit 507e930 en main con 46029f5 como uno de sus padres y dos comprobaciones aprobadas" width="960"></p>
+Enlace a contribuciones en GitHub Insights: https://github.com/vitaHealth-UPC/mobile-cross-platform/graphs/contributors
 
-*Figura. Integración de Flutter en main. GitHub muestra el commit 46029f5 como uno de los padres del merge y dos comprobaciones aprobadas.*
+<p align="center"><img src="assets/sprint3/flutter-collaboration.png" alt="GitHub Insights con contribuciones semanales y actividad de los colaboradores de Flutter" width="960"></p>
+
+*Figura. Contribuciones semanales por integrante en main de Flutter durante los últimos tres meses, según GitHub Insights. El gráfico excluye los commits de merge.*
 
 ## 4.3. Validation Interviews
 
