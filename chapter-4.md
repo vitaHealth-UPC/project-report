@@ -1665,7 +1665,7 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
       <td colspan="4" align="center"><strong>Entrevista N.° 2</strong></td>
     </tr>
     <tr>
-      <td colspan="4" align="center">[IMAGEN 2]</td>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-1-entrevista-2.png" alt="Entrevista de validación del segmento 1, participante 2" width="900"></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
@@ -1763,7 +1763,7 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
       <td colspan="4" align="center"><strong>Entrevista N.° 1</strong></td>
     </tr>
     <tr>
-      <td colspan="4" align="center">[IMAGEN 4]</td>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-2-entrevista-1.png" alt="Entrevista de validación del segmento 2, participante 1" width="900"></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
