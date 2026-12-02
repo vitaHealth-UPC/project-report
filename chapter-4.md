@@ -1983,7 +1983,7 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 | Problema | En el tratamiento demostrado, la toma de las 8:00 p. m. mostraba la misma indicación de desayuno que la toma de la mañana. |
 | Recomendación | Permitir indicaciones por toma o mostrar una advertencia en la vista previa de la pauta cuando se repite una indicación horaria. |
 
-[IMAGEN 8]
+La [captura de la segunda entrevista del segmento de adultos mayores](assets/validacion-segmento-1-entrevista-2.png), incluida en la sección 4.3.2, muestra las dos tomas con la misma indicación.
 
 **Problema 3.**
 

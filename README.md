@@ -7025,7 +7025,7 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
       <td colspan="4" align="center"><strong>Entrevista N.° 2</strong></td>
     </tr>
     <tr>
-      <td colspan="4" align="center">[IMAGEN 2]</td>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-1-entrevista-2.png" alt="Entrevista de validación del segmento 1, participante 2" width="900"></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
@@ -7123,7 +7123,7 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
       <td colspan="4" align="center"><strong>Entrevista N.° 1</strong></td>
     </tr>
     <tr>
-      <td colspan="4" align="center">[IMAGEN 4]</td>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-2-entrevista-1.png" alt="Entrevista de validación del segmento 2, participante 1" width="900"></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
@@ -7343,7 +7343,7 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 | Problema | En el tratamiento demostrado, la toma de las 8:00 p. m. mostraba la misma indicación de desayuno que la toma de la mañana. |
 | Recomendación | Permitir indicaciones por toma o mostrar una advertencia en la vista previa de la pauta cuando se repite una indicación horaria. |
 
-[IMAGEN 8]
+La [captura de la segunda entrevista del segmento de adultos mayores](assets/validacion-segmento-1-entrevista-2.png), incluida en la sección 4.3.2, muestra las dos tomas con la misma indicación.
 
 **Problema 3.**
 
