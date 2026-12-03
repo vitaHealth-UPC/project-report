@@ -51,6 +51,10 @@
 |---------|-------|-------|-----------------------------|
 | AV1 | 16/09/2026 | Eder Edu Quispe Pérez, Sofia Diaz Yurivilca, David Joel Morales Venegas, Leonardo Moises Cabrera Novoa, Joaquín Alberto Alfaro Mallma, Eduardo David Velasquez Laquihuanaco | Para esta primera entrega elaboramos los capítulos I y II del informe: perfiles del equipo, Lean UX Process, segmentos objetivo, competidores, entrevistas, Needfinding, Requirements specification, y el Strategic y Tactical-Level Domain-Driven Design con la arquitectura de software (C4 Model). También incluimos las secciones de Student Outcome, Project Report Collaboration Insights, Conclusiones, Bibliografía y Anexos. |
 | TB1 | 09/10/2026 | Eder Edu Quispe Pérez, Sofia Diaz Yurivilca, David Joel Morales Venegas, Leonardo Moises Cabrera Novoa, Joaquín Alberto Alfaro Mallma, Eduardo David Velasquez Laquihuanaco | Para esta segunda entrega incorporamos el capítulo III (Solution UI/UX Design) y el capítulo IV con el Sprint 1: Sprint Planning, Aspect Leaders and Collaborators, Sprint Backlog, Development Evidence, Testing Suite Evidence, Execution Evidence, Services Documentation Evidence, Software Deployment Evidence y Team Collaboration Insights. Se desplegaron el Landing Page en GitHub Pages y el backend en Render con la base de datos en Neon, y se distribuyó la aplicación Android con Firebase App Distribution. También actualizamos el Student Outcome, las Conclusiones, la Bibliografía y los Anexos, y corregimos el capítulo II para alinearlo con el backend implementado. |
+| AV2 | 24/11/2026 | Eder Edu Quispe Pérez, Sofia Diaz Yurivilca, David Joel Morales Venegas, Leonardo Moises Cabrera Novoa, Joaquín Alberto Alfaro Mallma, Eduardo David Velasquez Laquihuanaco | Para esta tercera entrega incorporamos al capítulo IV el Sprint 2: Sprint Planning, Aspect Leaders and Collaborators, Sprint Backlog con la trazabilidad de las historias entre Android y Flutter, Development Evidence, Testing Suite Evidence, Execution Evidence, Services Documentation Evidence, Software Deployment Evidence y Team Collaboration Insights. Implementamos la aplicación multiplataforma con Flutter sobre los mismos servicios REST, redesplegamos el backend en Render y atendimos el primer reporte del tester. También elaboramos el diseño de las Validation Interviews con sus registros y la evaluación según heurísticas, y actualizamos el Student Outcome. |
+| TB2 | 01/12/2026 | Eder Edu Quispe Pérez, Sofia Diaz Yurivilca, David Joel Morales Venegas, Leonardo Moises Cabrera Novoa, Joaquín Alberto Alfaro Mallma, Eduardo David Velasquez Laquihuanaco | Actualizamos el capítulo IV con la planificación y evidencia disponible del Sprint 3. Revisamos el registro de versiones, el Student Outcome y las conclusiones del proyecto. |
+
+
 
 <br>
 <br>
@@ -61,7 +65,7 @@ El Project Report del equipo se encuentra alojado en el repositorio de informes
 dentro de la organización de GitHub del equipo:
 
 - **Organización de GitHub:** [https://github.com/orgs/vitaHealth-UPC](https://github.com/orgs/vitaHealth-UPC/repositories)
-- **Repositorio del Project Report:** https://github.com/vitaHealth-UPC/report
+- **Repositorio del Project Report:** https://github.com/vitaHealth-UPC/project-report
   
 El informe se elaboró de manera colaborativa utilizando Git y GitHub como
 plataforma de control de versiones. Cada integrante trabajó las secciones
@@ -71,7 +75,6 @@ Registro de Versiones del Informe. A continuación, se describe el desarrollo
 de las actividades por cada entrega.
 
 ![Foto de la colaboración](./assets/colaborationInsightSprint1.png)
-
 
 ---
 
@@ -223,20 +226,36 @@ de las actividades por cada entrega.
       - [4.2.1.7. Services Documentation Evidence for Sprint Review](#4217-services-documentation-evidence-for-sprint-review)
       - [4.2.1.8. Software Deployment Evidence for Sprint Review](#4218-software-deployment-evidence-for-sprint-review)
       - [4.2.1.9. Team Collaboration Insights during Sprint](#4219-team-collaboration-insights-during-sprint)
+    - [4.2.2. Sprint 2](#422-sprint-2)
+      - [4.2.2.1. Sprint Planning 2](#4221-sprint-planning-2)
+      - [4.2.2.2. Aspect Leaders and Collaborators](#4222-aspect-leaders-and-collaborators)
+      - [4.2.2.3. Sprint Backlog 2](#4223-sprint-backlog-2)
+      - [4.2.2.4. Development Evidence for Sprint Review](#4224-development-evidence-for-sprint-review)
+      - [4.2.2.5. Testing Suite Evidence for Sprint Review](#4225-testing-suite-evidence-for-sprint-review)
+      - [4.2.2.6. Execution Evidence for Sprint Review](#4226-execution-evidence-for-sprint-review)
+      - [4.2.2.7. Services Documentation Evidence for Sprint Review](#4227-services-documentation-evidence-for-sprint-review)
+      - [4.2.2.8. Software Deployment Evidence for Sprint Review](#4228-software-deployment-evidence-for-sprint-review)
+      - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
+    - [4.2.3. Sprint 3](#423-sprint-3)
+      - [4.2.3.1. Sprint Planning 3](#4231-sprint-planning-3)
+      - [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
+      - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
+      - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
+      - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
+      - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
+      - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
+      - [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
+      - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
     - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
 - [Conclusiones](#conclusiones)
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
-    - [Primer hito (AV1): Capítulos I y II](#primer-hito-av1-capítulos-i-y-ii)
-    - [Segundo hito (TB1): Capítulos III y IV y Sprint 1](#segundo-hito-tb1-capítulos-iii-y-iv-y-sprint-1)
-      - [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design-1)
-      - [Capítulo IV: Product Implementation & Validation](#capítulo-iv-product-implementation--validation-1)
-      - [Recomendaciones](#recomendaciones)
-- [Video App Validation](#video-app-validation)
-- [Video About the product](#video-about-the-product)
-- [Video About the team](#video-about-the-team)
+    - [Conclusiones del proyecto](#conclusiones-del-proyecto)
+    - [Recomendaciones](#recomendaciones)
+- [Video About-the-Product](#video-about-the-product)
+- [Video About-the-Team](#video-about-the-team)
 - [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
   - [Dominio de negocio](#dominio-de-negocio)
@@ -263,8 +282,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | --- | --- | --- |
-| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Quispe Pérez, Eder Edu**<br>**AV1:** Investigó y aplicó por primera vez la técnica de las 5W's y 2H's para delimitar la problemática, y se capacitó de forma autónoma en la elaboración de Lean UX Canvas y Lean UX Hypothesis Statements como insumo para el Capítulo I.<br>**TB1:** Aprendió y aplicó GitFlow, Semantic Versioning y Conventional Commits en los repositorios de Tata, investigando sus especificaciones oficiales para documentar la sección 4.1.2, y lideró el aspecto de Integración y release del Sprint 1, coordinando los Pull Requests hacia develop y la publicación de la release v1.0.0 de la aplicación Android.<br><br>**Diaz Yurivilca, Sofia**<br>**AV1:** Aprendió a utilizar UXPressia para la elaboración de User Personas, User Journey Maps y Empathy Maps, aplicando por primera vez estas técnicas de Needfinding en un proyecto real.<br>**TB1:** Investigó y aplicó los sistemas de organización, etiquetado y navegación de la Information Architecture para el Capítulo III y lideró el aspecto de Pruebas del Sprint 1, estudiando JUnit, las pruebas de integración con MockMvc y las pruebas instrumentadas de Jetpack Compose para documentar la Testing Suite Evidence, además de consolidar las Development Evidence for Sprint Review.<br><br>**Morales Venegas, David Joel**<br>**AV1:** Profundizó de manera autónoma en Domain-Driven Design estratégico (EventStorming, Bounded Context Canvas) para participar en la identificación de los Bounded Contexts candidatos del dominio de Tata.<br>**TB1:** Aplicó Kotlin y Jetpack Compose para implementar flujos de acceso, registro y vinculación en Android, y reforzó Spring Boot, contratos REST y pruebas de dominio para los contextos de Adherence Analytics, Identity & Subscription e Intake Execution.<br><br>**Cabrera Novoa, Leonardo Moises**<br>**AV1:** Investigó el uso de Miro para Big Picture EventStorming y Domain Message Flows Modeling, aplicando por primera vez Domain Storytelling para representar la colaboración entre Bounded Contexts.<br>**TB1:** Aprendió y aplicó Spring Boot, Docker y Jetpack Compose para implementar el Bounded Context Inventory & Replenishment: agregados con value objects, separación de comandos y consultas, comunicación entre contextos mediante el evento de dominio IntakeConfirmed y una pantalla Android modelada por estados. Además, investigó Google Java Style Guide y Kotlin Coding Conventions para documentar las secciones 4.1.3 y 4.1.4.<br><br>**Alfaro Mallma, Joaquín Alberto**<br>**AV1:** Se capacitó de forma autónoma en C4 Model (Structurizr) para representar los diagramas de Contexto y Contenedores de la arquitectura de software de Tata, integrando los Bounded Contexts identificados en el diseño estratégico.<br>**TB1:** Aprendió a diseñar en Figma los wireframes y mock-ups del Landing Page para desktop y mobile, aplicando Tata Design Foundations y la arquitectura de información definida, y lideró el aspecto de Reporte del Sprint 1, consolidando la documentación, las evidencias y las referencias del informe.<br><br>**Velasquez Laquihuanaco, Eduardo David**<br>**AV1:** Investigó patrones de relación de Domain-Driven Design (Customer/Supplier, Conformist, Shared Kernel, Anti-Corruption Layer) para sustentar las decisiones tomadas en el Context Mapping del proyecto.<br>**TB1:** Aprendió y aplicó Spring Boot, OpenAPI con Swagger, Docker, Render y PostgreSQL en Neon para implementar y desplegar el backend de Tata (autenticación mediante PIN, cuenta y sesión del familiar, vinculación de cuidado, medicamentos y tratamientos, y generación de agenda de tomas), documentando los endpoints y la evidencia de despliegue; además redactó las Style Guidelines, los SEO Tags y la configuración del entorno de desarrollo. | Actualizar conceptos y conocimientos necesarios para el proyecto ha permitido que cada integrante del equipo emplee, de manera autónoma, estrategias de aprendizaje como la investigación dirigida, el prototipado y la aplicación práctica inmediata. Gracias a esto, el equipo logró incorporar nuevas técnicas de Lean UX, Needfinding, Domain-Driven Design estratégico y C4 Model directamente en las entregas del proyecto Tata. En el TB1 el equipo amplió ese aprendizaje al diseño de interfaces y arquitectura de información con Figma, a la implementación modular con Kotlin, Jetpack Compose y Spring Boot, al despliegue con Docker, Render y GitHub Actions, y a las prácticas de GitFlow, Semantic Versioning y Conventional Commits, aplicándolos de inmediato en el Sprint 1 y documentando las fuentes en la Bibliografía. |
-| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Quispe Pérez, Eder Edu**<br>**AV1:** Reconoció que la validación de los Problem Statements y Hypothesis Statements de Lean UX requerirá, en entregas posteriores, aprender técnicas de análisis cuantitativo de datos de uso que aún no domina.<br>**TB1:** Reconoció que, para sostener la integración del equipo, debe profundizar en la automatización de releases con GitHub Actions y en la revisión de código; como plan, propuso estandarizar desde el Sprint 2 los nombres de ramas y los mensajes de commit en los tres repositorios.<br><br>**Diaz Yurivilca, Sofia**<br>**AV1:** Identificó que necesitará profundizar en frameworks de frontend (Angular o Vue) para implementar en próximas entregas las interfaces accesibles definidas en el diseño de la aplicación.<br>**TB1:** Reconoció que debe ampliar su dominio de pruebas automatizadas de interfaz y de accesibilidad para cubrir los estados de pantalla que el Sprint 1 aún no verifica; como plan, propuso incorporarlas al pipeline de CI durante el Sprint 2.<br><br>**Morales Venegas, David Joel**<br>**AV1:** Reconoció que el Spike de reconocimiento de voz (SP-01) exigirá investigar de forma autónoma alternativas de Speech-to-Text en español antes de poder implementarlo.<br>**TB1:** Consolidó el aprendizaje de arquitectura modular, separación por Bounded Context y validación visual de interfaces mediante capturas del emulador, integrando los resultados con la documentación del Sprint 1.<br><br>**Cabrera Novoa, Leonardo Moises**<br>**AV1:** Identificó la necesidad de aprender Kotlin Multiplatform o Flutter para poder construir la aplicación móvil multiplataforma en los siguientes sprints.<br>**TB1:** Reconoció que, para llevar Tata a producción, necesita profundizar en pruebas de interfaz instrumentadas con Jetpack Compose y en la observabilidad de servicios desplegados. Como plan, se propuso agregar en el Sprint 2 pruebas de interfaz para los estados de la pantalla de inventario y ejecutarlas en el pipeline de GitHub Actions del repositorio móvil, en línea con su objetivo SMART de publicar una aplicación móvil propia.<br><br>**Alfaro Mallma, Joaquín Alberto**<br>**AV1:** Reconoció que deberá profundizar en Spring Boot y en el despliegue de servicios REST en la nube para implementar el backend descrito en el diseño de arquitectura.<br>**TB1:** Reconoció que necesita profundizar en las pautas de accesibilidad WCAG 2.1 y en las heurísticas de usabilidad para validar el diseño con adultos mayores en las Validation Interviews, y en la redacción de documentación con referencias académicas en APA 7.<br><br>**Velasquez Laquihuanaco, Eduardo David**<br>**AV1:** Identificó que necesitará investigar mecanismos de ejecución en segundo plano en aplicaciones móviles (Spike SP-03) para que los recordatorios de Tata funcionen de forma confiable.<br>**TB1:** Reconoció que debe profundizar en la seguridad de las APIs (gestión de credenciales y consentimiento) y en la observabilidad del backend desplegado; como plan, propuso revisar en el Sprint 2 los controles de acceso de los endpoints y el registro de errores del servicio. | El equipo reconoce que el desarrollo de Tata requerirá, en entregas futuras, adquirir conocimientos adicionales no cubiertos en clase, como el reconocimiento de voz en español, la detección de patrones de omisión y la ejecución en segundo plano en aplicaciones móviles. Estas necesidades ya fueron anticipadas mediante la definición de los Spike Stories (SP-01, SP-02, SP-03) dentro del Product Backlog, lo que evidencia que el equipo asume el aprendizaje permanente como parte integral del ciclo de vida del proyecto. Tras el Sprint 1, los integrantes identificaron nuevas necesidades pruebas de interfaz y de accesibilidad automatizadas, automatización de releases, seguridad y observabilidad de las APIs, y validación con adultos mayores mediante heurísticas y las convirtieron en planes concretos para el Sprint 2, lo que confirma que el equipo gestiona su aprendizaje de forma continua y autónoma. |
+| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Quispe Pérez, Eder Edu**<br>**AV1:** Investigó y aplicó por primera vez la técnica de las 5W's y 2H's para delimitar la problemática, y se capacitó de forma autónoma en la elaboración de Lean UX Canvas y Lean UX Hypothesis Statements como insumo para el Capítulo I.<br>**TB1:** Aprendió y aplicó GitFlow, Semantic Versioning y Conventional Commits en los repositorios de Tata, investigando sus especificaciones oficiales para documentar la sección 4.1.2, y lideró el aspecto de Integración y release del Sprint 1, coordinando los Pull Requests hacia develop y la publicación de la release v1.0.0 de la aplicación Android.<br>**AV2:** Aplicó prácticas de integración continua para revisar compilaciones y pruebas del Sprint 2.<br>**TB2:** Su trabajo en la documentación de gestión del código y de la arquitectura sirve de base para la trazabilidad del informe final.<br><br>**Diaz Yurivilca, Sofia**<br>**AV1:** Aprendió a utilizar UXPressia para la elaboración de User Personas, User Journey Maps y Empathy Maps, aplicando por primera vez estas técnicas de Needfinding en un proyecto real.<br>**TB1:** Investigó y aplicó los sistemas de organización, etiquetado y navegación de la Information Architecture para el Capítulo III y lideró el aspecto de Pruebas del Sprint 1, estudiando JUnit, las pruebas de integración con MockMvc y las pruebas instrumentadas de Jetpack Compose para documentar la Testing Suite Evidence, además de consolidar las Development Evidence for Sprint Review.<br>**AV2:** Aplicó Flutter y BLoC en las vistas de adherencia y revisó su navegación accesible.<br>**TB2:** Aplicó BLoC y consultas REST para presentar resúmenes e historial de adherencia.<br><br>**Morales Venegas, David Joel**<br>**AV1:** Profundizó de manera autónoma en Domain-Driven Design estratégico (EventStorming, Bounded Context Canvas) para participar en la identificación de los Bounded Contexts candidatos del dominio de Tata.<br>**TB1:** Aplicó Kotlin y Jetpack Compose para implementar flujos de acceso, registro y vinculación en Android, y reforzó Spring Boot, contratos REST y pruebas de dominio para los contextos de Adherence Analytics, Identity & Subscription e Intake Execution.<br>**AV2:** Integró recorridos Flutter con los servicios REST y ajustó tratamientos y vínculos a partir de las pruebas.<br>**TB2:** Ajustó horarios prescritos, vinculación de cuidadores e inventario a partir de observaciones de uso.<br><br>**Cabrera Novoa, Leonardo Moises**<br>**AV1:** Investigó el uso de Miro para Big Picture EventStorming y Domain Message Flows Modeling, aplicando por primera vez Domain Storytelling para representar la colaboración entre Bounded Contexts.<br>**TB1:** Aprendió y aplicó Spring Boot, Docker y Jetpack Compose para implementar el Bounded Context Inventory & Replenishment: agregados con value objects, separación de comandos y consultas, comunicación entre contextos mediante el evento de dominio IntakeConfirmed y una pantalla Android modelada por estados. Además, investigó Google Java Style Guide y Kotlin Coding Conventions para documentar las secciones 4.1.3 y 4.1.4.<br>**AV2:** Implementó persistencia local con Drift, confirmación sin conexión y recordatorios locales.<br>**TB2:** Aplicó persistencia con Drift para conservar las referencias de medicamentos y tratamientos al confirmar sin conexión.<br><br>**Alfaro Mallma, Joaquín Alberto**<br>**AV1:** Se capacitó de forma autónoma en C4 Model (Structurizr) para representar los diagramas de Contexto y Contenedores de la arquitectura de software de Tata, integrando los Bounded Contexts identificados en el diseño estratégico.<br>**TB1:** Aprendió a diseñar en Figma los wireframes y mock-ups del Landing Page para desktop y mobile, aplicando Tata Design Foundations y la arquitectura de información definida, y lideró el aspecto de Reporte del Sprint 1, consolidando la documentación, las evidencias y las referencias del informe.<br>**AV2:** Contrastó la documentación de arquitectura y la trazabilidad de historias entre Android y Flutter.<br>**TB2:** Sus fichas de entrevistas del primer segmento aportan un formato de registro para las pruebas de validación del informe final.<br><br>**Velasquez Laquihuanaco, Eduardo David**<br>**AV1:** Investigó patrones de relación de Domain-Driven Design (Customer/Supplier, Conformist, Shared Kernel, Anti-Corruption Layer) para sustentar las decisiones tomadas en el Context Mapping del proyecto.<br>**TB1:** Aprendió y aplicó Spring Boot, OpenAPI con Swagger, Docker, Render y PostgreSQL en Neon para implementar y desplegar el backend de Tata (autenticación mediante PIN, cuenta y sesión del familiar, vinculación de cuidado, medicamentos y tratamientos, y generación de agenda de tomas), documentando los endpoints y la evidencia de despliegue; además redactó las Style Guidelines, los SEO Tags y la configuración del entorno de desarrollo.<br>**AV2:** Integró los flujos de tratamientos, preferencias y seguimiento familiar en Flutter y documentó sus contratos.<br>**TB2:** Aplicó las preferencias de accesibilidad y notificación y desarrolló vistas de seguimiento familiar. | **AV1:** El equipo aplicó Lean UX, Needfinding y DDD al planteamiento del producto.<br>**TB1:** Aplicó lo aprendido al diseño accesible, la arquitectura modular y la implementación nativa.<br>**AV2:** Incorporó Flutter, BLoC y persistencia local sobre los contratos compartidos.<br>**TB2:** Aplicó estos conocimientos al seguimiento de adherencia, las preferencias y la revisión de los recorridos de tratamiento y vinculación. |
+| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Quispe Pérez, Eder Edu**<br>**AV1:** Reconoció que la validación de los Problem Statements y Hypothesis Statements de Lean UX requerirá, en entregas posteriores, aprender técnicas de análisis cuantitativo de datos de uso que aún no domina.<br>**TB1:** Reconoció que, para sostener la integración del equipo, debe profundizar en la automatización de releases con GitHub Actions y en la revisión de código; como plan, propuso estandarizar desde el Sprint 2 los nombres de ramas y los mensajes de commit en los tres repositorios.<br>**AV2:** Identificó la necesidad de comprobar la disponibilidad del servicio y distinguirla del resultado de CI antes de una entrega.<br>**TB2:** Línea de aprendizaje: la verificación de versiones publicadas e instaladas.<br><br>**Diaz Yurivilca, Sofia**<br>**AV1:** Identificó que necesitará profundizar en frameworks de frontend (Angular o Vue) para implementar en próximas entregas las interfaces accesibles definidas en el diseño de la aplicación.<br>**TB1:** Reconoció que debe ampliar su dominio de pruebas automatizadas de interfaz y de accesibilidad para cubrir los estados de pantalla que el Sprint 1 aún no verifica; como plan, propuso incorporarlas al pipeline de CI durante el Sprint 2.<br>**AV2:** Identificó la necesidad de comprobar la navegación accesible y los estados sin datos al modificar las vistas.<br>**TB2:** Línea de aprendizaje: la evaluación de tendencias y estados vacíos en distintos periodos.<br><br>**Morales Venegas, David Joel**<br>**AV1:** Reconoció que el Spike de reconocimiento de voz (SP-01) exigirá investigar de forma autónoma alternativas de Speech-to-Text en español antes de poder implementarlo.<br>**TB1:** Consolidó el aprendizaje de arquitectura modular, separación por Bounded Context y validación visual de interfaces mediante capturas del emulador, integrando los resultados con la documentación del Sprint 1.<br>**AV2:** Identificó la necesidad de complementar las pruebas automatizadas con recorridos completos en dispositivo.<br>**TB2:** Identificó la necesidad de probar los recorridos de tratamiento y vínculo con ambos roles.<br><br>**Cabrera Novoa, Leonardo Moises**<br>**AV1:** Identificó la necesidad de aprender Kotlin Multiplatform o Flutter para poder construir la aplicación móvil multiplataforma en los siguientes sprints.<br>**TB1:** Reconoció que, para llevar Tata a producción, necesita profundizar en pruebas de interfaz instrumentadas con Jetpack Compose y en la observabilidad de servicios desplegados. Como plan, se propuso agregar en el Sprint 2 pruebas de interfaz para los estados de la pantalla de inventario y ejecutarlas en el pipeline de GitHub Actions del repositorio móvil, en línea con su objetivo SMART de publicar una aplicación móvil propia.<br>**AV2:** Identificó la necesidad de probar sincronización y recordatorios bajo las restricciones de cada dispositivo.<br>**TB2:** Línea de aprendizaje: la verificación de reintentos sin duplicar confirmaciones.<br><br>**Alfaro Mallma, Joaquín Alberto**<br>**AV1:** Reconoció que deberá profundizar en Spring Boot y en el despliegue de servicios REST en la nube para implementar el backend descrito en el diseño de arquitectura.<br>**TB1:** Reconoció que necesita profundizar en las pautas de accesibilidad WCAG 2.1 y en las heurísticas de usabilidad para validar el diseño con adultos mayores en las Validation Interviews, y en la redacción de documentación con referencias académicas en APA 7.<br>**AV2:** Identificó la necesidad de aplicar criterios heurísticos a las tareas observadas y respaldar cada hallazgo con evidencia.<br>**TB2:** Línea de aprendizaje: el análisis de observaciones de uso mediante heurísticas.<br><br>**Velasquez Laquihuanaco, Eduardo David**<br>**AV1:** Identificó que necesitará investigar mecanismos de ejecución en segundo plano en aplicaciones móviles (Spike SP-03) para que los recordatorios de Tata funcionen de forma confiable.<br>**TB1:** Reconoció que debe profundizar en la seguridad de las APIs (gestión de credenciales y consentimiento) y en la observabilidad del backend desplegado; como plan, propuso revisar en el Sprint 2 los controles de acceso de los endpoints y el registro de errores del servicio.<br>**AV2:** Identificó la necesidad de revisar juntos los cambios de contratos REST y su efecto en ambos clientes.<br>**TB2:** Línea de aprendizaje: las pruebas de preferencias de accesibilidad y notificación en dispositivo. | **AV1:** El equipo identificó temas de aprendizaje en voz, patrones y ejecución en segundo plano.<br>**TB1:** Reconoció la necesidad de profundizar en accesibilidad, pruebas y despliegue.<br>**AV2:** Identificó la importancia de comprobar los recorridos completos en dispositivo.<br>**TB2:** Identificó como áreas de aprendizaje la verificación de la distribución, el comportamiento sin conexión y la evaluación de uso. |
+
 
 ---
 
@@ -5775,7 +5795,7 @@ https://vitahealth-upc.github.io/landing-page/
 
 *Figura. Video de ejecución del Sprint 1: recorrido por el Landing Page desplegado y las vistas de la aplicación Android conectadas al backend en Render.*
 
-Enlace a video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQCB84CBuGz_T5NngWc1a80SAdKHBcArMUcdP7DEkmu17-M?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=N23NX3
+Enlace a video: [Video de ejecución del Sprint 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQCB84CBuGz_T5NngWc1a80SAdKHBcArMUcdP7DEkmu17-M?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=N23NX3) (duración: 5:25).
 
 #### 4.2.1.7. Services Documentation Evidence for Sprint Review
 
@@ -6151,37 +6171,1144 @@ Enlace a colaboración de project-report:
 
 https://github.com/vitaHealth-UPC/project-report/graphs/contributors
 
+### 4.2.2. Sprint 2
+
+En el Sprint 2 implementamos la aplicación multiplataforma de Tata con Flutter y Dart, reutilizando los contratos REST y las 45 historias móviles definidas para Android. La planificación comprende 15 User Stories, seis Technical Stories y un Spike Story (81 Story Points), centrados en la confirmación de tomas, alertas, seguimiento familiar, tratamientos y accesibilidad.
+
+#### 4.2.2.1. Sprint Planning 2
+
+El objetivo del Sprint 2 es consolidar el cuidado cotidiano del adulto mayor y trasladar los recorridos nativos a Flutter con los mismos contratos REST.
+
+| Campo | Detalle |
+| --- | --- |
+| Sprint # | Sprint 2 |
+| **Sprint Planning Background** | |
+| Date | 2026-10-10 (fecha propuesta para el cronograma del Sprint 2) |
+| Time | 19:00, hora de Perú (horario propuesto) |
+| Location | Reunión virtual (modalidad propuesta) |
+| Prepared By | Diaz Yurivilca, Sofia |
+| Attendees (to the meeting) | Integrantes convocados: Quispe Pérez, Eder Edu / Diaz Yurivilca, Sofia / Morales Venegas, David Joel / Cabrera Novoa, Leonardo Moises / Alfaro Mallma, Joaquín Alberto / Velasquez Laquihuanaco, Eduardo David |
+| Sprint 1 Review Summary | Landing desplegada; contratos de acceso, vinculación, tratamientos y agenda disponibles; recorridos iniciales en Android. |
+| Sprint 1 Retrospective Summary | Como acción de mejora, se prioriza la integración de contratos, los estados de error, la automatización de pruebas y la migración multiplataforma. |
+| Sprint 2 Goal | Integrar confirmación, seguimiento familiar, gestión de tratamientos y accesibilidad, preservando el catálogo de Android en Flutter. |
+| Sprint 2 Velocity | 81 Story Points planificados; la velocidad efectiva corresponde a las historias aceptadas. |
+| Sum of Story Points | 81 |
+
+**Historias y tareas técnicas asignadas al Sprint 2**
+
+| Story ID | Título | Epic | Story Points |
+| --- | --- | --- | --- |
+| US-06 | Confirmación accesible de una toma | EPIC-03 | 5 |
+| US-07 | Alerta ante una toma no confirmada | EPIC-04 | 5 |
+| US-25 | Consulta del estado reciente del adulto mayor | EPIC-04 | 3 |
+| US-24 | Consulta de agenda diaria de tomas | EPIC-03 | 3 |
+| US-26 | Consulta del historial reciente de tomas | EPIC-04 | 3 |
+| US-27 | Consulta del detalle de una alerta | EPIC-04 | 2 |
+| US-22 | Recordatorio reforzado por falta de confirmación | EPIC-03 | 3 |
+| US-23 | Confirmación dentro del periodo de tolerancia | EPIC-03 | 3 |
+| US-18 | Activación y pausa de un tratamiento | EPIC-02 | 3 |
+| US-04 | Edición y desactivación de un medicamento | EPIC-02 | 3 |
+| US-21 | Consulta del detalle de una toma | EPIC-03 | 2 |
+| US-19 | Consulta del detalle de un tratamiento | EPIC-02 | 2 |
+| US-29 | Contacto con el adulto mayor ante una alerta | EPIC-04 | 2 |
+| US-35 | Ajuste del tamaño de texto | EPIC-06 | 2 |
+| US-36 | Activación de mayor contraste | EPIC-06 | 2 |
+| TS-04 | API de confirmación de tomas | EPIC-03 | 5 |
+| TS-09 | API de resumen familiar e historial | EPIC-04 | 5 |
+| TS-05 | Proceso automático de tomas sin confirmar | EPIC-04 | 5 |
+| TS-06 | Integración del servicio de notificaciones push | EPIC-04 | 5 |
+| TS-11 | Integración de reconocimiento de voz | EPIC-03 | 5 |
+| TS-13 | Almacenamiento local y sincronización | EPIC-03 | 8 |
+| SP-02 | Investigación de detección de patrones de olvido | EPIC-05 | 5 |
+| **Total** |  |  | 81 |
+
+#### 4.2.2.2. Aspect Leaders and Collaborators
+
+La matriz organiza las responsabilidades previstas del Sprint 2. L identifica al líder y C al colaborador.
+
+| Integrante | GitHub Username | Confirmación de tomas | Alertas y seguimiento familiar | Gestión de tratamientos | Accesibilidad | Procesos de soporte | Migración a Flutter |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Morales Venegas, David Joel | David-std2 | C | C | C | C | L | L |
+| Velasquez Laquihuanaco, Eduardo David | lalo-dev8 | - | L | L | L | C | C |
+| Cabrera Novoa, Leonardo Moises | u202415820 | L | C | - | - | C | C |
+| Diaz Yurivilca, Sofía | u20241a195-cmd | - | C | - | C | - | C |
+| Alfaro Mallma, Joaquín Alberto | elprrr / elperro123xd | - | - | - | - | - | - |
+| Quispe Pérez, Eder Edu | DuDu-0912 | - | - | - | - | - | - |
+
+Eduardo aporta a tratamientos, accesibilidad y seguimiento familiar; Leonardo a confirmación por voz, recordatorios y persistencia; Sofía a adherencia y navegación accesible; David a integración, notificaciones y arquitectura.
+
+#### 4.2.2.3. Sprint Backlog 2
+
+El Sprint Backlog organiza las tareas de implementación y revisión de las historias en Trello. Las estimaciones de esfuerzo utilizan dos horas por Story Point y un timebox de ocho horas para SP-02.
+
+<p align="center"><img src="assets/sprint2/trello-board.png" alt="Tablero público Trello consultado el 24/11/2026" width="900"></p>
+
+*Figura. Tablero público Trello consultado el 24/11/2026.*
+
+Enlace: https://trello.com/b/wuHmMypU/apps-moviles
+
+| Historia | Título | Task ID | Tarea | Estimación (horas) | Responsable propuesto | Estado técnico |
+| --- | --- | --- | --- | --- | --- | --- |
+| US-06 | Confirmación accesible de una toma | S2-T01 | Confirmación por toque y voz, estados y pruebas | 10 | Leonardo / David | Done |
+| US-07 | Alerta ante una toma no confirmada | S2-T02 | Integrar omisiones, alertas y detalle | 10 | Eduardo / David | Done |
+| US-25 | Consulta del estado reciente del adulto mayor | S2-T03 | Consultar y mostrar resumen familiar | 6 | Eduardo / David | Done |
+| US-24 | Consulta de agenda diaria de tomas | S2-T04 | Agenda de tomas por fecha | 6 | Leonardo / David | Done |
+| US-26 | Consulta del historial reciente de tomas | S2-T05 | Historial de tomas y resultados | 6 | Eduardo / David | Done |
+| US-27 | Consulta del detalle de una alerta | S2-T06 | Detalle y estado de alerta | 4 | Eduardo / David | Done |
+| US-22 | Recordatorio reforzado por falta de confirmación | S2-T07 | Recordatorio reforzado y dosis pendientes | 6 | Leonardo / David | Done |
+| US-23 | Confirmación dentro del periodo de tolerancia | S2-T08 | Confirmación dentro de tolerancia | 6 | David | Done |
+| US-18 | Activación y pausa de un tratamiento | S2-T09 | Activar, pausar y reanudar tratamiento | 6 | Eduardo / David | Done |
+| US-04 | Edición y desactivación de un medicamento | S2-T10 | Editar, desactivar y reactivar medicamentos | 6 | Eduardo / David | Done |
+| US-21 | Consulta del detalle de una toma | S2-T11 | Detalle y estado de toma | 4 | Leonardo / David | Done |
+| US-19 | Consulta del detalle de un tratamiento | S2-T12 | Consultar detalle de tratamiento | 4 | Eduardo / David | Done |
+| US-29 | Contacto con el adulto mayor ante una alerta | S2-T13 | Resolver canal de contacto autorizado | 4 | Eduardo / David | Done |
+| US-35 | Ajuste del tamaño de texto | S2-T14 | Aplicar escala de texto y verificar vistas | 4 | Eduardo / David | Done |
+| US-36 | Activación de mayor contraste | S2-T15 | Aplicar contraste y persistir preferencias | 4 | Eduardo / David | Done |
+| TS-04 | API de confirmación de tomas | S2-T16 | Contrato de confirmación e idempotencia | 10 | David | Done |
+| TS-09 | API de resumen familiar e historial | S2-T17 | Contratos de resumen familiar e historial | 10 | David | Done |
+| TS-05 | Proceso automático de tomas sin confirmar | S2-T18 | Procesamiento de omisiones, concurrencia y aislamiento | 10 | David | Done |
+| TS-06 | Integración del servicio de notificaciones push | S2-T19 | Registro de dispositivos, política y recepción push | 10 | David / Eduardo | Done |
+| TS-11 | Integración de reconocimiento de voz | S2-T20 | Captura de voz y contrato WAV multipart | 10 | Leonardo / David | Done |
+| TS-13 | Almacenamiento local y sincronización | S2-T21 | Persistencia por sesión y sincronización de confirmaciones | 16 | Leonardo / David | Done |
+| SP-02 | Investigación de detección de patrones de olvido | S2-T22 | Evaluar criterios de patrones y recomendaciones | 8 | Sofía / David | Done |
+
+**Backlog de implementación multiplataforma**
+
+Las 45 historias móviles se organizan por su sprint de origen y su rama de implementación en Flutter.
+
+| Historia | Título | Sprint original | Rama de Flutter | Commit de referencia | Autor registrado |
+| --- | --- | --- | --- | --- | --- |
+| US-01 | Ingreso simplificado a la aplicación | Sprint 1 | `feature/us-01-pin-access` | [`b2493b3`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/b2493b3) | u202415820 |
+| US-02 | Vinculación con la cuenta del adulto mayor | Sprint 1 | `feature/us-02-care-link` | [`ce70f0d`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/ce70f0d) | David Joel Morales Venegas |
+| US-03 | Registro de un nuevo medicamento | Sprint 1 | `feature/us-03-register-medication` | [`8cce4df`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/8cce4df) | Eduardo |
+| US-04 | Edición y desactivación de un medicamento | Sprint 2 | `feature/us-04-update-deactivate-medication` | [`8cce4df`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/8cce4df) | Eduardo |
+| US-05 | Recordatorio de toma de medicamento | Sprint 1 | `feature/us-05-dose-reminder` | [`e604dd3`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/e604dd3) | u202415820 |
+| US-06 | Confirmación accesible de una toma | Sprint 2 | `feature/us-06-dose-confirmation` | [`ca0faf9`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/ca0faf9) | u202415820 |
+| US-07 | Alerta ante una toma no confirmada | Sprint 2 | `feature/us-07-missed-dose-alert` | [`efc6d20`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/efc6d20) | Eduardo |
+| US-08 | Resumen semanal de adherencia | Sprint 3 | `feature/us-08-weekly-adherence-summary` | [`911a8a2`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/911a8a2) | u20241a195-cmd |
+| US-09 | Alerta de patrón de olvido recurrente | Sprint 3 | `feature/us-09-recurring-omission-pattern` | [`643caf1`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/643caf1) | u20241a195-cmd |
+| US-10 | Registro de cuenta del familiar | Sprint 1 | `feature/us-10-caregiver-registration` | [`ce70f0d`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/ce70f0d) | David Joel Morales Venegas |
+| US-11 | Verificación del correo del familiar | Sprint 1 | `feature/us-11-email-verification` | [`cd772b4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/cd772b4) | u202415820 |
+| US-12 | Registro del perfil del adulto mayor | Sprint 1 | `feature/us-12-older-adult-profile` | [`a0aa276`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/a0aa276) | u202415820 |
+| US-13 | Consentimiento para establecer el vínculo | Sprint 1 | `feature/us-13-care-consent` | [`ce70f0d`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/ce70f0d) | David Joel Morales Venegas |
+| US-14 | Creación de un tratamiento | Sprint 1 | `feature/us-14-create-treatment` | [`8cce4df`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/8cce4df) | Eduardo |
+| US-15 | Definición de dosis y frecuencia | Sprint 1 | `feature/us-15-dose-frequency` | [`7c4b3a6`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/7c4b3a6) | David Joel Morales Venegas |
+| US-16 | Configuración de horarios e instrucciones | Sprint 1 | `feature/us-16-schedule-instructions` | [`7c4b3a6`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/7c4b3a6) | David Joel Morales Venegas |
+| US-17 | Configuración de recordatorios | Sprint 1 | `feature/us-17-treatment-reminders` | [`157acea`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/157acea) | David Joel Morales Venegas |
+| US-18 | Activación y pausa de un tratamiento | Sprint 2 | `feature/us-18-treatment-activation-pause` | [`157acea`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/157acea) | David Joel Morales Venegas |
+| US-19 | Consulta del detalle de un tratamiento | Sprint 2 | `feature/us-19-treatment-detail` | [`157acea`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/157acea) | David Joel Morales Venegas |
+| US-20 | Consulta de la próxima toma | Sprint 1 | `feature/us-20-next-dose` | [`b2493b3`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/b2493b3) | u202415820 |
+| US-21 | Consulta del detalle de una toma | Sprint 2 | `feature/us-21-dose-detail` | [`6d2d8ab`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/6d2d8ab) | u202415820 |
+| US-22 | Recordatorio reforzado por falta de confirmación | Sprint 2 | `feature/us-22-reinforced-reminder` | [`6b336c1`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/6b336c1) | u202415820 |
+| US-23 | Confirmación dentro del periodo de tolerancia | Sprint 2 | `feature/us-23-late-dose-confirmation` | [`6d2d8ab`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/6d2d8ab) | u202415820 |
+| US-24 | Consulta de agenda diaria de tomas | Sprint 2 | `feature/us-24-daily-schedule` | [`6d2d8ab`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/6d2d8ab) | u202415820 |
+| US-25 | Consulta del estado reciente del adulto mayor | Sprint 2 | `feature/us-25-recent-care-status` | [`efc6d20`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/efc6d20) | Eduardo |
+| US-26 | Consulta del historial reciente de tomas | Sprint 2 | `feature/us-26-intake-history` | [`341810e`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/341810e) | u20241a195-cmd |
+| US-27 | Consulta del detalle de una alerta | Sprint 2 | `feature/us-27-alert-detail` | [`efc6d20`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/efc6d20) | Eduardo |
+| US-28 | Configuración de preferencias de notificación | Sprint 3 | `feature/us-28-notification-preferences` | [`c9533e4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) | Eduardo |
+| US-29 | Contacto con el adulto mayor ante una alerta | Sprint 2 | `feature/us-29-alert-contact` | [`efc6d20`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/efc6d20) | Eduardo |
+| US-30 | Registro de una nota de seguimiento | Sprint 4 | `feature/us-30-followup-note` | [`efc6d20`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/efc6d20) | Eduardo |
+| US-31 | Actualización del seguimiento de una alerta | Sprint 3 | `feature/us-31-alert-followup` | [`efc6d20`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/efc6d20) | Eduardo |
+| US-32 | Consulta del historial de adherencia | Sprint 3 | `feature/us-32-adherence-history` | [`341810e`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/341810e) | u20241a195-cmd |
+| US-33 | Identificación de tomas tardías y omitidas | Sprint 3 | `feature/us-33-late-omitted-classification` | [`341810e`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/341810e) | u20241a195-cmd |
+| US-34 | Recomendaciones a partir de patrones | Sprint 3 | `feature/us-34-adherence-recommendations` | [`341810e`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/341810e) | u20241a195-cmd |
+| US-35 | Ajuste del tamaño de texto | Sprint 2 | `feature/us-35-text-size` | [`c9533e4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) | Eduardo |
+| US-36 | Activación de mayor contraste | Sprint 2 | `feature/us-36-high-contrast` | [`c9533e4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) | Eduardo |
+| US-37 | Reducción de movimiento | Sprint 3 | `feature/us-37-reduced-motion` | [`c9533e4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) | Eduardo |
+| US-38 | Activación de ayuda de lectura | Sprint 3 | `feature/us-38-reading-assistance` | [`c9533e4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) | Eduardo |
+| US-39 | Configuración de horario de silencio y canales | Sprint 3 | `feature/us-39-quiet-hours-channels` | [`c9533e4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) | Eduardo |
+| US-40 | Registro de inventario inicial | Sprint 4 | `feature/us-40-initial-inventory` | [`270a898`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/270a898) | u202415820 |
+| US-41 | Consulta de stock restante | Sprint 4 | `feature/us-41-stock-status` | [`270a898`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/270a898) | u202415820 |
+| US-42 | Aviso de stock bajo | Sprint 4 | `feature/us-42-low-stock-alert` | [`e2c5d15`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/e2c5d15) | u202415820 |
+| US-43 | Registro de reposición de medicamento | Sprint 4 | `feature/us-43-restock` | [`270a898`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/270a898) | u202415820 |
+| US-44 | Consulta del plan actual | Sprint 4 | `feature/us-44-current-plan` | [`564466a`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/564466a) | u202415820 |
+| US-45 | Activación o cambio de suscripción | Sprint 4 | `feature/us-45-change-subscription` | [`564466a`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/564466a) | u202415820 |
+
+Catálogo Android: https://github.com/vitaHealth-UPC/mobile-android/blob/main/docs/architecture/user-stories.md
+
+Catálogo Flutter: https://github.com/vitaHealth-UPC/mobile-cross-platform/blob/main/docs/architecture/user-stories.md
+
+#### 4.2.2.4. Development Evidence for Sprint Review
+
+Implementamos los recorridos de Tata en Flutter con Dart, BLoC, adaptadores REST y persistencia local con Drift. Integramos confirmación por voz, agenda, tratamientos, seguimiento familiar, adherencia y preferencias de accesibilidad. Los servicios REST incorporan las operaciones de soporte para estos flujos.
+
+Al cierre del Sprint atendimos el primer reporte del tester (diez observaciones) y validamos los recorridos en un emulador contra el backend. Las correcciones agregan tratamientos con varios medicamentos y frecuencia «Cada N horas», dosis personalizada, stock inicial al registrar un medicamento, corrección del último ingreso de inventario con historial de movimientos, búsqueda y orden del catálogo, tamaño de texto con control deslizante y movimiento reducido en las transiciones. En el vínculo de cuidado, el familiar puede dejar de cuidar a una persona, ver si el adulto mayor tiene la sesión iniciada y generarle un código de acceso de un solo uso. Además, otro cuidador puede unirse con una invitación que el adulto mayor acepta o rechaza, y el adulto mayor puede eliminar su cuenta.
+
+La siguiente tabla reúne los commits de Flutter y de los servicios REST del Sprint 2.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| --- | --- | --- | --- | --- | --- |
+| `vitaHealth-UPC/web-services` | `main` | [`4bc1c69`](https://github.com/vitaHealth-UPC/web-services/commit/4bc1c69690374e3f8ff0971f995d646e1a4048a9) | `fix(ts-05): ignore delayed unconfirmed events after intake confirmation` | - | 10/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`8c128e8`](https://github.com/vitaHealth-UPC/web-services/commit/8c128e89150b5504a1d5fd009dd4c137c4d52d4a) | `fix(ts-05): lock scheduler candidates before reporting unresolved intakes` | - | 11/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`95d5638`](https://github.com/vitaHealth-UPC/web-services/commit/95d56383ed7f817b965580c6890016012469ed17) | `feat(ts-06): persist the call notification channel preference` | - | 11/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`8a4b0b7`](https://github.com/vitaHealth-UPC/web-services/commit/8a4b0b769417ad3cefcafad15f3501d855335835) | `feat(ts-06): persist notification policy and emergency contacts` | - | 11/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`2de88ed`](https://github.com/vitaHealth-UPC/web-services/commit/2de88edbbeb9bc9cfeef6cfcf1dd820029c6ba8c) | `fix(ts-06): serialize notification effects and escalation decisions` | - | 11/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`e3fab7e`](https://github.com/vitaHealth-UPC/web-services/commit/e3fab7e1635a207df1b591dc8b56a10501c439f8) | `release: consolidate verified APMO backend contracts and security` | - | 26/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`a3a8a7c`](https://github.com/vitaHealth-UPC/web-services/commit/a3a8a7c7401203419d77c72028a5cde37bd4113b) | `fix: minor changes` | - | 23/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`934fab2`](https://github.com/vitaHealth-UPC/web-services/commit/934fab26a1dc95c929436266ef06c2967814161d) | `merge: minor changes` | - | 23/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`f10227d`](https://github.com/vitaHealth-UPC/web-services/commit/f10227d391d3fac71685e59e2f6a83d2f8f2e9fa) | `feat(treatment): delete medications while retaining clinical history` | - | 24/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`52b19f2`](https://github.com/vitaHealth-UPC/web-services/commit/52b19f2556aa9af9d8bdfb053afb9ce05deac14d) | `fix(treatment): allow editing retired medications` | - | 24/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`cd00773`](https://github.com/vitaHealth-UPC/web-services/commit/cd007736dd2c6e2db7e661b336352570cf16afb0) | `feat(inventory): correct the newest receipt once and expose consumption history` | - | 25/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`ab19049`](https://github.com/vitaHealth-UPC/web-services/commit/ab19049ccb501555bf78ae326a6b0da6c06fa567) | `feat(treatment): support multi-medication plans and whole-hour intervals` | - | 25/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`5825e27`](https://github.com/vitaHealth-UPC/web-services/commit/5825e27cc5ff20ea85c30984e78de1d6c0386820) | `feat(care-link): end links, adult access codes, co-caregivers and account removal` | - | 25/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`786f8df`](https://github.com/vitaHealth-UPC/web-services/commit/786f8df5f82e23e7b17b672a58f25340a6a3bf74) | `merge: integrate tester report corrections` | - | 25/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`ce70f0d`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/ce70f0df518320cc1eec50431a3102471cb0bc1d) | `feat: share Flutter identity and care-link checkpoint` | - | 02/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`bfe62b9`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/bfe62b9ab3ad757fd68768da7c66ec7484d4e511) | `feat: add adult PIN access and next-dose home` | - | 03/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`4ff897a`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/4ff897a112169c3b43cd2cfcb960c1479fa5be37) | `feat: add weekly intake agenda and touch confirmation` | - | 03/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`7356703`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/7356703d578a864f4bf8e56f98fe6bbd5adf4f64) | `feat(intake-execution): confirm intakes by voice` | - | 13/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`8cce4df`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/8cce4dfe954cc4f739a3e5cd8e860f1d372f042f) | `feat(treatment-management): add medication and treatment flows` | - | 12/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`c9533e4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e416caddaa59c9167c5757571e4efb8b2c6) | `feat(accessibility-preferences): add accessibility and notification preferences` | - | 12/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`47d115f`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/47d115f3d21c06585334c1bceeb89af89b0ff0b8) | `feat(family-monitoring): add the family summary, alerts and notes screens` | - | 13/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`0d1e593`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/0d1e593006ff6ff20277d4b74175a01bf5746b15) | `feat(omission-escalation): migrate the Omission & Escalation bounded context` | - | 13/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`911a8a2`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/911a8a2ec557e042a19937e9bfd1f8484500c882) | `feat(adherence-analytics): load the weekly adherence for a host screen` | - | 11/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`4caf3b6`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/4caf3b6e78bdd2458380c4c4cefe44f7f28ef70e) | `feat(intake-execution): schedule dose reminders that arrive with the app closed` | - | 17/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`62c1acd`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/62c1acd2119ebd00852aa44828fc991933a7aa6a) | `feat(intake-execution): keep medication and treatment references in the offline cache` | - | 17/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`1aeea68`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/1aeea68393df3d848a3144ffe0076e691f88b939) | `feat(intake-execution): align weekly calendar and connect adult notes` | - | 18/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`001d82a`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/001d82ae3538a542991a0fa716059259d29966be) | `feat(treatment): align medication registration and carry regimen details` | - | 18/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`65c95b4`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/65c95b4b0524b147334e0365ea3d06f536ee5b61) | `feat(identity): connect social providers with guarded Tata sessions` | - | 23/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`7f00a2f`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/7f00a2f5d79279d7c3ff8e16e373f9ed7e1f675a) | `feat(omission): receive Android background messages with session checks` | - | 23/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`7e88fc6`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/7e88fc60ca6a9b021819d874d46b995e7832bf4b) | `fix(identity): improve access navigation and password visibility` | - | 24/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`d4c0408`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/d4c0408137f587247b11af4fbb358233a3d77096) | `fix(network): prepare backend before requests after inactivity` | - | 24/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`0c2cb6b`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/0c2cb6b955755d0dcf08505e557c61cf0522a520) | `merge: update Flutter release 1.0.0` | - | 24/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`d0cfe40`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/d0cfe407f28b24445ecbe4b548d2a69d03278cd2) | `fix(treatment): simplify medication flows and validate prescribed schedules` | - | 24/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`925c60c`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/925c60cf6c3d1f4ce7fb0952885391b0407b45ea) | `fix(treatment): align visual design and inline feedback` | - | 24/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`e43f302`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/e43f30284ab3abcff8bf0fdc97200a5d69db1b87) | `feat(treatment): add permanent medication catalog removal` | - | 24/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`03d7234`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/03d7234e6a436c26287e3e29552b220ab5139e7d) | `fix: address the first tester report` | - | 25/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`d060805`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/d060805521b6bdf5d66816913b135ec1d411ef94) | `fix: second caregiver, account removal and walkthrough usability fixes` | - | 25/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`39c7226`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/39c722655bf2ae4fece280a7f912e1602cc7efc2) | `merge: update Flutter release 1.0.0` | - | 25/11/2026 |
+
+
+<p align="center"><img src="assets/sprint2/flutter-commits.png" alt="Historial de commits de mobile-cross-platform en main" width="900"></p>
+
+*Figura. Historial de commits de mobile-cross-platform en main.*
+
+- web-services: https://github.com/vitaHealth-UPC/web-services/commits/main/
+- mobile-cross-platform: https://github.com/vitaHealth-UPC/mobile-cross-platform/commits/main/
+
+#### 4.2.2.5. Testing Suite Evidence for Sprint Review
+
+En Flutter usamos `flutter_test` para probar casos de uso, BLoC, repositorios y pantallas. Las respuestas HTTP se simulan con `MockClient` y la sesión con un almacén en memoria. Los servicios REST se prueban con JUnit 5, Spring Boot, MockMvc y H2.
+
+El 25/11/2026 Flutter ejecutó 906 pruebas automatizadas sin fallos sobre el código integrado en `39c7226`. El análisis estático no reportó incidencias y GitHub Actions completó las comprobaciones de Flutter y Web Services. Una prueba de extremo a extremo opcional (`tester_flows_probe_test`) recorrió los flujos del reporte del tester contra el backend real.
+
+**Unit Tests**
+
+| Prueba | Historias | Comportamiento |
+| --- | --- | --- |
+| ReportUnconfirmedIntakeCommandHandlerTest | TS-05 | Usa el plazo exacto del tratamiento, no sobrescribe una confirmación registrada y no publica dos veces la misma toma |
+| NotificationPolicyTest | TS-06, US-39 | Tiempos crecientes desde la toma programada, precisión al minuto y destinatarios normalizados |
+| SendReinforcedReminderCommandHandlerTest | TS-06 | Encola el recordatorio reforzado una sola vez, no lo envía para tomas resueltas y no simula la entrega si falla el almacenamiento |
+| access_bloc_test, session_repository_test y secure_session_store_test (Flutter) | US-10, US-11 | Sesión cifrada, restauración y descarte de respuestas que llegan después de un cambio de sesión |
+| registration_flow_test, registration_repository_test y recovery_test (Flutter) | US-10, US-11 | Registro del familiar, verificación del correo y recuperación de la contraseña |
+| care_link_repository_test, consent_flow_test y withdrawal_flow_test (Flutter) | US-02, US-12, US-13 | Registro del adulto mayor, invitación, consentimiento y su retiro |
+| pin_access_repository_test y pin_flow_test (Flutter) | US-01 | Creación del PIN, ingreso, PIN incorrecto y bloqueo temporal |
+| adult_home_test e intake_reader_test (Flutter) | US-20, US-24 | Próxima toma, progreso del día y agenda semanal |
+| intake_confirmation_test y dose_flow_test (Flutter) | US-06, US-21 | Detalle de la toma, confirmación por toque, confirmación repetida y tomas que ya no se pueden confirmar |
+
+**Integration & Acceptance Tests**
+
+| Prueba | Historias | Comportamiento |
+| --- | --- | --- |
+| AutomaticUnconfirmedIntakeIntegrationTest | TS-05 | La toma no confirmada se reporta una sola vez y queda omitida de forma definitiva |
+| UnconfirmedIntakeRollbackIntegrationTest | TS-05 | Un fallo en el procesamiento no bloquea a las demás tomas y se puede reintentar sin duplicar casos |
+| OmissionAndMonitoringFlowTest | TS-05 | Recorrido completo de la omisión: caso pendiente, alerta al familiar, escalamiento y cierre; un evento tardío no abre un caso para una toma confirmada |
+| NotificationConcurrencyIntegrationTest | TS-06 | Recordatorios y alertas concurrentes se encolan una sola vez y el escalamiento no se salta niveles |
+| CaregiverLinkManagementApiIntegrationTest | US-02, US-13 | El familiar termina un vínculo y genera un código de acceso de un solo uso; el adulto mayor con PIN se identifica sin recibir sesión y uno sin PIN recibe una sesión para crearlo |
+| CoCaregiverApiIntegrationTest | US-02, US-13 | Un segundo cuidador se une con una invitación, queda en espera hasta que el adulto mayor la acepta o rechaza, y la eliminación de la cuenta revoca vínculos y sesiones |
+| AccessibilityApiIntegrationTest | TS-06, US-39 | La política y los contactos de emergencia se conservan al recargar; una política inválida no sobrescribe la guardada |
+| caregiver_setup_flow_test, consent_flow_test y dose_flow_test (Flutter) | US-02, US-06, US-13 | Flujos completos en pantalla, desde el registro del adulto mayor y su consentimiento hasta la confirmación de una toma |
+
+Enlace a pruebas del backend:
+
+https://github.com/vitaHealth-UPC/web-services/tree/main/src/test
+
+Enlace a pruebas Flutter:
+
+https://github.com/vitaHealth-UPC/mobile-cross-platform/tree/main/test
+
+**Prueba de confirmación repetida en Flutter**
+
+```dart
+test('an idempotent replay is reported as already confirmed', () async {
+  final repo = RemoteIntakeConfirmation(
+    api: api((_) async => _json(evidence(alreadyConfirmed: true), 200)),
+    store: MemorySessionStore(session()),
+  );
+  final result = await ConfirmIntake(repo)('intake-1');
+  expect(
+    (result as AppSuccess<ConfirmationReceipt>).value.alreadyConfirmed,
+    isTrue,
+  );
+});
+```
+
+Enlace a intake_confirmation_test:
+
+https://github.com/vitaHealth-UPC/mobile-cross-platform/blob/main/test/intake_execution/intake_confirmation_test.dart
+
+Enlace a ReportUnconfirmedIntakeCommandHandlerTest:
+
+https://github.com/vitaHealth-UPC/web-services/blob/main/src/test/java/com/vitahealth/tata/intakeexecution/application/internal/commandservices/ReportUnconfirmedIntakeCommandHandlerTest.java
+
+**Pruebas de regresión recientes**
+
+| Prueba | Alcance | Comportamiento |
+| --- | --- | --- |
+| adult_access_code_test | Vínculo de cuidado | Códigos de acceso sin caracteres ambiguos, ingreso del adulto mayor con y sin PIN, fin del vínculo, segundo cuidador y eliminación de la cuenta. |
+| InventoryTest y RegimenFrequencyTest | Inventario y tratamientos | Corrección única del último ingreso antes de la primera toma y horarios derivados de la frecuencia «Cada N horas». |
+| login_screen_test y widget_test | Acceso | Mostrar y ocultar contraseña; retorno a bienvenida; conservación del formulario. |
+| backend_readiness_test | Transversal | Sondeos de salud concurrentes, presupuesto temporal, inactividad y no repetición de escrituras. |
+| AutomaticUnconfirmedIntakeIntegrationTest | TS-05 | Base de pruebas aislada; una toma reportada y omisión definitiva sin duplicados. |
+
+**Testing Commits**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| --- | --- | --- | --- | --- | --- |
+| `vitaHealth-UPC/web-services` | `main` | [`4bc1c69`](https://github.com/vitaHealth-UPC/web-services/commit/4bc1c69690374e3f8ff0971f995d646e1a4048a9) | `fix(ts-05): ignore delayed unconfirmed events after intake confirmation` | - | 10/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`8c128e8`](https://github.com/vitaHealth-UPC/web-services/commit/8c128e89150b5504a1d5fd009dd4c137c4d52d4a) | `fix(ts-05): lock scheduler candidates before reporting unresolved intakes` | - | 11/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`e3fab7e`](https://github.com/vitaHealth-UPC/web-services/commit/e3fab7e1635a207df1b591dc8b56a10501c439f8) | `release: consolidate verified APMO backend contracts and security` | - | 26/10/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`a3a8a7c`](https://github.com/vitaHealth-UPC/web-services/commit/a3a8a7c7401203419d77c72028a5cde37bd4113b) | `fix: minor changes` | - | 23/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`4ff897a`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/4ff897a112169c3b43cd2cfcb960c1479fa5be37) | `feat: add weekly intake agenda and touch confirmation` | - | 03/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`6ddcfe7`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/6ddcfe70a0b54ac2f75dc3a4d71330aba09f7e85) | `test(treatment): verify registration through activation routes` | - | 18/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`a5ba449`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/a5ba4491ff93f77734a148e92936a17b58acfa03) | `test(analytics): validate no-data fidelity and period selection` | - | 22/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`7e88fc6`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/7e88fc60ca6a9b021819d874d46b995e7832bf4b) | `fix(identity): improve access navigation and password visibility` | - | 24/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`d4c0408`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/d4c0408137f587247b11af4fbb358233a3d77096) | `fix(network): prepare backend before requests after inactivity` | - | 24/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`5825e27`](https://github.com/vitaHealth-UPC/web-services/commit/5825e27cc5ff20ea85c30984e78de1d6c0386820) | `feat(care-link): end links, adult access codes, co-caregivers and account removal` | - | 25/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`03d7234`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/03d7234e6a436c26287e3e29552b220ab5139e7d) | `fix: address the first tester report` | - | 25/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`d060805`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/d060805521b6bdf5d66816913b135ec1d411ef94) | `fix: second caregiver, account removal and walkthrough usability fixes` | - | 25/11/2026 |
+
+
+**Integración continua**
+
+| Producto | Commit | Evidencia |
+| --- | --- | --- |
+| Web Services | `934fab2` | [Backend CI: ejecución exitosa](https://github.com/vitaHealth-UPC/web-services/actions/runs/45325629923) |
+| Flutter | `8a6c78f` | [Flutter CI: ejecución exitosa](https://github.com/vitaHealth-UPC/mobile-cross-platform/actions/runs/45332012183) |
+| Flutter | `0c2cb6b` | [Flutter CI: ejecución exitosa](https://github.com/vitaHealth-UPC/mobile-cross-platform/actions/runs/45333137790); validación local: 885 pruebas aprobadas. |
+| Web Services | `786f8df` | [Backend CI: ejecución exitosa](https://github.com/vitaHealth-UPC/web-services/actions/runs/45650478726) |
+| Flutter | `39c7226` | [Flutter CI: ejecución exitosa](https://github.com/vitaHealth-UPC/mobile-cross-platform/actions/runs/45656161236); validación local: 906 pruebas aprobadas. |
+
+<p align="center"><img src="assets/sprint2/backend-ci.png" alt="Resultado de Backend CI sobre 934fab2" width="900"></p>
+
+*Figura. Resultado de Backend CI sobre 934fab2.*
+
+<p align="center"><img src="assets/sprint2/flutter-ci.png" alt="Resultado de Flutter CI sobre 0c2cb6b, Android e iOS" width="900"></p>
+
+*Figura. Resultado de Flutter CI sobre 0c2cb6b, Android e iOS.*
+
+<p align="center"><img src="assets/sprint2/backend-ci-786f8df.png" alt="Resultado de Backend CI sobre 786f8df" width="900"></p>
+
+*Figura. Resultado de Backend CI sobre 786f8df.*
+
+<p align="center"><img src="assets/sprint2/flutter-ci-39c7226.png" alt="Resultado de Flutter CI sobre 39c7226, Android e iOS" width="900"></p>
+
+*Figura. Resultado de Flutter CI sobre 39c7226, Android e iOS.*
+
+#### 4.2.2.6. Execution Evidence for Sprint Review
+
+**Mobile Application: Flutter**
+
+Las siguientes capturas muestran los recorridos de acceso, registro, agenda, seguimiento familiar, tratamientos y accesibilidad de Flutter, ejecutados mediante pruebas de widgets con datos de prueba.
+
+<p align="center">
+  <img src="assets/sprint2/flutter-access.png" alt="Inicio de sesión con contraseña oculta y visible, y registro del familiar en Flutter" width="960">
+</p>
+
+*Figura. Inicio de sesión con contraseña oculta y visible, y registro del familiar en Flutter.*
+
+<p align="center">
+  <img src="assets/sprint2/flutter-followup.png" alt="Agenda semanal de tomas, resumen familiar y detalle de una alerta en Flutter" width="960">
+</p>
+
+*Figura. Agenda semanal de tomas, resumen familiar y detalle de una alerta en Flutter.*
+
+<p align="center">
+  <img src="assets/sprint2/flutter-treatment.png" alt="Registro de medicamento, preferencias de accesibilidad e historial de adherencia en Flutter" width="960">
+</p>
+
+*Figura. Registro de medicamento, preferencias de accesibilidad e historial de adherencia en Flutter.*
+
+**Video de ejecución en Android nativa**
+
+El video presenta el recorrido por la aplicación Android nativa (Kotlin) conectada a los Web Services en Render. Muestra el seguimiento de familiares, el registro de medicamentos y tratamientos con horarios y recordatorios, el acceso del adulto mayor con código y PIN, la confirmación por voz, la agenda semanal, las alertas y el resumen familiar. La grabación de Flutter se presenta en la sección 4.2.3.6.
+
+<p align="center">
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQC--Tje4r_1TZOlDkHgd0rlAWqwijhKHMg_A8mfEWLyf8s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LRx9mR">
+    <img src="assets/sprint2/video-ejecucion-android.png" alt="Video de ejecución del Sprint 2 en la aplicación Android nativa" width="320">
+  </a>
+</p>
+
+*Figura. Demostración de Tata en Android nativa, Sprint 2.*
+
+Enlace a video en OneDrive: [Demostración de Android nativa](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQC--Tje4r_1TZOlDkHgd0rlAWqwijhKHMg_A8mfEWLyf8s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LRx9mR)
+
+Duración: `4:15`.
+
+#### 4.2.2.7. Services Documentation Evidence for Sprint Review
+
+El Sprint 2 amplía la documentación OpenAPI de 64 a 81 operaciones (17 adicionales). La consulta del documento público del 24/11/2026 confirma las 81 operaciones. Las 17 operaciones añadidas complementan los contratos de la sección 4.2.1.7. Las nuevas pertenecen a los Bounded Contexts Identity & Subscription (inicio de sesión social, recuperación de contraseña y dispositivos push), Care Link (edición del adulto mayor, contacto de emergencia y retiro del consentimiento), Treatment Management (reactivación de medicamentos y medicamentos del adulto mayor), Family Monitoring (línea de tiempo de alertas y notas de rutina), Adherence Analytics (resumen por tratamiento) y Accessibility & Preferences (tema oscuro y política de notificación). Las operaciones protegidas requieren `Authorization: Bearer <token>`; las operaciones públicas se indican en la tabla. Los ejemplos de respuesta proceden de la ejecución local documentada por el equipo con datos de demostración. Tres ejemplos ilustran únicamente la estructura de respuesta: el inicio de sesión social (necesita un token válido de Firebase), el restablecimiento de contraseña (necesita el código que llega por correo) y la línea de tiempo de una alerta (la cuenta demo no tiene alertas). El resumen de adherencia por tratamiento devuelve `204` porque la cuenta demo aún no tiene tomas pasadas.
+
+Entre el 24/11/2026 y el 25/11/2026 se publicaron diez operaciones más, con lo que el documento público reúne 91 operaciones. Se detallan en la tabla **Operaciones añadidas al cierre del Sprint**.
+
+Repositorio de Web Services: https://github.com/vitaHealth-UPC/web-services
+
+Documentación desplegada: https://web-services-yzxl.onrender.com/swagger-ui/index.html
+
+**Identity & Subscription**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Ejemplo de response | Explicación del response | Documentación |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/api/v1/social-sessions` | Iniciar sesión con una cuenta social (Google), verificando el token de Firebase | POST | `POST /api/v1/social-sessions` | Body: `firebaseIdToken` (token de identidad que entrega Firebase Authentication). | `200` `{"accountId":"d3a10000-0000-4000-8000-000000000001","accessToken":"<jwt>","expiresAt":"2026-11-11T18:06:22Z"}` | Endpoint público. Verifica la firma del token con Firebase y devuelve una sesión de cuidador igual a la del inicio de sesión con contraseña. `400` si falta el token; `503 SOCIAL_PROVIDER_UNAVAILABLE` si el proveedor no está configurado o no responde (respuesta real al probar con un token de prueba). El ejemplo `200` lo armamos con la estructura real, porque requiere un token válido de Firebase. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Identity & Subscription |
+| `/api/v1/me/social-identities` | Vincular una cuenta social a la cuenta del cuidador autenticado | PUT | `PUT /api/v1/me/social-identities` | Body: `firebaseIdToken`. | `204` Sin cuerpo | Asocia la identidad de Firebase a la cuenta de la sesión; después el cuidador puede entrar con `POST /api/v1/social-sessions`. Solo acepta sesiones de cuidador. `503 SOCIAL_PROVIDER_UNAVAILABLE` si el proveedor no está disponible (respuesta real al probar con un token de prueba). El `204` es la respuesta de éxito definida en el controlador. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Identity & Subscription |
+| `/api/v1/password-recovery-requests` | Solicitar la recuperación de la contraseña | POST | `POST /api/v1/password-recovery-requests` | Body: `email`. | `202` Sin cuerpo | Endpoint público. Responde `202` exista o no la cuenta, para no revelar qué correos están registrados; si existe, genera un código de recuperación de un solo uso. `400` si el correo no tiene formato válido. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Identity & Subscription |
+| `/api/v1/password-recoveries` | Restablecer la contraseña con el código de recuperación | POST | `POST /api/v1/password-recoveries` | Body: `email`, `code`, `newPassword` (hasta 72 caracteres). | `204` Sin cuerpo | Endpoint público. Cambia la contraseña y consume el código. `400 INVALID_RECOVERY_CODE` si el código es incorrecto, venció o ya se usó (respuesta real: `{"detail":"The recovery code is invalid or is no longer available.","instance":"/api/v1/password-recoveries","status":400,"title":"INVALID_RECOVERY_CODE"}`). El ejemplo `204` lo armamos con la respuesta de éxito del controlador, porque el código real llega por correo. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Identity & Subscription |
+| `/api/v1/push-devices/{installationId}` | Registrar o rotar el token FCM del dispositivo | PUT | `PUT /api/v1/push-devices/{installationId}` | Path: `installationId` (UUID que crea la instalación).<br>Body: `token` (token FCM actual). | `200` `{"installationId":"6d3f1c52-9a7e-4b1d-8f20-3c5e7a91b4d6","updatedAt":"2026-11-11T06:06:23.060719Z"}` | La propiedad se deriva de la sesión; el token del dispositivo no se devuelve. Repetir el mismo token conserva `updatedAt`. `409` si el token ya pertenece a otra instalación; `401` sin sesión válida. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Identity & Subscription |
+| `/api/v1/push-devices/{installationId}` | Eliminar el registro del dispositivo | DELETE | `DELETE /api/v1/push-devices/{installationId}` | Path: `installationId`. | `204` Sin cuerpo | Quita el dispositivo de la sesión que lo registró; repetir la llamada también responde `204`. `403` si lo intenta otra sesión. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Identity & Subscription |
+
+**Care Link**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Ejemplo de response | Explicación del response | Documentación |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/api/v1/older-adults/{olderAdultId}` | Editar el nombre y la fecha de nacimiento del adulto mayor | PUT | `PUT /api/v1/older-adults/{olderAdultId}` | Path: `olderAdultId`.<br>Body: `fullName`, `birthDate` (`AAAA-MM-DD`). | `200` `{"id":"d3a10000-0000-4000-8000-000000000002","registeredByCaregiverId":"d3a10000-0000-4000-8000-000000000001","fullName":"Rosa Vargas Quispe","birthDate":"1948-05-12","emergencyContactName":"Diego Vargas","emergencyContactRelationship":"Son","emergencyContactPhone":"999888777","createdAt":"2026-11-11T06:06:16.200916Z"}` | Devuelve el perfil actualizado. `400` si falta el nombre o la fecha. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · older-adults-controller |
+| `/api/v1/older-adults/{olderAdultId}/emergency-contact` | Actualizar el contacto de emergencia del adulto mayor | PUT | `PUT /api/v1/older-adults/{olderAdultId}/emergency-contact` | Path: `olderAdultId`.<br>Body: `fullName`, `relationship`, `phone`. | `200` `{"id":"d3a10000-0000-4000-8000-000000000002","registeredByCaregiverId":"d3a10000-0000-4000-8000-000000000001","fullName":"Rosa Vargas Quispe","birthDate":"1948-05-12","emergencyContactName":"Diego Vargas","emergencyContactRelationship":"Hijo","emergencyContactPhone":"999888777","createdAt":"2026-11-11T06:06:16.200916Z"}` | Devuelve el perfil con el contacto nuevo. Guardar un contacto no concede acceso de cuidado. `400` si falta algún dato. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · older-adults-controller |
+| `/api/v1/care-links/{careLinkId}/consent` | Retirar el consentimiento de un vínculo de cuidado | DELETE | `DELETE /api/v1/care-links/{careLinkId}/consent` | Path: `careLinkId`. | `204` Sin cuerpo | Lo ejecuta el adulto mayor con su propia sesión: el actor sale de la credencial, no del cuerpo. El vínculo deja de estar activo y se revocan las credenciales ligadas a él. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links-controller |
+
+**Treatment Management**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Ejemplo de response | Explicación del response | Documentación |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/api/v1/medications/{medicationId}/reactivation` | Reactivar un medicamento (US-04) | POST | `POST /api/v1/medications/{medicationId}/reactivation?caregiverId={caregiverId}` | Path: `medicationId`.<br>Query: `caregiverId`. | `200` `{"id":"8f6e4da9-ea94-4690-a8c4-36818c596079","olderAdultId":"d3a10000-0000-4000-8000-000000000002","name":"Losartán","presentation":"50 mg, tableta","active":true}` | El medicamento vuelve a `active: true`. No reanuda los tratamientos que se pausaron al desactivarlo: hay que reanudarlos con `POST /api/v1/treatments/{treatmentId}/resume`. 403 si el cuidador no tiene un vínculo de cuidado activo con el adulto mayor. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Medications |
+| `/api/v1/me/medications` | Consultar mis medicamentos con sus tratamientos (adulto mayor) | GET | `GET /api/v1/me/medications` | Sin parámetros: el adulto mayor sale de la sesión con PIN. | `200` `[{"medication":{"id":"8f6e4da9-ea94-4690-a8c4-36818c596079","olderAdultId":"d3a10000-0000-4000-8000-000000000002","name":"Losartán","presentation":"50 mg, tableta","active":true},"treatments":[]}]` | Devuelve cada medicamento con la lista de sus tratamientos (`treatments` vacía si todavía no tiene). Ningún parámetro permite elegir a otro adulto mayor. `401` sin sesión. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Medications |
+
+**Family Monitoring**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Ejemplo de response | Explicación del response | Documentación |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/api/v1/older-adults/{olderAdultId}/alerts/{alertId}/timeline` | Consultar la línea de tiempo registrada de una alerta (US-27) | GET | `GET /api/v1/older-adults/{olderAdultId}/alerts/{alertId}/timeline?caregiverId={caregiverId}` | Path: `olderAdultId`, `alertId` (numérico).<br>Query: `caregiverId`. | `200` `[{"type":"INTAKE_SCHEDULED","occurredAt":"2026-11-11T13:00:00Z"},{"type":"ALERT_GENERATED","occurredAt":"2026-11-11T13:20:00Z"}]` | Devuelve solo los instantes que quedaron guardados: `INTAKE_SCHEDULED`, `ALERT_GENERATED` y, si se cerró, `ALERT_CLOSED`; no estima si la notificación llegó. El ejemplo `200` lo armamos con la estructura real, porque la cuenta demo no tiene alertas. Con un `alertId` que no existe responde `404 NOT_FOUND` (respuesta real) y sin sesión `401 AUTHENTICATION_REQUIRED`; 403 si el cuidador no tiene un vínculo de cuidado activo con el adulto mayor. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Alerts |
+| `/api/v1/me/notes` | Agregar una nota de rutina privada (adulto mayor) | POST | `POST /api/v1/me/notes` | Body: `title` (hasta 100), `text` (hasta 1000), `category` (`MEDICATION` o `ROUTINE`). | `201` `{"id":1,"title":"Control de presión","text":"Medir la presión antes del desayuno","category":"ROUTINE","recordedAt":"2026-11-11T06:06:23.293304Z"}` | Guarda la nota a nombre del adulto mayor de la sesión. Son notas distintas de las de seguimiento del cuidador. `400` si falta un dato o la categoría no es válida. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Personal Notes |
+| `/api/v1/me/notes` | Listar mis notas de rutina | GET | `GET /api/v1/me/notes` | Sin parámetros. | `200` `[{"id":1,"title":"Control de presión","text":"Medir la presión antes del desayuno","category":"ROUTINE","recordedAt":"2026-11-11T06:06:23.293304Z"}]` | Devuelve las notas del adulto mayor autenticado; lista vacía si no tiene. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Personal Notes |
+
+**Adherence Analytics**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Ejemplo de response | Explicación del response | Documentación |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/api/v1/older-adults/{olderAdultId}/adherence/treatments/{treatmentId}/summary` | Consultar el resumen de adherencia de un tratamiento | GET | `GET /api/v1/older-adults/{olderAdultId}/adherence/treatments/{treatmentId}/summary?days={days}&zone={zone}` | Path: `olderAdultId`, `treatmentId`.<br>Query: `days` (opcional, 7 por defecto), `zone` (opcional, `America/Lima` por defecto). | `204` Sin cuerpo | Devuelve el mismo resumen de `/adherence/summary` (porcentajes, tendencia, tomas recientes y patrón), pero solo con las tomas de ese tratamiento. `204` si todavía no hay tomas definitivas, como en la cuenta demo; `400` si el período o la zona son inválidos. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Adherence Analytics |
+
+**Accessibility & Preferences**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Ejemplo de response | Explicación del response | Documentación |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/api/v1/users/{userId}/preferences/dark-theme` | Activar o desactivar el tema oscuro | PUT | `PUT /api/v1/users/{userId}/preferences/dark-theme` | Path: `userId`.<br>Body: `enabled` (booleano). | `200` `{"userId":"d3a10000-0000-4000-8000-000000000002","textSize":"MEDIUM","highContrast":false,"reducedMotion":false,"readingAssistance":false,"voiceConfirmationEnabled":true,"quietHours":null,"notificationChannels":[{"type":"PUSH","enabled":true},{"type":"SMS","enabled":false},{"type":"EMAIL","enabled":false},{"type":"CALL","enabled":false}],"notificationPolicy":{"reminderMinutes":10,"pendingAlertMinutes":20,"omittedAlertMinutes":120,"escalationMinutes":180,"dailySummaryTime":"20:00:00"},"emergencyContacts":[],"darkTheme":true}` | Devuelve las preferencias completas, ahora con `darkTheme`, la política de notificación y los contactos de emergencia. El cambio se conserva para las próximas sesiones. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Accessibility |
+| `/api/v1/users/{userId}/notification-preferences/policy` | Reemplazar los tiempos de aviso y los contactos de emergencia (US-39) | PUT | `PUT /api/v1/users/{userId}/notification-preferences/policy` | Path: `userId`.<br>Body: `policy` (`reminderMinutes`, `pendingAlertMinutes`, `omittedAlertMinutes`, `escalationMinutes`, enteros desde 1; `dailySummaryTime` opcional, `HH:mm`) y `contacts` (lista de `name` y `phone`). | `200` `{"userId":"d3a10000-0000-4000-8000-000000000002","textSize":"MEDIUM","highContrast":false,"reducedMotion":false,"readingAssistance":false,"voiceConfirmationEnabled":true,"quietHours":null,"notificationChannels":[{"type":"PUSH","enabled":true},{"type":"SMS","enabled":false},{"type":"EMAIL","enabled":false},{"type":"CALL","enabled":false}],"notificationPolicy":{"reminderMinutes":10,"pendingAlertMinutes":20,"omittedAlertMinutes":120,"escalationMinutes":180,"dailySummaryTime":"20:00:00"},"emergencyContacts":[{"name":"Diego Vargas","phone":"999888777"}],"darkTheme":true}` | Guarda la política sin tocar las horas de silencio, los canales ni la dosis. Los retrasos deben crecer del recordatorio a la escalación y se miden desde la toma programada; un `dailySummaryTime` nulo desactiva el resumen. `400` si los tiempos o los contactos no son válidos. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Notification Preferences |
+
+**Operaciones añadidas al cierre del Sprint**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Ejemplo de response | Explicación del response | Documentación |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/api/v1/medications/{medicationId}` | Eliminar un medicamento del catálogo | DELETE | `DELETE /api/v1/medications/{medicationId}?caregiverId={caregiverId}` | Path: `medicationId`.<br>Query: `caregiverId`. | `204` Sin cuerpo | Retira el medicamento del catálogo del familiar y conserva el historial clínico de sus tomas. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Medications |
+| `/api/v1/inventories/{medicationId}/batches/{batchId}` | Corregir el último ingreso de inventario | PUT | `PUT /api/v1/inventories/{medicationId}/batches/{batchId}` | Path: `medicationId`, `batchId`.<br>Body: `quantity` (positivo), `lot` (opcional), `replenishmentThreshold` (solo para el stock inicial). | `200` Inventario con `latestReceiptCorrectable:false` y `recentConsumptions` | Se permite una sola corrección y antes de que se registre una toma; si no, `409 RECEIPT_NOT_CORRECTABLE`. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · Inventory |
+| `/api/v1/care-links/{careLinkId}` | Terminar un vínculo de cuidado (el familiar deja de cuidar) | DELETE | `DELETE /api/v1/care-links/{careLinkId}?caregiverId={caregiverId}` | Path: `careLinkId`.<br>Query: `caregiverId`. | `204` Sin cuerpo | Termina solo el vínculo de ese familiar; los demás cuidadores conservan el suyo. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links |
+| `/api/v1/care-links/{careLinkId}/access-codes` | Generar un código de acceso para el adulto mayor | POST | `POST /api/v1/care-links/{careLinkId}/access-codes` | Path: `careLinkId`.<br>Body: `caregiverId`. | `201` `{"careLinkId":"c1a20000-0000-4000-8000-000000000010","code":"K7PM-Q2XD","expiresAt":"2026-11-26T15:00:00Z"}` | Código de un solo uso, válido 24 horas y sin caracteres que se confundan, para volver a entrar tras cambiar de celular o cerrar sesión. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links |
+| `/api/v1/care-links/access-code-redemptions` | Ingresar con el código de acceso | POST | `POST /api/v1/care-links/access-code-redemptions` | Body: `code`. | `200` `{"careLinkId":"c1a20000-0000-4000-8000-000000000010","olderAdultId":"d3a10000-0000-4000-8000-000000000002","olderAdultName":"Rosa Vargas","pinRegistered":true,"accessToken":null,"expiresAt":null}` | Endpoint público. Si el adulto mayor ya tiene PIN, solo se identifica y luego ingresa con su PIN; si no, recibe una sesión para crearlo. `410` si el código venció o ya se usó. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links |
+| `/api/v1/care-links/{careLinkId}/caregiver-invitations` | Invitar a otro cuidador | POST | `POST /api/v1/care-links/{careLinkId}/caregiver-invitations` | Path: `careLinkId`.<br>Body: `caregiverId`. | `201` `{"careLinkId":"c1a20000-0000-4000-8000-000000000010","code":"M4TR-8KZP","expiresAt":"2026-11-26T15:05:00Z"}` | Código de un solo uso que el familiar comparte con el otro cuidador. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links |
+| `/api/v1/care-links/caregiver-joins` | Unirse como cuidador con una invitación | POST | `POST /api/v1/care-links/caregiver-joins` | Body: `caregiverId`, `code`. | `201` Vínculo en estado `AWAITING_CONSENT` | El nuevo vínculo queda en espera hasta que el adulto mayor lo acepte. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links |
+| `/api/v1/care-links/caregiver-requests` | Consultar solicitudes de otros cuidadores | GET | `GET /api/v1/care-links/caregiver-requests` | Sin parámetros: el adulto mayor sale de la sesión. | `200` `[{"careLinkId":"c1a20000-0000-4000-8000-000000000011","caregiverId":"d3a10000-0000-4000-8000-000000000003","caregiverName":"Diego Vargas","requestedAt":"2026-11-25T15:10:00Z"}]` | Lista vacía si no hay solicitudes pendientes. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links |
+| `/api/v1/care-links/caregiver-requests/{requestId}/decision` | Aceptar o rechazar a otro cuidador | POST | `POST /api/v1/care-links/caregiver-requests/{requestId}/decision` | Path: `requestId`.<br>Body: `accepted` (booleano). | `200` Vínculo confirmado o rechazado | Solo el adulto mayor del vínculo puede decidir. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links |
+| `/api/v1/care-links/adult-account` | Eliminar la cuenta del adulto mayor | DELETE | `DELETE /api/v1/care-links/adult-account` | Sin parámetros: el adulto mayor sale de la sesión. | `204` Sin cuerpo | Termina todos sus vínculos, revoca sus sesiones y borra su PIN; el historial se conserva solo para auditoría. | https://web-services-yzxl.onrender.com/swagger-ui/index.html · care-links |
+
+**Capturas de la documentación**
+
+<p align="center"><img src="assets/sprint2/swagger-closing-ops.png" alt="Swagger UI desplegado en Render: operaciones añadidas al cierre del Sprint" width="960"></p>
+
+*Figura. Swagger UI desplegado en Render: operaciones añadidas al cierre del Sprint.*
+
+![Swagger UI: operaciones nuevas de Identity & Subscription.](assets/services-documentation/s2-swagger-identity-subscription.png)
+
+*Figura 25. Swagger UI: operaciones nuevas de Identity & Subscription (sesión social, recuperación de contraseña y dispositivos push).*
+
+![Swagger UI: operaciones nuevas de Care Link.](assets/services-documentation/s2-swagger-care-link.png)
+
+*Figura 26. Swagger UI: operaciones nuevas de Care Link.*
+
+![Swagger UI: operaciones nuevas de Treatment Management.](assets/services-documentation/s2-swagger-medications.png)
+
+*Figura 27. Swagger UI: operaciones nuevas de Medications (reactivación y `/me/medications`).*
+
+![Swagger UI: operaciones nuevas de Family Monitoring.](assets/services-documentation/s2-swagger-family-monitoring.png)
+
+*Figura 28. Swagger UI: operaciones nuevas de Family Monitoring (línea de tiempo y notas de rutina).*
+
+![Swagger UI: operaciones nuevas de Adherence Analytics y Accessibility.](assets/services-documentation/s2-swagger-analytics-accessibility.png)
+
+*Figura 29. Swagger UI: resumen de adherencia por tratamiento, tema oscuro y política de notificación.*
+
+**Commits de documentación del Sprint**
+
+Estos son los commits de `develop` que agregan o cambian las operaciones documentadas con OpenAPI en este Sprint.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| --- | --- | --- | --- | --- | --- |
+| `vitaHealth-UPC/web-services` | `feature/ts-06-push-notification-integration` | [`8a4b0b7`](https://github.com/vitaHealth-UPC/web-services/commit/8a4b0b7) | `feat(ts-06): persist notification policy and emergency contacts` | - | 11/10/2026 |
+| `vitaHealth-UPC/web-services` | `fix/backend-architecture` | [`e3fab7e`](https://github.com/vitaHealth-UPC/web-services/commit/e3fab7e) | `release: consolidate verified APMO backend contracts and security` | Includes dark theme persistence, alert timeline, medication reactivation, treatment consistency, adherence context, API contract integration and regression coverage. | 22/10/2026 |
+| `vitaHealth-UPC/web-services` | `fix/backend-architecture` | [`0e24649`](https://github.com/vitaHealth-UPC/web-services/commit/0e24649) | `fix: minor changes` | Agrega los controladores de dispositivos push y de notas personales. | 22/10/2026 |
+| `vitaHealth-UPC/web-services` | `fix/backend-architecture` | [`56e9b76`](https://github.com/vitaHealth-UPC/web-services/commit/56e9b76) | `fix: minor changes` | Agrega los controladores de sesión social y de recuperación de contraseña. | 27/10/2026 |
+| `vitaHealth-UPC/web-services` | `fix/backend-architecture` | [`f10227d`](https://github.com/vitaHealth-UPC/web-services/commit/f10227d391d3fac71685e59e2f6a83d2f8f2e9fa) | `feat(treatment): delete medications while retaining clinical history` | Agrega la eliminación de medicamentos del catálogo. | 24/11/2026 |
+| `vitaHealth-UPC/web-services` | `fix/backend-architecture` | [`cd00773`](https://github.com/vitaHealth-UPC/web-services/commit/cd007736dd2c6e2db7e661b336352570cf16afb0) | `feat(inventory): correct the newest receipt once and expose consumption history` | Agrega la corrección del último ingreso de inventario. | 25/11/2026 |
+| `vitaHealth-UPC/web-services` | `fix/backend-architecture` | [`5825e27`](https://github.com/vitaHealth-UPC/web-services/commit/5825e27cc5ff20ea85c30984e78de1d6c0386820) | `feat(care-link): end links, adult access codes, co-caregivers and account removal` | Agrega el fin del vínculo, los códigos de acceso, el segundo cuidador y la eliminación de la cuenta. | 25/11/2026 |
+
+
+
+
+[Documento OpenAPI público](https://web-services-yzxl.onrender.com/v3/api-docs). El 25/11/2026 el documento publicado reunía 91 operaciones.
+
+**Consulta pública de muestra**
+
+La solicitud GET /api/v1/plans del 24/11/2026 devolvió HTTP 200 y el catálogo de planes ESSENTIAL y FAMILY, con precio mensual, moneda PEN y capacidades asociadas. La siguiente captura corresponde a la respuesta JSON del servidor público.
+
+<p align="center"><img src="assets/sprint2/api-plans.png" alt="Respuesta del endpoint público GET /api/v1/plans" width="900"></p>
+
+*Figura. Respuesta del endpoint público GET /api/v1/plans.*
+
+#### 4.2.2.8. Software Deployment Evidence for Sprint Review
+
+En este Sprint no cambió la infraestructura: seguimos con GitHub Pages para el Landing Page, Render para los Web Services y Neon para la base de datos PostgreSQL, que configuramos en la sección 4.1.4 y desplegamos en el Sprint 1. Lo nuevo es que pasamos el backend a la rama `main` (release `v2.0.0`) y lo redesplegamos en Render con las 17 operaciones nuevas (sección 4.2.2.7) y las variables de entorno que esa versión exige. La aplicación multiplataforma se integra en main con la versión 1.0.0.
+
+| Producto | Plataforma | Configuración / evidencia | URL |
+| --- | --- | --- | --- |
+| Landing Page | GitHub Pages (GitHub Actions) | Publicado desde el Sprint 1. | https://vitahealth-upc.github.io/landing-page/ |
+| Web Services | Render (Web Service con Docker, plan Free; rama `main`) | Despliegue automático de `786f8df` (tag `v1.1.0`) el 25/11/2026, en estado *Live*. El contrato público incluye 91 operaciones. | https://web-services-yzxl.onrender.com |
+| Base de datos | Neon (PostgreSQL, proyecto TATA, branch `production`, base `tata`) | Sin cambios de infraestructura. Las tablas y columnas nuevas se crean al arrancar con `spring.jpa.hibernate.ddl-auto=update`. | (conexión privada) |
+| Aplicación Flutter | GitHub Actions (`flutter-ci.yml`) | Tag `v1.0.0` sobre `39c7226`; 906 pruebas locales aprobadas. | https://github.com/vitaHealth-UPC/mobile-cross-platform |
+
+**Landing Page**
+
+<p align="center">
+  <img src="assets/sprint2/landing-live.png" alt="Landing Page desplegada en GitHub Pages, consultada el 24/11/2026" width="960">
+</p>
+
+*Figura. Landing Page desplegada en GitHub Pages, consultada el 24/11/2026.*
+
+**Web Services: redespliegue en Render**
+
+El backend desplegado en el Sprint 1 tenía 64 operaciones. Para publicar las 81 de este Sprint, integramos el trabajo a `main` (commit `9f6fd73`, etiqueta `v2.0.0`, 11 de noviembre de 2026) y el servicio de Render pasó a desplegar esa rama. Render construye la imagen Docker del repositorio `vitaHealth-UPC/web-services`: el `Dockerfile` compila con Maven y Temurin 26 y ejecuta el JAR con el perfil `prod`. Además de las variables del Sprint 1 (`SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD` y `TATA_DEMO_SEED`), esta versión exige estas, que se cargan solo como variables de entorno de Render y no quedan en el repositorio:
+
+| Variable | Para qué sirve |
+| --- | --- |
+| `TATA_JWT_SECRET_BASE64` | Clave de 32 bytes en Base64 con la que se firman las sesiones. Sin ella el backend no arranca; si cambia, las sesiones anteriores dejan de valer. |
+| `TATA_EMAIL_ENCRYPTION_ACTIVE_KEY_ID` y `TATA_EMAIL_ENCRYPTION_KEYS_<ID>` | Identificador de la clave activa y clave AES de 32 bytes en Base64 con la que se cifra la solicitud de verificación del correo. El arranque rechaza una clave ausente o inválida. |
+| `TATA_FIREBASE_PROJECT_ID` | Proyecto de Firebase (`tata-vitahealth`) contra el que se verifica el token del inicio de sesión social. Sin él, `POST /api/v1/social-sessions` responde `503 SOCIAL_PROVIDER_UNAVAILABLE`. |
+| `TATA_GOOGLE_SPEECH_ENABLED` | Activa el reconocimiento de voz de Google Cloud en la confirmación por voz (valor por defecto `false`). |
+| `TATA_RESEND_API_KEY` y `TATA_RESEND_SENDER` | Credenciales del proveedor de correo Resend para enviar los códigos de verificación y de recuperación. |
+
+Al guardar las variables nuevas, Render lanzó el despliegue (*Trigger: Environment updated by you*) sobre el commit `9f6fd73`. Terminó con *Deploy succeeded* en 23 segundos, el 12 de noviembre de 2026 a las 12:35 a. m. (GMT-5), y el servicio quedó en estado *Live* en https://web-services-yzxl.onrender.com. Hibernate utiliza actualización de esquema para incorporar las tablas y columnas nuevas (dispositivos push, notas de rutina, tema oscuro y política de notificación). Como el plan Free suspende la instancia cuando no recibe tráfico, la primera petición después de un rato puede tardar en responder.
+
+![Render: despliegue exitoso del commit 9f6fd73 y servicio en estado Live.](assets/redeploy.jpeg)
+
+*Figura 13. Render: despliegue exitoso del commit `9f6fd73` (release `v2.0.0`) y servicio en estado Live.*
+
+El 25/11/2026, Render inició el despliegue automático del commit `786f8df` a las 11:01:39 a. m. (GMT-5). El proceso duró 5 minutos y 6 segundos y el panel registró el servicio en estado *Deploy succeeded | Live*.
+
+<p align="center"><img src="assets/sprint2/render-live-786f8df.png" alt="Panel de Render con Auto-Deploy del commit 786f8df, duración de 5 minutos y 6 segundos y estado Live" width="960"></p>
+
+*Figura. Despliegue automático del backend Tata en Render, commit `786f8df`.*
+
+**Commits de despliegue del Sprint**
+
+Estos son los commits que cambian lo que se construye y se despliega en este Sprint: el release del backend que se publica en Render y el flujo de integración continua de la aplicación Flutter.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| --- | --- | --- | --- | --- | --- |
+| `vitaHealth-UPC/web-services` | `main` | [`9f6fd73`](https://github.com/vitaHealth-UPC/web-services/commit/9f6fd73) | `merge: minor changes` | Integra el backend del Sprint 2 a `main` (etiqueta `v2.0.0`), la rama que despliega Render. | 11/11/2026 |
+| `vitaHealth-UPC/web-services` | `main` | [`786f8df`](https://github.com/vitaHealth-UPC/web-services/commit/786f8df5f82e23e7b17b672a58f25340a6a3bf74) | `merge: integrate tester report corrections` | Integra las correcciones del reporte del tester a `main` (etiqueta `v1.1.0`), que Render redespliega. | 25/11/2026 |
+| `vitaHealth-UPC/mobile-cross-platform` | `main` | [`ed44709`](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/ed44709) | `chore: initialize Flutter scaffold` | Incluye el flujo `flutter-ci.yml`. | 27/10/2026 |
+
+
+
+
+**Versiones integradas al 25/11/2026**
+
+| Producto | Revisión publicada | Evidencia |
+| --- | --- | --- |
+| Web Services | `786f8df` | [Backend CI](https://github.com/vitaHealth-UPC/web-services/actions/runs/45650478726), [Tag v1.1.0](https://github.com/vitaHealth-UPC/web-services/tree/v1.1.0) |
+| Flutter | `39c7226` | [Flutter CI](https://github.com/vitaHealth-UPC/mobile-cross-platform/actions/runs/45656161236), [Tag v1.0.0](https://github.com/vitaHealth-UPC/mobile-cross-platform/tree/v1.0.0) |
+
+El 25/11/2026 el servicio público respondió con 91 operaciones documentadas. Flutter prepara el backend mediante una comprobación de salud al inicio y tras diez minutos sin contacto, con un presupuesto de 120 segundos; las operaciones mantienen 30 segundos de timeout y las escrituras no se repiten automáticamente.
+
+#### 4.2.2.9. Team Collaboration Insights during Sprint
+
+<p align="center">
+  <img src="assets/sprint2/flutter-collaboration.png" alt="Contribuciones semanales en main de mobile-cross-platform, según GitHub Insights (últimos tres meses)" width="960">
+</p>
+
+*Figura. Contribuciones semanales en main de mobile-cross-platform, según GitHub Insights (últimos tres meses).*
+
+La actividad de Flutter se concentra entre finales de octubre y noviembre. Leonardo trabajó en la confirmación de tomas, recordatorios y persistencia; Sofía en adherencia y navegación accesible; Eduardo en tratamientos, accesibilidad y seguimiento familiar. David integró la arquitectura, los contratos REST y las correcciones transversales.
+
+| Integrante (autor Git) | Commits en main |
+| --- | --- |
+| David Joel Morales Venegas | 55 |
+| u202415820 | 36 |
+| u20241a195-cmd | 16 |
+| Eduardo | 10 |
+| **Total** | **117** |
+
+*Fuente: historial Git de mobile-cross-platform, 10/10/2026–25/11/2026, sin commits de merge.*
+
+Enlace a colaboración de mobile-cross-platform:
+
+https://github.com/vitaHealth-UPC/mobile-cross-platform/graphs/contributors
+
+Enlace al historial de commits:
+
+https://github.com/vitaHealth-UPC/mobile-cross-platform/commits/main/
+
+### 4.2.3. Sprint 3
+
+#### 4.2.3.1. Sprint Planning 3
+
+El Sprint 3 se centra en adherencia, seguimiento de alertas, accesibilidad y preparación de la versión de entrega.
+
+| Campo | Detalle |
+| --- | --- |
+| Fecha | 26/11/2026 |
+| Hora y modalidad | 19:00, hora de Perú, vía reunión virtual |
+| Integrantes convocados | Eder Quispe, Sofía Diaz, David Morales, Leonardo Cabrera, Joaquín Alfaro y Eduardo Velasquez |
+| Insumos | Product Backlog, revisión del Sprint 2 y observaciones del tester |
+| Capacidad planificada | 41 Story Points, equivalentes a 82 horas estimadas con el criterio de planificación del Sprint 2 |
+| Velocidad efectiva | 41 Story Points (11 historias aceptadas) |
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+| Aspecto | Responsable propuesto | Colaboración propuesta |
+| --- | --- | --- |
+| Adherencia y visualización | Sofía Diaz | David Morales |
+| Alertas, accesibilidad y preferencias | Eduardo Velasquez | Sofía Diaz y David Morales |
+| Ejecución móvil y sincronización | Leonardo Cabrera | David Morales |
+| Integración, API y distribución | David Morales | Eduardo Velasquez y Eder Quispe |
+| Informe y evidencias de validación | Joaquín Alfaro | Eder Quispe y el equipo |
+
+#### 4.2.3.3. Sprint Backlog 3
+
+| Historia | Tarea del Sprint | Responsable previsto | SP | Evidencia de implementación |
+| --- | --- | --- | ---: | --- |
+| US-08 | Mostrar el resumen semanal en el perfil familiar | Sofía Diaz | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/911a8a2) |
+| US-09 | Mostrar el patrón recurrente y su recomendación | Sofía Diaz | 5 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/643caf1) |
+| US-32 | Consultar y mostrar el historial por periodo | Sofía Diaz | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/9f4fd4e) |
+| US-33 | Distinguir tomas tardías y omitidas en el historial | Sofía Diaz | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/341810e) |
+| US-34 | Presentar recomendaciones asociadas a patrones | Sofía Diaz | 5 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/643caf1) |
+| US-31 | Actualizar el seguimiento desde el detalle de alertas | Eduardo Velasquez | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/efc6d20) |
+| US-28 | Consultar y guardar preferencias de notificación | Eduardo Velasquez | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) |
+| US-38 | Activar la ayuda de lectura desde accesibilidad | Eduardo Velasquez | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) |
+| US-39 | Configurar horas de silencio y canales | Eduardo Velasquez | 3 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) |
+| US-37 | Aplicar la preferencia de reducción de movimiento | Eduardo Velasquez | 2 | [Código en Flutter](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/c9533e4) |
+| TS-10 | Calcular y exponer los resúmenes y patrones de adherencia | David Morales | 8 | [Código del servicio](https://github.com/vitaHealth-UPC/web-services/commit/f362d4c) |
+| **Total** | | | **41** | **11 historias con referencia técnica** |
+
+David Morales confirmó el 01/12/2026 los datos de la reunión y la aceptación de las 11 historias del Sprint 3. Las 11 tarjetas quedaron marcadas como completadas en la columna Sprint 3 de Trello.
+
+Enlace al tablero: https://trello.com/b/wuHmMypU/apps-moviles
+
+<p align="center"><img src="assets/sprint3/trello-sprint3-1.jpg" alt="Primer tramo de las tarjetas completadas del Sprint 3 en Trello" width="400"> <img src="assets/sprint3/trello-sprint3-2.jpg" alt="Último tramo de las tarjetas completadas del Sprint 3 en Trello" width="400"></p>
+
+*Figura. Las 11 tarjetas del Sprint 3 marcadas como completadas en Trello.*
+
+La matriz de la sección 4.2.2.3 reúne las referencias de las 45 historias móviles (US-01 a US-45). Las cinco historias restantes (US-46 a US-50) corresponden a la landing y abarcan la propuesta de valor, las funcionalidades, los planes, el acceso a registro o contacto y el diseño adaptable. Las tareas técnicas y los spikes se registran en el Product Backlog.
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+El corte disponible de Flutter incorpora horarios editables según la receta, la entrada para vincular un familiar existente, el acceso abreviado del adulto mayor y ajustes en el historial de inventario. Se conserva la integración de ambos clientes con los servicios REST de Tata.
+
+| Repositorio | Corte de referencia |
+| --- | --- |
+| Flutter | [v1.0.0, 507e930](https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/507e930d9b90afe6cad8cdfb77f9187a3a82a9aa) |
+| Android | [main, d9c3946](https://github.com/vitaHealth-UPC/mobile-android/commit/d9c39460409724468b4233bfb0c739ed2cc46d79) |
+| Web Services | [v1.1.0, 786f8df](https://github.com/vitaHealth-UPC/web-services/commit/786f8df5f82e23e7b17b672a58f25340a6a3bf74) |
+
+<p align="center"><img src="assets/sprint3/flutter-integration.png" alt="Commit 507e930 en main con 46029f5 como uno de sus padres y dos comprobaciones aprobadas" width="960"></p>
+
+*Figura. Integración de Flutter en main. GitHub muestra el commit 46029f5 como uno de los padres del merge y dos comprobaciones aprobadas.*
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+GitHub Actions completó las comprobaciones de Flutter, Android nativo y Web Services para los cortes de esta revisión.
+
+Enlace a Flutter CI: https://github.com/vitaHealth-UPC/mobile-cross-platform/actions/runs/46071372032
+
+Enlace a Backend CI: https://github.com/vitaHealth-UPC/web-services/actions/runs/45650478726
+
+Enlace a Android CI: https://github.com/vitaHealth-UPC/mobile-android/actions/runs/45280457921
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+La revisión de ejecución comprende la instalación de la aplicación, la navegación de entrada y los recorridos observados durante las sesiones de validación. La tabla resume los resultados por entorno. La sección 4.3 reúne las fichas, grabaciones y observaciones de los participantes.
+
+<p align="center"><img src="assets/sprint3/flutter-v1.0.0-507e930.png" alt="Pantalla de bienvenida de Tata Flutter v1.0.0 ejecutada en Android 15" width="320"></p>
+
+*Figura. Bienvenida de Tata Flutter v1.0.0 en el emulador Android.*
+
+| Entorno | Recorrido | Resultado observado |
+| --- | --- | --- |
+| Emulador con Android 15, APK `507e930` | Instalar e iniciar Tata | Se mostró la pantalla de bienvenida. |
+| Emulador con Android 15, APK `507e930` | Abrir «Soy adulto mayor» | Se mostró el formulario para ingresar un código o pegar una invitación. |
+| Emulador con Android 15, APK `507e930` | Abrir «Comenzar» | Se mostró la presentación de Tata y sus funcionalidades. |
+| Teléfono físico, sesión de validación 1 | Confirmar una toma por voz | La aplicación registró la toma. El participante completó la acción con indicaciones del moderador en 17 segundos. |
+
+**Video de ejecución en Flutter**
+
+El video presenta el recorrido por la aplicación multiplataforma (Flutter) conectada a los Web Services en Render. Muestra la elección de plan, el inicio de sesión del cuidador, el registro y la invitación del adulto mayor con su consentimiento y PIN, el registro de medicamentos y tratamientos con aviso si no se toma, la confirmación por voz, el resumen familiar y el inventario con reposición. La grabación de Android nativa se presenta en la sección 4.2.2.6.
+
+<p align="center">
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQB9BpzSry40Sr7otAG2MzNYAUtkBM64A0uPu8C9J7dYeXk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GWRHJe">
+    <img src="assets/sprint3/video-ejecucion-flutter.png" alt="Video de ejecución del Sprint 3 en la aplicación Flutter" width="320">
+  </a>
+</p>
+
+*Figura. Demostración de Tata en Flutter, Sprint 3.*
+
+Enlace a video en OneDrive: [Demostración de Flutter](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQB9BpzSry40Sr7otAG2MzNYAUtkBM64A0uPu8C9J7dYeXk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GWRHJe)
+
+Duración: `5:30`.
+
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+El contrato OpenAPI consultado el 01/12/2026 publica 91 operaciones de acceso, vínculos, tratamientos, agenda, inventario, alertas, adherencia y preferencias.
+
+Enlace a OpenAPI: https://web-services-yzxl.onrender.com/v3/api-docs
+
+Enlace a Swagger: https://web-services-yzxl.onrender.com/swagger-ui/index.html
+
+<p align="center"><img src="assets/sprint3/swagger-sprint3.png" alt="Swagger UI de Tata en Render, con operaciones de medicamentos y seguimiento familiar" width="960"></p>
+
+*Figura. Swagger UI de Tata en Render con operaciones de medicamentos y seguimiento familiar.*
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+El 01/12/2026 la landing respondió con HTTP 200 y el endpoint `/health` del backend devolvió el estado `UP`. La [captura del panel de Render](assets/sprint2/render-live-786f8df.png) en la sección 4.2.2.8 documenta el despliegue automático de Web Services v1.1.0 (`786f8df`) que sirve de referencia para esta revisión. La versión móvil de referencia es Flutter v1.0.0.
+
+Enlace a la landing: https://vitahealth-upc.github.io/landing-page/
+
+<p align="center"><img src="assets/sprint3/landing-sprint3.png" alt="Página de inicio de Tata desplegada en GitHub Pages" width="960"></p>
+
+*Figura. Landing de Tata publicada en GitHub Pages.*
+
+Enlace a estado del backend: https://web-services-yzxl.onrender.com/health
+
+El APK Android de Flutter v1.0.0 se distribuye mediante GitHub Releases. El paquete se generó a partir del commit `507e930`, utiliza la firma de depuración del proyecto y se instaló el 01/12/2026 en un emulador con Android 15.
+
+Enlace a la descarga del APK: https://github.com/vitaHealth-UPC/mobile-cross-platform/releases/download/v1.0.0/tata-flutter-v1.0.0-507e930.apk
+
+<p align="center"><img src="assets/sprint3/flutter-release.png" alt="Release de Flutter v1.0.0 en GitHub con el APK del commit 507e930" width="960"></p>
+
+*Figura. Distribución del APK de Tata en GitHub Releases.*
+
+SHA-256: `e8f1f922214a712efb86b5bf5b6a82dea6bb6821bc819fd6dce56afdea328d01`
+
+Enlace a la versión Flutter: https://github.com/vitaHealth-UPC/mobile-cross-platform/tree/v1.0.0
+
+Enlace a la versión del backend: https://github.com/vitaHealth-UPC/web-services/tree/v1.1.0
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+En Flutter se integraron los ajustes de tratamiento, vinculación e inventario en develop y se publicaron en main mediante la rama de release.
+
+Enlace a integración en develop: https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/46029f5
+
+Enlace a integración en main: https://github.com/vitaHealth-UPC/mobile-cross-platform/commit/507e930
+
+Enlace a contribuciones en GitHub Insights: https://github.com/vitaHealth-UPC/mobile-cross-platform/graphs/contributors
+
+<p align="center"><img src="assets/sprint3/flutter-collaboration.png" alt="GitHub Insights con contribuciones semanales y actividad de los colaboradores de Flutter" width="960"></p>
+
+*Figura. Contribuciones semanales por integrante en main de Flutter durante los últimos tres meses, según GitHub Insights. El gráfico excluye los commits de merge.*
+
+## 4.3. Validation Interviews
+
+Las entrevistas de validación comprenden la interacción de los segmentos objetivo con la landing y la aplicación móvil para contrastar las Hypothesis Statements con el comportamiento de los usuarios.
+
+### 4.3.1. Diseño de Entrevistas
+
+Las sesiones de validación de este Sprint buscan conocer cómo cada segmento percibe y usa las funcionalidades core de Tata, y recoger sus dudas y sugerencias. Según lo definido en el Lean UX Problem Statement, Tata tiene éxito cuando los adultos mayores confirman sus medicamentos con poca o ninguna asistencia, y cuando los familiares aumentan su confianza en el seguimiento del tratamiento.
+
+**Objetivos de validación**
+
+| Hypothesis Statement relacionada | Qué observaremos en la sesión | Segmento |
+| --- | --- | --- |
+| Los adultos mayores de 68 a 85 años con baja alfabetización digital logran confirmar sus tomas sin fricción ni ayuda de terceros, con una interfaz de confirmación por voz o un solo toque. | Si el participante encuentra su próxima toma, la confirma con un toque y entiende el resultado sin intervención del moderador. | Adultos mayores |
+| Los adultos mayores logran registrar sus confirmaciones sin interactuar con pantallas complejas. | Si el acceso con PIN, el inicio y la agenda se comprenden a la primera lectura, y cuántas veces el participante duda o pide ayuda. | Adultos mayores |
+| Los familiares de 35 a 55 años obtienen tranquilidad al recibir información inmediata sobre la toma de medicación. | Si el participante configura el cuidado de su familiar y encuentra el estado de las tomas, las alertas y su detalle. | Familiares o cuidadores |
+| El Landing Page comunica la propuesta de valor y conduce al registro. | Si el participante explica con sus palabras qué hace Tata, distingue los planes y llega al registro o al contacto. | Ambos segmentos |
+
+**Participantes**
+
+| Segmento | Cantidad | Criterios de selección |
+| --- | --- | --- |
+| Adultos mayores | De 3 a 5 entrevistas | Personas de 68 a 85 años que residen en Lima Metropolitana, toman al menos un medicamento de forma regular y usan un smartphone, aunque sea de forma básica. |
+| Familiares o cuidadores | De 3 a 5 entrevistas | Personas de 35 a 55 años que residen en Lima Metropolitana, acompañan o supervisan a distancia el tratamiento de un adulto mayor y usan aplicaciones móviles a diario. |
+
+Siempre que sea posible, entrevistamos a participantes que no formaron parte del needfinding, para que el conocimiento previo del producto no influya en los resultados.
+
+**Elementos incluidos en la sesión**
+
+| Elemento | Versión utilizada | Adultos mayores | Familiares o cuidadores |
+| --- | --- | --- | --- |
+| Landing Page | Desplegado en https://vitahealth-upc.github.io/landing-page/ | Propuesta de valor y funcionalidades | Propuesta de valor, funcionalidades, planes, registro y contacto |
+| Aplicación Android nativa | Distribuida con Firebase App Distribution | Flujos del adulto mayor | Flujos del familiar o cuidador |
+| Aplicación multiplataforma (Flutter) | Build instalado en un teléfono físico del equipo | Flujos del adulto mayor | Flujos del familiar o cuidador |
+| Web Services | Desplegados en https://web-services-yzxl.onrender.com/ con cuentas y tratamientos de prueba creados para cada sesión | Datos de la próxima toma, agenda y confirmación | Datos de vínculo, tratamientos, resumen y alertas |
+
+Usamos cuentas de prueba para que ningún participante registre sus datos de salud reales. Para los flujos que existen en ambas aplicaciones, alternamos la aplicación entre participantes, de modo que las dos versiones se validen sin duplicar tareas en una misma sesión.
+
+**Estructura de la sesión**
+
+| Bloque | Duración aproximada | Actividad |
+| --- | --- | --- |
+| 1. Bienvenida y consentimiento | 2 minutos | Explicamos el objetivo, aclaramos que evaluamos el producto y no a la persona, y pedimos permiso para grabar. |
+| 2. Contexto | 3 minutos | Confirmamos los datos del participante: nombres, edad y distrito, y su relación con la medicación. |
+| 3. Landing Page | 3 a 5 minutos | El participante explora la página y responde preguntas de comprensión. |
+| 4. Recorrido por las aplicaciones | 10 a 15 minutos | El moderador recorre con el participante los flujos de la aplicación y le pide comentar en voz alta lo que entiende y lo que le cuesta (think aloud). |
+| 5. Cierre | 3 a 5 minutos | Preguntas de cierre y sugerencias del participante. |
+
+En cada sesión participan un moderador, que guía el recorrido, y un observador, que anota los comentarios, dudas y sugerencias que alimentan la evaluación según heurísticas de la sección 4.3.3.
+
+**Sugerencias para conducir las entrevistas con adultos mayores**
+
+Las siguientes tareas son sugerencias para guiar la conversación. Cada entrevista recorre las que permiten el tiempo disponible y el contexto del participante, sin que sea necesario completarlas todas.
+
+| Tarea | Instrucción sugerida | User flow | User Stories | Aplicación | Qué observar |
+| --- | --- | --- | --- | --- | --- |
+| L1 | "Revise esta página y cuénteme para qué cree que sirve Tata." | WF16 | US-46, US-47 | Landing Page | Describe con sus palabras que Tata ayuda a recordar y confirmar medicamentos. |
+| A1 | "Ingrese a la aplicación con su PIN y dígame cuál es su próxima toma." | WF01 | US-01, US-20 | Android nativa / Flutter | Ingresa y menciona el medicamento y la hora sin ayuda. |
+| A2 | "Ya tomó su medicamento. Regístrelo en la aplicación." | WF02 | US-06 | Android nativa / Flutter | Confirma la toma con un toque e identifica el mensaje de confirmación. |
+| A3 | "Revise qué medicamentos le tocan en la semana y cuáles ya tomó." | WF03-WF04 | US-21, US-24 | Android nativa / Flutter | Cambia de día en la agenda y distingue una toma confirmada de una pendiente. |
+| A4 | "Haga que las letras de la aplicación se vean más grandes." | WF05 | US-35, US-36 | Android nativa / Flutter | Encuentra la opción de accesibilidad y aplica el cambio. |
+| A5 | "Confirme su siguiente toma hablándole al celular." | WF02 (voz) | US-06 | Android nativa | Completa la confirmación por voz o reintenta tras un aviso de voz no reconocida. |
+
+**Sugerencias para conducir las entrevistas con familiares o cuidadores**
+
+| Tarea | Instrucción sugerida | User flow | User Stories | Aplicación | Qué observar |
+| --- | --- | --- | --- | --- | --- |
+| L1 | "Revise esta página, compare los planes y continúe hacia el registro." | WF16 | US-46, US-47, US-48, US-49 | Landing Page | Explica la propuesta de valor, distingue los planes y llega al registro o al contacto. |
+| C1 | "Cree su cuenta y verifique su correo." | WF06 | US-10, US-11 | Android nativa / Flutter | Completa el registro y la verificación, y corrige los datos inválidos si aparecen. |
+| C2 | "Registre a su familiar y compártale la invitación para vincularse." | WF06 | US-12, US-02, US-13 | Android nativa / Flutter | Registra el perfil y genera la invitación. El vínculo queda activo cuando el adulto da su consentimiento. |
+| C3 | "Registre el medicamento de su familiar y configure el tratamiento." | WF07 | US-03, US-14, US-15, US-16, US-17 | Android nativa / Flutter | Define el medicamento, la dosis, la frecuencia, el horario y el recordatorio, y activa el tratamiento. |
+| C4 | "Revise cómo va su familiar hoy y atienda la alerta pendiente." | WF08-WF10 | US-25, US-27, US-07 | Android nativa / Flutter | Encuentra el resumen, abre la alerta y entiende qué toma no se confirmó. |
+| C5 | "Revise el historial reciente de tomas de su familiar." | WF08 | US-26 | Android nativa / Flutter | Identifica las tomas confirmadas, tardías y omitidas. |
+
+**Fuera del alcance de esta validación**
+
+La evaluación comprende las historias del Sprint 2 y las de Sprint 1 que sostienen sus flujos. Las funcionalidades planificadas para los Sprints 3 y 4, como patrones de olvido, inventario y suscripción, no forman parte de las tareas aunque estén disponibles en las aplicaciones. La tarea A5 requiere un dispositivo con acceso al servicio de reconocimiento de voz.
+
+**Preguntas de cierre**
+
+*Adultos mayores*<br>
+**1.** ¿Qué fue lo más fácil y lo más difícil de lo que hizo hoy? <br>
+**2.** ¿Hubo algún texto, botón o ícono que no entendió o que le costó leer? <br>
+**3.** ¿Preferiría confirmar sus tomas tocando la pantalla o hablándole al celular? ¿Por qué? <br>
+**4.** ¿Cree que podría usar la aplicación todos los días sin ayuda de un familiar? <br>
+**5.** ¿Qué le cambiaría a la aplicación para que le resulte más cómoda? <br>
+
+*Familiares o cuidadores*<br>
+**1.** ¿Qué tan seguro se sentiría de que su familiar tomó su medicamento con la información que vio hoy? <br>
+**2.** ¿Qué información le faltó en el resumen o en las alertas para decidir qué hacer? <br>
+**3.** ¿Le resultó claro cómo vincular a su familiar y por qué se le pide su consentimiento? <br>
+**4.** ¿Con qué frecuencia revisaría la aplicación y por qué medio le gustaría recibir los avisos? <br>
+**5.** Después de ver el Landing Page y la aplicación, ¿pagaría un plan como el que se ofrece? ¿Qué lo convencería? <br>
+
+**Registro de observaciones**
+
+Para cada entrevista registramos los datos del participante, el contexto de la sesión y un resumen de sus comentarios, dudas y sugerencias. Estas observaciones se presentan en la sección 4.3.2 y sirven de evidencia para la evaluación según heurísticas de usabilidad, arquitectura de información e inclusive design de la sección 4.3.3.
+
+### 4.3.2. Registro de Entrevistas
+
+Las sesiones documentadas corresponden a dos adultos mayores y un cuidador. Incluyen recorridos guiados en Flutter sobre tratamientos, vinculación y confirmación de tomas por voz. Los resultados describen lo observado en estas sesiones.
+
+Cada ficha reúne la grabación, una captura y las observaciones de la sesión.
+
+#### Segmento 1: Adultos mayores
+
+Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de tomas, la agenda y las preferencias de accesibilidad. Para cada participante se registran sus datos, una captura de la sesión, el minuto de inicio en el video consolidado y la duración, junto con un resumen de observaciones.
+
+<table>
+  <tbody>
+    <tr>
+      <td colspan="4" align="center"><strong>Entrevista N.° 1</strong></td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-1-entrevista-1.png" alt="Entrevista de validación del segmento 1, participante 1" width="900"></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
+      <td colspan="2" align="center"><strong>Contexto de la sesión</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Nombre completo</strong></td>
+      <td>Jorge Cabrera</td>
+      <td><strong>Aplicación utilizada</strong></td>
+      <td>Aplicación multiplataforma (Flutter)</td>
+    </tr>
+    <tr>
+      <td><strong>Edad</strong></td>
+      <td>69 años</td>
+      <td><strong>Medicación habitual</strong></td>
+      <td>Losartán 50 mg, una vez al día a las 10:00</td>
+    </tr>
+    <tr>
+      <td><strong>Distrito</strong></td>
+      <td>San Martín de Porres</td>
+      <td><strong>Uso del smartphone</strong></td>
+      <td>Honor X7b; lo usa para llamadas, WhatsApp y, a veces, YouTube</td>
+    </tr>
+    <tr>
+      <td colspan="2"><strong>Inicio en el video:</strong> 00:00</td>
+      <td colspan="2"><strong>Duración:</strong> 06:27</td>
+    </tr>
+    <tr>
+      <td colspan="4"><strong>URL de grabación:</strong> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQDvu55hGjeFS7Z2g1CZKE1sARRz0O8EoXNTqXrgfsKSg9k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=3O4Shf">Entrevista de validación del segmento 1, participante 1</a></td>
+    </tr>
+    <tr>
+      <td colspan="4">
+        <strong>Resumen de observaciones</strong>
+        <p>Jorge es hipertenso y toma Losartán de 50 mg una vez al día, por lo general a las 10:00 después del desayuno. Reconoce que a veces olvida u omite una toma, aunque continúa con el tratamiento. En la sesión, el moderador registró con él su medicamento y su stock inicial de 5 unidades, y configuró el tratamiento diario desde la vista del cuidador. Luego, Jorge confirmó su toma por voz al decir la frase sugerida («Confirmo que tomé Losartán») y la aplicación la registró.</p>
+        <p>Jorge considera que Tata le ayudaría a no olvidar ni omitir sus tomas porque le avisa a tiempo. Valoró que el recordatorio se repita hasta dos veces, ya que el primer aviso puede no escucharse. Sugirió simplificar el código de ingreso para que un adulto mayor lo use con más facilidad y añadir un aviso unos 10 minutos antes de la hora de la toma, además del recordatorio a la hora y del refuerzo.</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td colspan="4" align="center"><strong>Entrevista N.° 2</strong></td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-1-entrevista-2.png" alt="Entrevista de validación del segmento 1, participante 2" width="900"></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
+      <td colspan="2" align="center"><strong>Contexto de la sesión</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Nombre completo</strong></td>
+      <td>Rosario Santolalla</td>
+      <td><strong>Aplicación utilizada</strong></td>
+      <td>Aplicación multiplataforma (Flutter)</td>
+    </tr>
+    <tr>
+      <td><strong>Edad</strong></td>
+      <td>72 años</td>
+      <td><strong>Medicación habitual</strong></td>
+      <td>Nervonet (para la migraña) y paracetamol, indicados por el médico</td>
+    </tr>
+    <tr>
+      <td><strong>Distrito</strong></td>
+      <td>Lima Metropolitana </td>
+      <td><strong>Uso del smartphone</strong></td>
+      <td>ZTE Blade 75</td>
+    </tr>
+    <tr>
+      <td colspan="2"><strong>Inicio en el video:</strong> 00:00 </td>
+      <td colspan="2"><strong>Duración:</strong> 10:54</td>
+    </tr>
+    <tr>
+      <td colspan="4"><strong>URL de grabación:</strong> <a href="https://sl1nk.com/m30fjd1">https://sl1nk.com/m30fjd1</a></td>
+    </tr>
+    <tr>
+      <td colspan="4">
+        <strong>Resumen de observaciones</strong>
+        <p>Rosario tiene 72 años y toma Nervonet para la migraña y paracetamol, ambos indicados por su médico. En la demostración, el moderador agregó el paracetamol al tratamiento con dos tabletas por toma, cada 12 horas, después del desayuno y con inicio a las 8:00. Después activó el tratamiento y la participante ingresó con su PIN. La agenda semanal, del 30 de noviembre al 6 de diciembre, muestra dos tomas diarias de dos tabletas, a las 8:00 a. m. y a las 8:00 p. m. Ambas tienen la indicación «Después del desayuno», también la de la noche, lo que puede confundir. Para confirmar la toma, dijo la frase «Confirmo que tomé el paracetamol». Hicieron falta varios intentos hasta que la app la registró y actualizó el progreso. Luego se mostraron las notas y un vínculo con el cuidador.</p>
+        <p>Rosario dijo que podría usar la aplicación todos los días sin ayuda de un familiar, siempre que la toma quede confirmada. Prefiere confirmar sus tomas hablándole al celular. Tuvo dificultad con el campo de los gramos. Sobre lo más fácil, mencionó saber qué medicamento debe tomar. Calificó la aplicación con 7 de 7 y dijo que cambiaría sobre todo el horario, sin precisar qué parte. Al final no tuvo dudas.</p>
+        <p><strong>Notas metodológicas:</strong> la sesión fue una demostración guiada por el moderador, que agregó y configuró el tratamiento, por lo que la participante no realizó tareas de forma independiente. </p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+#### Segmento 2: Familiares o cuidadores
+
+Las sesiones con familiares o cuidadores evalúan el registro, la vinculación con consentimiento, la configuración del tratamiento y el seguimiento mediante el resumen, las alertas y el historial. El registro sigue la misma estructura que el segmento anterior.
+
+<table>
+  <tbody>
+    <tr>
+      <td colspan="4" align="center"><strong>Entrevista N.° 1</strong></td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center"><img src="assets/validacion-segmento-2-entrevista-1.png" alt="Entrevista de validación del segmento 2, participante 1" width="900"></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
+      <td colspan="2" align="center"><strong>Contexto de la sesión</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Nombre completo</strong></td>
+      <td>Leonardo Torres</td>
+      <td><strong>Aplicación utilizada</strong></td>
+      <td>Aplicación multiplataforma (Flutter)</td>
+    </tr>
+    <tr>
+      <td><strong>Edad</strong></td>
+      <td>23 años</td>
+      <td><strong>Familiar a cargo</strong></td>
+      <td>Bisabuela. En la app se creó un perfil de prueba como «abuela», nacida en 1940.</td>
+    </tr>
+    <tr>
+      <td><strong>Distrito</strong></td>
+      <td> Lima Metropolitana</td>
+      <td><strong>Forma actual de seguimiento</strong></td>
+      <td>Revisa la medicación unas 3 veces al día (mañana, tarde y noche).</td>
+    </tr>
+    <tr>
+      <td colspan="2"><strong>Inicio en el video:</strong> 00:00 </td>
+      <td colspan="2"><strong>Duración:</strong> 22:44 </td>
+    </tr>
+    <tr>
+      <td colspan="4"><strong>URL de grabación:</strong> <a href="https://sl1nk.com/6njqt0g">https://sl1nk.com/6njqt0g</a></td>
+    </tr>
+    <tr>
+      <td colspan="4">
+        <strong>Resumen de observaciones</strong>
+        <p>Leonardo cuida a su bisabuela y revisa su medicación unas tres veces al día. Con una cuenta de prueba entregada por el moderador, registró un familiar de prueba, generó la invitación con consentimiento y la copió. Luego ingresó como adulto mayor con esa invitación, creó un PIN y revisó el panel del adulto, que todavía no mostraba medicamentos.</p>
+        <p>Después agregó paracetamol con stock de una unidad, lo que mostró un aviso de stock bajo, y creó un tratamiento de tres pasos: dosis, frecuencia cada 8 horas desde las 7:30 y recordatorios. Confirmó la toma por voz con la frase «Confirmo que tomé paracetamol»: el primer intento mostró un error y el segundo funcionó. En la agenda, el progreso se mostró como «1 de 3», y encontró la sección de notas.</p>
+        <p>Sobre la experiencia, dijo que se sentiría seguro si el adulto confirma sus tomas, aunque depende de su honestidad. Consideró clara la vinculación con un enlace y el consentimiento. Preferiría recibir los avisos como notificaciones en el teléfono, y el correo como alternativa. Calificó el plan Esencial (S/ 9.90) como barato y útil, y le dio 6 de 7 a la aplicación, con observaciones sobre el rendimiento del teléfono.</p>
+        <p><strong>Notas metodológicas:</strong> el participante tiene 23 años, por debajo del rango de 35 a 55 años del diseño. Durante la sesión, el moderador guió varios pasos en lugar de solo observar, y la tarea C1 (crear cuenta y verificar correo) no se realizó porque se usó la cuenta de prueba.</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### 4.3.3. Evaluaciones según heurísticas
+
+**UX Heuristics & Principles Evaluation**
+
+| Campo | Información |
+| --- | --- |
+| Carrera | Ingeniería de Software |
+| Curso | 1ACC0238 Aplicaciones para dispositivos móviles |
+| Auditor | Equipo VitaHealth |
+| Site o app | Tata (Flutter) |
+| Participantes de la revisión técnica | Tester del equipo |
+
+**Tareas a evaluar:** acceso, registro, retroceso, introducción de contraseña y recuperación de disponibilidad del servicio. La evaluación con los segmentos objetivo parte de los flujos sugeridos en 4.3.1.
+
+**Escala de severidad:** 1 (superficial), 2 (menor), 3 (mayor), 4 (muy grave), de acuerdo con el Anexo E del enunciado.
+
+**Evaluación técnica de usabilidad**
+
+La revisión técnica del 23/11/2026 identificó tres incidencias de usabilidad en Flutter.
+
+| # | Problema | Severidad estimada | Heurística / principio |
+| --- | --- | --- | --- |
+| 1 | El retroceso desde login cerraba la aplicación. | 3 | Usabilidad: libertad y control del usuario |
+| 2 | El campo de contraseña no tenía control de visibilidad. | 2 | Usabilidad: prevención de errores |
+| 3 | El registro mostró falta de conexión cuando el backend no respondió a tiempo. | 3 | Usabilidad: visibilidad del estado del sistema |
+
+
+**Descripción de problemas**
+
+**Problema 1. Retroceso desde el acceso**
+
+Severidad estimada: 3. La ausencia de un destino anterior en el acceso interrumpía el flujo al utilizar el gesto de retroceso. Se incorporó el retorno a la bienvenida, con prueba de regresión de navegación en Flutter.
+
+**Problema 2. Visibilidad de la contraseña**
+
+Severidad estimada: 2. El control permite comprobar el texto introducido sin modificarlo; el campo conserva el ocultamiento inicial. Se implementó en acceso, registro y recuperación.
+
+
+<p align="center"><img src="assets/sprint2/login.png" alt="Control de visibilidad en la pantalla de acceso" width="260"></p>
+
+*Figura. Control de visibilidad en la pantalla de acceso.*
+
+<p align="center"><img src="assets/sprint2/login-visible.png" alt="Contraseña visible utilizando datos de prueba" width="260"></p>
+
+*Figura. Contraseña visible utilizando datos de prueba.*
+
+
+**Problema 3. Disponibilidad del servicio**
+
+Severidad estimada: 3. Una solicitud de registro mostró un mensaje de conexión mientras el servidor público demoraba su respuesta. La comprobación de salud previa y el aviso de preparación permiten esperar el arranque de Render antes de enviar la solicitud de negocio. La prueba de regresión verifica el límite temporal y la ausencia de reenvío automático de escrituras.
+
+**Evaluación derivada de entrevistas**
+
+Los problemas se consolidan a partir de las observaciones registradas en la sección 4.3.2 y se clasifican con la escala de severidad del Anexo E.
+
+| # | Problema | Escala de severidad | Heurística / principio violado | Segmento y tarea |
+| --- | --- | --- | --- | --- |
+| 1 | La frase sugerida para confirmar por voz requirió explicación del moderador | 2 (estimada) | Reconocimiento antes que recuerdo | Adulto mayor, A5 |
+| 2 | La toma nocturna mostró la indicación «Después del desayuno» | 2 (estimada) | Correspondencia entre el sistema y el mundo real | Adulto mayor, A3 |
+
+**Descripción de problemas**
+
+**Problema 1.**
+
+| Campo | Detalle |
+| --- | --- |
+| Severidad | 2 (estimada) |
+| Heurística / principio violado | Reconocimiento antes que recuerdo |
+| Problema | La confirmación por voz requirió una explicación de la frase sugerida y de la acción de reintento. |
+| Recomendación | Mostrar la frase de ejemplo junto al control de grabación y mantener visible la acción de reintento. |
+
+<p align="center"><img src="assets/mockups/Screen%2011%20-%20Voice%20Confirmation.png" alt="Diseño de la pantalla de confirmación por voz" width="260"></p>
+
+*Figura. Diseño de referencia de la pantalla de confirmación por voz.*
+
+**Problema 2.**
+
+| Campo | Detalle |
+| --- | --- |
+| Severidad | 2 (estimada) |
+| Heurística / principio violado | Correspondencia entre el sistema y el mundo real |
+| Problema | En el tratamiento demostrado, la toma de las 8:00 p. m. mostraba la misma indicación de desayuno que la toma de la mañana. |
+| Recomendación | Permitir indicaciones por toma o mostrar una advertencia en la vista previa de la pauta cuando se repite una indicación horaria. |
+
+<p align="center"><img src="assets/validacion-segmento-1-entrevista-2.png" alt="Tomas de mañana y noche con la misma indicación" width="650"></p>
+
+*Figura. Indicación de desayuno repetida en dos horarios.*
 
 # Conclusiones
 
 ## Conclusiones y recomendaciones
 
-### Primer hito (AV1): Capítulos I y II
+### Conclusiones del proyecto
 
-Las entrevistas a los dos segmentos confirmaron el problema que planteamos en el Lean UX Problem Statement (Gothelf & Seiden, 2021): el 100% de los adultos mayores olvidó alguna toma y el 100% de los familiares sintió incertidumbre sobre si su familiar cumplía el tratamiento. Esto coincide con la literatura sobre las barreras de adherencia (Gellad et al., 2011; Organización Mundial de la Salud [OMS], 2004) y con las cifras de población adulta mayor del Instituto Nacional de Estadística e Informática [INEI] (2024). Las revisiones recientes indican que las aplicaciones y los recordatorios mejoran la adherencia, sobre todo si involucran a los cuidadores (Amato et al., 2026; Lanke et al., 2025). Por eso mantenemos nuestras hipótesis, aunque todavía falta contrastarlas con datos de uso en las Validation Interviews. Además, ningún competidor directo combina accesibilidad extrema para el adulto mayor con anticipación de olvidos. Con Domain-Driven Design (Evans, 2003), EventStorming (Brandolini, 2021) y el modelo C4 (Brown, 2023) definimos nueve Bounded Contexts que sustentan el diseño táctico y la arquitectura.
+Tata integra la gestión del tratamiento, los recordatorios y la confirmación de tomas con el seguimiento familiar. La aplicación adapta la experiencia a cada rol y permite que el adulto mayor autorice el acceso de sus cuidadores.
 
-### Segundo hito (TB1): Capítulos III y IV y Sprint 1
+Los clientes Android y Flutter comparten un servicio que centraliza las reglas del tratamiento y los permisos de acceso. Las pruebas técnicas permiten comprobar el funcionamiento de los recorridos y orientar la evaluación de la experiencia de uso.
 
-#### Capítulo III: Solution UI/UX Design
+### Recomendaciones
 
-- Unificamos las Style Guidelines en *Tata Design Foundations* (paleta, tipografías DM Serif Display e Inter, grid de 8 dp, área táctil mínima de 44 × 44 dp y CTA principal de 56-64 dp), que usamos igual en el Landing Page y en la app. Mantiene un contraste mínimo de 4.5:1 y estados que no dependen solo del color, según WCAG 2.1 (World Wide Web Consortium [W3C], 2018) y las recomendaciones de diseño para adultos mayores (Amouzadeh et al., 2025).
-- La Information Architecture separa tres experiencias: adulto mayor, familiar o cuidador y visitante del Landing Page (Rosenfeld et al., 2015). Así el adulto mayor toma menos decisiones y el familiar conserva la profundidad que necesita (Nielsen, 1994).
-- La app quedó diseñada en 70 pantallas funcionales, con wireframes, mock-ups y prototipo en Figma (Figma, s. f.), y 16 wireflow diagrams. Incluimos también los estados de validación, bloqueo y falta de datos, no solo los casos exitosos.
+- Evaluar periódicamente la claridad de los recorridos principales con adultos mayores y cuidadores.
+- Verificar el funcionamiento en dispositivos con distintas condiciones de conectividad y configuraciones de accesibilidad.
+- Mantener controles de acceso, consentimiento y protección de datos personales en todo el ciclo de uso.
+- Acompañar los cambios en las aplicaciones y los servicios con pruebas de integración, revisión de código y documentación.
 
-#### Capítulo IV: Product Implementation & Validation
+---
 
-- Para los tres repositorios usamos GitFlow (Driessen, 2010), Semantic Versioning (Preston-Werner, s. f.) y Conventional Commits (Conventional Commits, s. f.), con una rama por historia.
-- Cada lenguaje tiene su guía de estilo (Google, s. f.-b; JetBrains, s. f.; Dart Team, s. f.; Cucumber, s. f.). En el Sprint 1 quedaron desviaciones, como la indentación mixta en Java y el prefijo `I` en algunos repositorios, que corregiremos en el Sprint 2.
-- Desplegamos el Landing Page en GitHub Pages (GitHub, s. f.-b), los Web Services como imagen Docker (Docker Inc., s. f.) en Render con PostgreSQL en Neon (Render, s. f.; Neon, s. f.), y la app Android con Firebase App Distribution (Google, s. f.-a).
-- En el Sprint 1 (Schwaber & Sutherland, 2020) programamos 25 historias (81 Story Points). El Landing Page quedó publicado en español e inglés, el backend se organizó como monolito modular por Bounded Context (Al-Qora'n & Al-Said Ahmad, 2025) con pruebas automatizadas y CI (GitHub, s. f.-a), y la app Android se construyó de forma modular con Jetpack Compose (Google, s. f.-c) y vistas conectadas a los endpoints documentados con OpenAPI (SmartBear Software, s. f.).
-- Los analíticos registran 216 commits en `develop` entre los tres repositorios (Landing Page 40, Web Services 83 y app Android 93), integrados mediante Pull Request.
+# Video About-the-Product
 
-#### Recomendaciones
+El video presenta la propuesta de valor de Tata y la experiencia de uso para el adulto mayor y su cuidador.
 
-- Evaluar la experiencia con adultos mayores y familiares en las Validation Interviews, con la evaluación heurística de usabilidad (Nielsen, 1994).
-- Mantener responsabilidades claras entre módulos, convenciones de código uniformes, pruebas automatizadas y revisión de código.
-- Proteger los datos personales con control de acceso, consentimiento informado y credenciales seguras.
-- Documentar las decisiones del proyecto y compartir el conocimiento entre los integrantes.
+Enlace al video: [https://drive.google.com/file/d/13hzjeTjM08NfDf3JPMTvWTA1WCDFKOBi/view?usp=sharing](https://drive.google.com/file/d/13hzjeTjM08NfDf3JPMTvWTA1WCDFKOBi/view?usp=sharing)
+
+# Video About-the-Team
+
+El equipo presenta sus aportes al desarrollo de Tata y los aprendizajes del proyecto.
+
+Enlace al video: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b504_upc_edu_pe/IQABo1Vc9TP5SZKlix5G5MI1AUyuYG-dqvmzC9cTRp9tlSM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=S2ymZz](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b504_upc_edu_pe/IQABo1Vc9TP5SZKlix5G5MI1AUyuYG-dqvmzC9cTRp9tlSM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=S2ymZz)
+
+# Glosario
+
+| Término | Definición |
+| --- | --- |
+| Bounded Context | Límite en el que un modelo de dominio tiene significado consistente. |
+| CQRS | Separación de operaciones de lectura y escritura. |
+| BLoC | Patrón de presentación que separa eventos, lógica y estados de interfaz. |
+| API REST | Contrato de comunicación HTTP basado en recursos. |
+| Drift | Biblioteca de persistencia local de Flutter basada en SQLite. |
+| Idempotencia | Propiedad por la que repetir una operación mantiene su resultado lógico. |
+| Cold start | Arranque del servicio después de un periodo de suspensión. |
+| CI | Integración continua mediante compilación y pruebas automatizadas. |
+| Story Point | Unidad relativa de estimación de esfuerzo y complejidad. |
 
 ---
 
@@ -6231,6 +7358,12 @@ World Wide Web Consortium. (2018). *Web Content Accessibility Guidelines (WCAG) 
 
 Dart Team. (s. f.). *Effective Dart*. https://dart.dev/effective-dart
 
+Flutter. (s. f.). *Flutter documentation*. https://docs.flutter.dev/
+
+Bloc Library. (s. f.). *Bloc documentation*. https://bloclibrary.dev/
+
+Drift. (s. f.). *Drift documentation*. https://drift.simonbinder.eu/
+
 Docker Inc. (s. f.). *Docker Docs*. https://docs.docker.com/
 
 Figma. (s. f.). *Figma Learn: Help Center*. https://help.figma.com/
@@ -6278,6 +7411,7 @@ SmartBear Software. (s. f.). *OpenAPI Specification*. Swagger. https://swagger.i
 
 - Landing Page: repositorio https://github.com/vitaHealth-UPC/landing-page y sitio https://vitahealth-upc.github.io/landing-page/
 - Web Services: repositorio https://github.com/vitaHealth-UPC/web-services y documentación Swagger UI https://web-services-yzxl.onrender.com/swagger-ui/index.html
-- Aplicación Android: repositorio https://github.com/vitaHealth-UPC/mobile-android y release https://github.com/vitaHealth-UPC/mobile-android/releases/tag/v1.0.0
+- Aplicación Android: repositorio https://github.com/vitaHealth-UPC/mobile-android y código de versión https://github.com/vitaHealth-UPC/mobile-android/tree/v1.1.0
+- Aplicación Flutter: repositorio https://github.com/vitaHealth-UPC/mobile-cross-platform y código de versión https://github.com/vitaHealth-UPC/mobile-cross-platform/tree/v1.0.0
 - Analíticos de colaboración: https://github.com/vitaHealth-UPC/landing-page/graphs/contributors , https://github.com/vitaHealth-UPC/web-services/graphs/contributors , https://github.com/vitaHealth-UPC/mobile-android/graphs/contributors y https://github.com/vitaHealth-UPC/project-report/graphs/contributors 
 - Video de ejecución del Sprint 1: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415820_upc_edu_pe/IQCB84CBuGz_T5NngWc1a80SAdKHBcArMUcdP7DEkmu17-M?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=N23NX3
