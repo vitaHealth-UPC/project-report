@@ -1664,7 +1664,7 @@ Para cada entrevista registramos los datos del participante, el contexto de la s
 
 Las sesiones documentadas corresponden a dos adultos mayores y un cuidador. Incluyen recorridos guiados en Flutter sobre tratamientos, vinculación y confirmación de tomas por voz. Los resultados describen lo observado en estas sesiones.
 
-Las entrevistas se consolidan en un video con un tramo editado de 3 a 5 minutos por participante.
+Cada ficha reúne la grabación, una captura y las observaciones de la sesión.
 
 #### Segmento 1: Adultos mayores
 
@@ -1765,52 +1765,6 @@ Las sesiones con adultos mayores evalúan el acceso con PIN, la confirmación de
   </tbody>
 </table>
 
-<table>
-  <tbody>
-    <tr>
-      <td colspan="4" align="center"><strong>Entrevista N.° 3</strong></td>
-    </tr>
-    <tr>
-      <td colspan="4" align="center">[IMAGEN 3]</td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
-      <td colspan="2" align="center"><strong>Contexto de la sesión</strong></td>
-    </tr>
-    <tr>
-      <td><strong>Nombre completo</strong></td>
-      <td></td>
-      <td><strong>Aplicación utilizada</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td><strong>Edad</strong></td>
-      <td></td>
-      <td><strong>Medicación habitual</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td><strong>Distrito</strong></td>
-      <td></td>
-      <td><strong>Uso del smartphone</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong>Inicio en el video:</strong> </td>
-      <td colspan="2"><strong>Duración:</strong> </td>
-    </tr>
-    <tr>
-      <td colspan="4"><strong>URL de grabación:</strong> </td>
-    </tr>
-    <tr>
-      <td colspan="4">
-        <strong>Resumen de observaciones</strong>
-        <p></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
 #### Segmento 2: Familiares o cuidadores
 
 Las sesiones con familiares o cuidadores evalúan el registro, la vinculación con consentimiento, la configuración del tratamiento y el seguimiento mediante el resumen, las alertas y el historial. El registro sigue la misma estructura que el segmento anterior.
@@ -1863,100 +1817,6 @@ Las sesiones con familiares o cuidadores evalúan el registro, la vinculación c
     </tr>
   </tbody>
 </table>
-
-<table>
-  <tbody>
-    <tr>
-      <td colspan="4" align="center"><strong>Entrevista N.° 2</strong></td>
-    </tr>
-    <tr>
-      <td colspan="4" align="center">[IMAGEN 5]</td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
-      <td colspan="2" align="center"><strong>Contexto de la sesión</strong></td>
-    </tr>
-    <tr>
-      <td><strong>Nombre completo</strong></td>
-      <td></td>
-      <td><strong>Aplicación utilizada</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td><strong>Edad</strong></td>
-      <td></td>
-      <td><strong>Familiar a cargo</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td><strong>Distrito</strong></td>
-      <td></td>
-      <td><strong>Forma actual de seguimiento</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong>Inicio en el video:</strong> </td>
-      <td colspan="2"><strong>Duración:</strong> </td>
-    </tr>
-    <tr>
-      <td colspan="4"><strong>URL de grabación:</strong> </td>
-    </tr>
-    <tr>
-      <td colspan="4">
-        <strong>Resumen de observaciones</strong>
-        <p></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<table>
-  <tbody>
-    <tr>
-      <td colspan="4" align="center"><strong>Entrevista N.° 3</strong></td>
-    </tr>
-    <tr>
-      <td colspan="4" align="center">[IMAGEN 6]</td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center"><strong>Información del entrevistado</strong></td>
-      <td colspan="2" align="center"><strong>Contexto de la sesión</strong></td>
-    </tr>
-    <tr>
-      <td><strong>Nombre completo</strong></td>
-      <td></td>
-      <td><strong>Aplicación utilizada</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td><strong>Edad</strong></td>
-      <td></td>
-      <td><strong>Familiar a cargo</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td><strong>Distrito</strong></td>
-      <td></td>
-      <td><strong>Forma actual de seguimiento</strong></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong>Inicio en el video:</strong> </td>
-      <td colspan="2"><strong>Duración:</strong> </td>
-    </tr>
-    <tr>
-      <td colspan="4"><strong>URL de grabación:</strong> </td>
-    </tr>
-    <tr>
-      <td colspan="4">
-        <strong>Resumen de observaciones</strong>
-        <p></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
 
 ### 4.3.3. Evaluaciones según heurísticas
 
@@ -2017,7 +1877,6 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 | --- | --- | --- | --- | --- |
 | 1 | La frase sugerida para confirmar por voz requirió explicación del moderador | 2 (estimada) | Reconocimiento antes que recuerdo | Adulto mayor, A5 |
 | 2 | La toma nocturna mostró la indicación «Después del desayuno» | 2 (estimada) | Correspondencia entre el sistema y el mundo real | Adulto mayor, A3 |
-| 3 |  |  |  |  |
 
 **Descripción de problemas**
 
@@ -2027,10 +1886,12 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 | --- | --- |
 | Severidad | 2 (estimada) |
 | Heurística / principio violado | Reconocimiento antes que recuerdo |
-| Problema | El participante confirmó la toma por voz en 17 segundos después de recibir indicaciones sobre la frase sugerida y el botón Reintentar. |
+| Problema | La confirmación por voz requirió una explicación de la frase sugerida y de la acción de reintento. |
 | Recomendación | Mostrar la frase de ejemplo junto al control de grabación y mantener visible la acción de reintento. |
 
-[IMAGEN 7]
+<p align="center"><img src="assets/mockups/Screen%2011%20-%20Voice%20Confirmation.png" alt="Diseño de la pantalla de confirmación por voz" width="260"></p>
+
+*Figura. Diseño de referencia de la pantalla de confirmación por voz.*
 
 **Problema 2.**
 
@@ -2041,16 +1902,7 @@ Los problemas se consolidan a partir de las observaciones registradas en la secc
 | Problema | En el tratamiento demostrado, la toma de las 8:00 p. m. mostraba la misma indicación de desayuno que la toma de la mañana. |
 | Recomendación | Permitir indicaciones por toma o mostrar una advertencia en la vista previa de la pauta cuando se repite una indicación horaria. |
 
-La [captura de la segunda entrevista del segmento de adultos mayores](assets/validacion-segmento-1-entrevista-2.png), incluida en la sección 4.3.2, muestra las dos tomas con la misma indicación.
+<p align="center"><img src="assets/validacion-segmento-1-entrevista-2.png" alt="Tomas de mañana y noche con la misma indicación" width="650"></p>
 
-**Problema 3.**
-
-| Campo | Detalle |
-| --- | --- |
-| Severidad |  |
-| Heurística / principio violado |  |
-| Problema |  |
-| Recomendación |  |
-
-[IMAGEN 9]
+*Figura. Indicación de desayuno repetida en dos horarios.*
 
